@@ -1,0 +1,19 @@
+name: H0 - Prueba del foro
+run-name: H0 - ¿el foro responde a un runner? 🔎
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probar el foro y la descarga de GitHub
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -I tools/h0_probe.py
