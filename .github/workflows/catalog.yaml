@@ -1,5 +1,5 @@
 name: Catálogo
-run-name: Catálogo ${{ github.event_name == 'schedule' && '(programado)' || '(manual)' }} 📦
+run-name: Catálogo (${{ github.event_name }}) 📦
 on:
   schedule:
     - cron: '23 */6 * * *'
