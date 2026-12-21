@@ -1,6 +1,6 @@
 # Schnusky Plugin Catalog: especificación
 
-Estado: borrador (2026-12-21), esperando revisión. Repo aún sin crear en GitHub.
+Estado: aprobada (2026-12-21). Repo aún sin crear en GitHub; siguiente paso H0.
 
 ## 1. Problema
 
@@ -134,8 +134,8 @@ Solo se programa lo de 1.0 (`schema`, `generated`, `retire`). v2/v3 queda escrit
 2. **H2 – Módulos desde los binarios**: por cada versión nueva, bajar el artefacto de Windows una vez y buscar las DLL que exportan `obs_module_load` (`pefile`; `.exe` con `7z` para NSIS e `innoextract` para Inno Setup, sin ejecutar nada). Llena `modules` (`modulesFrom: "binary"`), `minObs` (patrón `obs_module_ver`, como `inspectPluginBinary`) y `qt` (por las importaciones). Lo que no se pueda abrir queda `manual`. Formato 1.1.
 3. **H6 del plugin** (sección 9), cuando H1 lleve unos días publicando sin fallas.
 
-## 12. Preguntas abiertas
+## 12. Decisiones (2026-12-21, aprobadas por el usuario)
 
 1. Nombre del repo: `schnusky-plugin-catalog`.
-2. ¿Licencia? Los datos son enlaces y versiones públicas; propuesta MIT, como el contrato de profundidad.
-3. ¿Incluir los 18 repos propios desde H1? Propuesta: sí, como `github:`; así el administrador deja de gastar cupo de GitHub en ellos.
+2. Licencia MIT, como el contrato de profundidad (`LICENSE` copiado de `schnusky-depth`).
+3. Los 18 repos propios y el administrador entran desde H1, con llave `github:`.
