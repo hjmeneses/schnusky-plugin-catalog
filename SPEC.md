@@ -1,0 +1,141 @@
+# Schnusky Plugin Catalog: especificación
+
+Estado: borrador (2026-12-21), esperando revisión. Repo aún sin crear en GitHub.
+
+## 1. Problema
+
+Schnusky Plugin Manager revisa versiones desde cada OBS, por su cuenta (SPEC del plugin, sección 7):
+
+- **GitHub sin token**: 60 peticiones por hora por IP. Con ~50 repos de terceros y 18 propios, una sola revisión puede agotar el cupo.
+- **Foro de OBS**: la lista por última actualización más una página por plugin, desde cada usuario y por cada plugin.
+- **Catálogo de StreamUP**: hoy es la única fuente para 72 de 112 plugins, se queda atrás (jrDockie 0.2.7 vs 2.0) y es de un tercero que ya no usamos.
+- **El nombre no coincide**: el foro dice `move` (recurso 913), el módulo de OBS es `move-transition`. Hoy se resuelve a mano en `data/sources.json` o con el catálogo de StreamUP; un plugin que no está en ninguno queda sin fuente, y en la pestaña "Nuevos" no se sabe el módulo hasta instalar.
+
+## 2. Objetivo
+
+Un repo aparte, sin código de OBS, cuya GitHub Action revisa todas las fuentes cada 6 horas y publica **un solo archivo** con la última versión de cada plugin. El plugin hace una petición con ETag en vez de decenas.
+
+Por qué aparte y no dentro del plugin: el `push.yaml` del plugin corre formato, gates y compilación con cada push a `main`; el cron solo corre desde la rama por defecto; los commits de datos taparían el historial; el token con escritura queda en un repo que solo tiene datos; y otra herramienta puede leer el mismo archivo.
+
+## 3. No objetivos
+
+- Alojar binarios de terceros. Solo se publican enlaces a sus descargas.
+- Reemplazar el modo directo del plugin: se queda como respaldo (sección 9).
+- Buscar plugins en GitHub. Solo lo que está en `sources.json`.
+- Mecanismo de v2/v3 programado (sección 8): se deja escrito, no se programa hasta que haga falta.
+
+## 4. Llave de cada plugin
+
+La llave **no es el nombre** (ni del módulo ni del slug del foro):
+
+- `forum:<id>` si tiene página en el foro: `forum:913`. El slug cambia al renombrar la página; el ID no.
+- `github:<dueño>/<repo>` si no está en el foro (nuestros 18 repos, el propio administrador, 2 de terceros).
+
+El módulo de OBS es un **dato** de la entrada (`modules`), no la llave. El cliente arma el índice módulo → entrada.
+
+## 5. Archivos
+
+En la rama `main`:
+
+- `data/sources.json`: tabla curada a mano, **fuente única** (se muda desde `schnusky-plugin-manager/data/sources.json`: 73 entradas, 71 con foro, 50 con repo, ya verificadas). Por llave: `name`, `forum`, `repo`, `modules` (a mano en H1), y opcionales `channel` (`stable` por defecto) o `skip` con motivo.
+- `tools/build_catalog.py`: el generador (Python 3.12, solo biblioteca estándar en H1).
+- `.github/workflows/catalog.yaml`.
+
+En la rama `data` (solo el bot escribe ahí):
+
+- `v1/catalog.json`: lo que leen los clientes, en `https://raw.githubusercontent.com/hjmeneses/schnusky-plugin-catalog/data/v1/catalog.json` (responde con ETag y 304).
+
+Rama `data` con commits en vez de GitHub Pages: el repo sigue "activo" (GitHub apaga el cron tras 60 días sin actividad) y el historial de la rama dice cuándo salió cada versión.
+
+## 6. Formato v1
+
+```json
+{
+  "schema": "1.0",
+  "generated": "2026-12-21T18:23:00Z",
+  "retire": null,
+  "plugins": {
+    "forum:913": {
+      "name": "Move",
+      "forum": "https://obsproject.com/forum/resources/move.913/",
+      "repo": "exeldro/obs-move-transition",
+      "modules": ["move-transition"],
+      "modulesFrom": "manual",
+      "checked": "2026-12-21T18:22:41Z",
+      "stable": {
+        "version": "3.1.2",
+        "date": "2026-12-10",
+        "from": ["forum", "github"],
+        "assets": [
+          { "name": "move-transition-3.1.2-windows-x64.zip", "url": "https://github.com/…", "size": 1234567 }
+        ]
+      },
+      "beta": null,
+      "errors": []
+    }
+  }
+}
+```
+
+- `schema`: `"<mayor>.<menor>"`. El menor sube al **agregar** campos; el mayor solo con cambios que rompen (sección 8).
+- `generated`: hora de la corrida. El cliente la usa para saber si el archivo está vivo.
+- `retire`: `null` o una fecha. Desde esa fecha este archivo deja de actualizarse. Tiene que existir **desde 1.0** para que un cliente viejo sepa leerlo.
+- `checked` y `errors` por entrada: una fuente que falla no borra la entrada; se conserva la última versión buena y se anota el error.
+- `stable` / `beta`: el plugin ya maneja canales. `beta` sale de los prereleases de GitHub; el foro solo da estable.
+- `from`: qué fuentes confirmaron esa versión. Con varias, gana la más alta (misma regla que el plugin, SPEC 7).
+- `assets`: los del release de GitHub tal cual; el cliente elige (ya lo hace `pickGithubAsset`). Sin repo, va el enlace de descarga del foro.
+- Una fecha no es una versión (`2020-05-17` en "Multiple RTMP outputs"): se descarta, igual que en el plugin.
+
+Campos previstos para 1.1 (H2), que un cliente 1.0 ignora sin romperse: `minObs`, `qt`, `modulesFrom: "binary"`.
+
+## 7. La Action
+
+- `cron: '23 */6 * * *'` (minuto raro para no caer en la hora en punto) y `workflow_dispatch`.
+- **Foro**: la lista `?order=last_update` (las páginas necesarias hasta llegar a una fecha ya vista) y la página de cada recurso como mucho una vez al día. User-Agent propio con la URL del repo; 1 s entre peticiones.
+- **GitHub**: `GET /repos/{r}/releases` con el `GITHUB_TOKEN` de la Action (1,000 por hora por repo) y ETag guardado entre corridas.
+- **Cuándo hace commit**: si cambió alguna versión, o si el último commit tiene más de 24 h (latido). Así `generated` nunca pasa de ~30 h en un archivo sano y el repo se mantiene activo.
+- **Alarmas** (la corrida falla, GitHub manda correo, y **no se publica**):
+  - la lista del foro no se pudo leer o salió vacía (cambió el HTML);
+  - las entradas con versión caen más del 20 % respecto a la corrida anterior;
+  - el archivo generado no pasa la validación del esquema.
+
+  Una corrida fallida deja el archivo anterior; si fallan varias seguidas, el cliente lo ve viejo y pasa a modo directo.
+
+## 8. Versiones del formato
+
+- **Agregar** un campo: mismo archivo, sube el menor (`1.0` → `1.1`). No rompe: el cliente lee con `value("campo")` e ignora lo que no conoce.
+- **Quitar, renombrar o cambiar el significado** de un campo: `v2/catalog.json`. Mientras v1 siga activo, la Action genera los dos.
+- **Retirar v1**: cuando ya exista `v3` y hayan pasado al menos 6 meses desde `v2`. Primero se pone `retire` en v1 (el cliente avisa con fecha); llegada la fecha, v1 **se congela, no se borra**. El cliente lo ve viejo y vuelve solo al modo directo: más lento, pero no se rompe.
+- **Invitar a actualizar**: el administrador es una entrada más del catálogo (`github:hjmeneses/schnusky-plugin-manager`), así que una versión vieja lo ve como actualización; el cliente lo pone **fijo hasta arriba** cuando está desactualizado.
+
+Solo se programa lo de 1.0 (`schema`, `generated`, `retire`). v2/v3 queda escrito aquí y se programa cuando haga falta; lo normal es que v1 solo crezca durante años.
+
+## 9. Lado del plugin (H6 de schnusky-plugin-manager)
+
+1. Pide `v1/catalog.json` con ETag (caché de 1 h) e indexa módulo → entrada por `modules`.
+2. Orden de fuentes: `manifest.json` (repo propio) → `sources.json` del usuario → **catálogo** → StreamUP y foro directo.
+3. **Archivo vivo**: `generated` de menos de 48 h. Si está viejo, no responde o no se puede leer, modo directo como hoy, usando las llaves y repos del último catálogo bueno (o de la copia incluida).
+4. **Copia incluida**: el CI del plugin baja `catalog.json` al compilar y lo empaqueta en `data/`, para el primer arranque sin red y como mapa para el modo directo. Reemplaza a `data/sources.json` del plugin, que se borra.
+5. Ajuste "Forzar modo directo", para probar el respaldo (es el camino que menos se usa y el primero que se rompe sin que nadie lo note).
+6. El administrador fijo arriba si hay versión nueva; aviso con fecha si `retire` no es `null`.
+7. "Nuevos" sigue leyendo el foro `?order=resource_date` directo en H6; pasarlo al catálogo sería un campo nuevo (1.x).
+
+## 10. Riesgos
+
+- **El foro puede bloquear las IP de GitHub** (centros de datos, posible Cloudflare). Es lo primero que se prueba (H0). Si falla: correr el generador desde la OCI propia y empujar a la rama `data`, o leer el foro solo desde el cliente.
+- **Términos del foro**: sin API (pide clave), se lee el HTML público. Una corrida cada 6 h, User-Agent identificado, 1 s entre peticiones: menos carga que hoy (cada cliente lee todas las páginas).
+- **Privacidad**: `sources.json` refleja los plugins que usa el dueño. Ya es público en el repo del plugin (commit 89de313); mudarlo no expone nada nuevo.
+- **Formato de v1**: lo que se equivoque en 1.0 se queda para siempre (quitar es caro). Revisar el ejemplo de la sección 6 antes de programar.
+
+## 11. Hitos
+
+0. **H0 – Prueba del foro desde un runner** (antes de crear nada más): workflow manual que pide la lista `?order=last_update` y 3 páginas de recurso, e imprime estado HTTP y versiones leídas. Si responde, se sigue; si no, decidir según la sección 10.
+1. **H1 – Catálogo con versiones**: repo creado, `sources.json` mudado con llaves `forum:`/`github:` y `modules` a mano, generador (foro + GitHub, canales, assets), rama `data`, latido de 24 h, alarmas, validación del esquema. Formato 1.0.
+2. **H2 – Módulos desde los binarios**: por cada versión nueva, bajar el artefacto de Windows una vez y buscar las DLL que exportan `obs_module_load` (`pefile`; `.exe` con `7z` para NSIS e `innoextract` para Inno Setup, sin ejecutar nada). Llena `modules` (`modulesFrom: "binary"`), `minObs` (patrón `obs_module_ver`, como `inspectPluginBinary`) y `qt` (por las importaciones). Lo que no se pueda abrir queda `manual`. Formato 1.1.
+3. **H6 del plugin** (sección 9), cuando H1 lleve unos días publicando sin fallas.
+
+## 12. Preguntas abiertas
+
+1. Nombre del repo: `schnusky-plugin-catalog`.
+2. ¿Licencia? Los datos son enlaces y versiones públicas; propuesta MIT, como el contrato de profundidad.
+3. ¿Incluir los 18 repos propios desde H1? Propuesta: sí, como `github:`; así el administrador deja de gastar cupo de GitHub en ellos.
