@@ -223,18 +223,19 @@
       "light-trace"
     ]
   },
+  "forum:2226": {
+    "name": "Live Background Removal Lite",
+    "forum": "https://obsproject.com/forum/resources/live-background-removal-lite.2226/",
+    "repo": "kaito-tokyo/live-backgroundremoval-lite",
+    "modules": [
+      "live-backgroundremoval-lite"
+    ]
+  },
   "github:hjmeneses/live-glass": {
     "name": "Live Glass",
     "repo": "hjmeneses/live-glass",
     "modules": [
       "live-glass"
-    ]
-  },
-  "github:kaito-tokyo/live-backgroundremoval-lite": {
-    "name": "Live Background Removal Lite",
-    "repo": "kaito-tokyo/live-backgroundremoval-lite",
-    "modules": [
-      "live-backgroundremoval-lite"
     ]
   },
   "forum:1501": {
@@ -625,6 +626,7 @@
   "forum:1174": {
     "name": "Transition Table",
     "forum": "https://obsproject.com/forum/resources/transition-table.1174/",
+    "repo": "exeldro/obs-transition-table",
     "modules": [
       "transition-table"
     ]

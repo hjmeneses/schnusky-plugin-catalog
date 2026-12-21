@@ -52,14 +52,50 @@ class ForumTest(unittest.TestCase):
         items = bc.parse_forum_list(body)
         self.assertEqual([(i["id"], i["title"], i["version"]) for i in items],
                          [("1445", "Teleport", "0.8.1"), ("1755", "Teleprompter", "1.4")])
-        self.assertEqual(items[0]["updated"], "2026-12-18T18:11:21+0000")
+        self.assertEqual(items[0]["updated"], "2026-12-18")
+        self.assertEqual(items[1]["url"], "https://obsproject.com/forum/resources/teleprompter.1755/")
 
     def test_page(self):
         body = ('<h1 class="p-title-value">Move <span class="u-muted">3.2.2</span></h1>'
-                '<dt>Last update</dt>\n<dd><time class="u-dt" datetime="2026-11-14T17:01:03+0000">x</time></dd>')
-        self.assertEqual(bc.parse_forum_page(body), ("3.2.2", "2026-11-14"))
-        self.assertEqual(bc.parse_forum_page('<h1 class="p-title-value"> Doom Transition </h1>'), ("", None))
-        self.assertEqual(bc.parse_forum_page("<html>otra cosa</html>"), (None, None))
+                '<dt>Last update</dt>\n<dd><time class="u-dt" datetime="2026-11-14T17:01:03+0000">x</time></dd>'
+                '<dt>Supported Platforms</dt><dd><ol class="listInline"><li>Windows</li><li>macOS</li></ol></dd>'
+                '<dt>Minimum OBS Studio Version</dt><dd>25.0.0</dd>'
+                '<dt>Source Code URL</dt><dd><a href="https://github.com/exeldro/obs-move-transition" '
+                'class="link link--external">https://github.com/exeldro/obs-move-transiti…</a></dd>')
+        self.assertEqual(bc.parse_forum_page(body), {
+            "version": "3.2.2", "updated": "2026-11-14", "platforms": ["Windows", "macOS"],
+            "minObsText": "25.0.0", "repo": "exeldro/obs-move-transition"})
+        self.assertEqual(bc.parse_forum_page('<h1 class="p-title-value"> Doom Transition </h1>')["version"], "")
+        self.assertIsNone(bc.parse_forum_page("<html>otra cosa</html>"))
+
+    def test_github_repo(self):
+        g = bc.github_repo
+        self.assertEqual(g("https://github.com/a/b.git"), "a/b")
+        self.assertEqual(g("https://github.com/a/b/tree/main/src"), "a/b")
+        self.assertEqual(g("http://www.github.com/a/b/"), "a/b")
+        self.assertIsNone(g("https://github.com/a"))
+        self.assertIsNone(g("https://github.com/sponsors/a"))
+        self.assertIsNone(g("https://gitlab.com/a/b"))
+
+
+class MergeTest(unittest.TestCase):
+    def test_sources_correct_the_forum(self):
+        forum = {"913": {"title": "Move", "url": "https://obsproject.com/forum/resources/move.913/"},
+                 "5": {"title": "Viejo", "url": "https://obsproject.com/forum/resources/viejo.5/"}}
+        sources = {"forum:913": {"name": "Move", "repo": "exeldro/obs-move-transition", "modules": ["move-transition"]},
+                   "forum:5": {"skip": "abandonado"},
+                   "github:a/b": {"name": "B", "repo": "a/b", "modules": ["b"]}}
+        e = bc.merge_entries(sources, forum)
+        self.assertEqual(sorted(e), ["forum:913", "github:a/b"])
+        self.assertEqual(e["forum:913"]["modules"], ["move-transition"])
+        self.assertEqual(e["forum:913"]["repoFrom"], "manual")
+        self.assertTrue(e["forum:913"]["curated"])
+        self.assertEqual(e["forum:913"]["forum"], "https://obsproject.com/forum/resources/move.913/")
+
+    def test_automatic_entry(self):
+        e = bc.merge_entries({}, {"7": {"title": "Nuevo", "url": "https://obsproject.com/forum/resources/nuevo.7/"}})
+        self.assertEqual(e["forum:7"], {"name": "Nuevo", "forum": "https://obsproject.com/forum/resources/nuevo.7/",
+                                        "modules": [], "curated": False})
 
 
 class OriginRuleTest(unittest.TestCase):
