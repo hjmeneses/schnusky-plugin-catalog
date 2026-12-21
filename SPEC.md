@@ -21,7 +21,8 @@ Por qué aparte y no dentro del plugin: el `push.yaml` del plugin corre formato,
 
 - Alojar binarios de terceros. Solo se publican enlaces a sus descargas.
 - Reemplazar el modo directo del plugin: se queda como respaldo (sección 9).
-- Buscar plugins en GitHub. Solo lo que está en `sources.json`.
+- Buscar plugins en GitHub. Solo el foro (toda la categoría de plugins, sección 7b) y lo que está en `sources.json`.
+- Otras categorías del foro (scripts, temas, herramientas): no son módulos de OBS.
 - Mecanismo de v2/v3 programado (sección 8): se deja escrito, no se programa hasta que haga falta.
 
 ## 4. Llave de cada plugin
@@ -106,6 +107,19 @@ Campos previstos para 1.1 (H2), que un cliente 1.0 ignora sin romperse: `minObs`
 
   Una corrida fallida deja el archivo anterior; si fallan varias seguidas, el cliente lo ve viejo y pasa a modo directo.
 
+## 7b. Todo el foro (H1b, decidido 2026-12-21)
+
+El usuario decidió que el catálogo cubra **toda la categoría de plugins del foro**, no solo los suyos: así "Nuevos" y cualquier plugin que instale después ya tienen fuente, y H2 (módulos desde los binarios) pasa a tener sentido.
+
+- **Tamaño**: 17 páginas de lista, ~340 plugins. El archivo compacto con gzip pesa ~150 bytes por entrada: ~50 KB en total. raw.githubusercontent.com ya lo sirve con gzip; el cliente tiene que pedirlo (`CURLOPT_ACCEPT_ENCODING ""`, H6) y el archivo se escribe compacto, sin sangría.
+- **Entradas automáticas**: cada recurso de la lista es una entrada `forum:<id>` con nombre, página y versión del título. `sources.json` deja de ser la lista completa y pasa a ser **correcciones a mano** sobre lo automático: `modules`, `repo` corregido, `name`, o `skip` con motivo. Las entradas `github:` (sin foro) siguen saliendo solo de ahí.
+- **Lectura del foro, más simple que en H1**: la versión de cada plugin ya viene en la lista. Una vez al día se recorren las 17 páginas (17 peticiones); en las demás corridas, solo hasta el día de la anterior. La página de un recurso se abre **solo si es nuevo o cambió su versión**, para sacar repo, plataformas y OBS mínimo. Se quita la regla `id % 4` de H1. Primera corrida: ~340 páginas a 1 s ≈ 6 min, una sola vez.
+- **Repo de GitHub de una entrada automática**: el campo "Source Code URL" de la página del foro, si es `github.com/<dueño>/<repo>`. Va con `repoFrom: "forum"` (lo declara el autor) o `"manual"` (de `sources.json`). Para la regla de origen (sección 9, punto 8) cuenta igual, y el cliente compara contra su copia incluida como siempre.
+- **GitHub**: ~200 repos esperados. Los de `sources.json` y los propios se consultan en cada corrida; los automáticos, una vez al día (repartidos por corrida), para quedar lejos de las 1,000 por hora.
+- **Campos nuevos (formato 1.1, solo agregan)**: `published` (fecha de alta en el foro, para "Nuevos"), `updated` (última actualización en el foro), `platforms`, `minObsText`, `repoFrom`. Las entradas sin módulo conocido llevan `modules: []` hasta H2 o hasta que alguien las corrija a mano.
+- **Alarma de caída**: se mide sobre todo el catálogo y, aparte, sobre las entradas de `sources.json`, para que la caída de los plugins del usuario no se diluya entre 340.
+- **"Nuevos" en el plugin**: con `published` en el catálogo, la pestaña puede dejar de leer el foro directo (parte del H6 o después).
+
 ## 8. Versiones del formato
 
 - **Agregar** un campo: mismo archivo, sube el menor (`1.0` → `1.1`). No rompe: el cliente lee con `value("campo")` e ignora lo que no conoce.
@@ -141,6 +155,7 @@ Solo se programa lo de 1.0 (`schema`, `generated`, `retire`). v2/v3 queda escrit
 
 0. **H0 – Prueba del foro desde un runner** (antes de crear nada más): workflow manual que pide la lista `?order=last_update` y 3 páginas de recurso, e imprime estado HTTP y versiones leídas. Si responde, se sigue; si no, decidir según la sección 10. **Hecho 2026-12-21** (run 50897315591): el foro responde 200 desde el runner (nginx, sin Cloudflare); la lista dio 19 plugins y las 3 páginas su versión (Move 3.2.2, 3D Effect 0.1.5, Advanced Scene Switcher 1.37.2). La descarga de un release de GitHub termina en `release-assets.githubusercontent.com`. En H1, revisar por qué la lista dio 19 y no 20 (una entrada sin la marca esperada).
 1. **H1 – Catálogo con versiones** (hecho 2026-12-21, primera publicación run 50901180177: 92 entradas, 91 con versión estable; ruleset 30158775 en `data`): repo creado, `sources.json` mudado con llaves `forum:`/`github:` y `modules` a mano, generador (foro + GitHub, canales, assets), rama `data`, latido de 24 h, alarmas, validación del esquema. Formato 1.0.
+1b. **H1b – Todo el foro** (sección 7b): entradas automáticas desde la lista, `sources.json` como correcciones, páginas solo al cambiar, repo desde "Source Code URL", formato 1.1, archivo compacto.
 2. **H2 – Módulos desde los binarios**: por cada versión nueva, bajar el artefacto de Windows una vez y buscar las DLL que exportan `obs_module_load` (`pefile`; `.exe` con `7z` para NSIS e `innoextract` para Inno Setup, sin ejecutar nada). Llena `modules` (`modulesFrom: "binary"`), `minObs` (patrón `obs_module_ver`, como `inspectPluginBinary`) y `qt` (por las importaciones). Lo que no se pueda abrir queda `manual`. Formato 1.1.
 3. **H6 del plugin** (sección 9), cuando H1 lleve unos días publicando sin fallas.
 
