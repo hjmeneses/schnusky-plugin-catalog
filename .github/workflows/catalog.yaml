@@ -24,7 +24,10 @@ jobs:
           python-version: '3.12'
 
       - name: Herramientas para abrir instaladores (H2; solo extraen, nunca ejecutan)
-        run: sudo apt-get install -y --no-install-recommends innoextract msitools p7zip-full >/dev/null
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends innoextract msitools p7zip-full >/dev/null
+          innoextract --version | head -1; msiextract --version | head -1; 7z | sed -n 2p
 
       - name: Pruebas sin red
         run: python -I -m unittest discover -s tools -p 'test_*.py'
