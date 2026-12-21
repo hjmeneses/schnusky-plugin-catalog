@@ -1,6 +1,6 @@
 # Schnusky Plugin Catalog: especificación
 
-Estado: aprobada (2026-12-21). Repo público hjmeneses/schnusky-plugin-catalog; H0 hecho, siguiente H1.
+Estado: aprobada (2026-12-21). Repo público hjmeneses/schnusky-plugin-catalog; H0 y H1 hechos (2026-12-21), publicando cada 6 h. Siguiente: H2, o H6 del plugin tras unos días sin fallas.
 
 ## 1. Problema
 
@@ -140,7 +140,7 @@ Solo se programa lo de 1.0 (`schema`, `generated`, `retire`). v2/v3 queda escrit
 ## 11. Hitos
 
 0. **H0 – Prueba del foro desde un runner** (antes de crear nada más): workflow manual que pide la lista `?order=last_update` y 3 páginas de recurso, e imprime estado HTTP y versiones leídas. Si responde, se sigue; si no, decidir según la sección 10. **Hecho 2026-12-21** (run 50897315591): el foro responde 200 desde el runner (nginx, sin Cloudflare); la lista dio 19 plugins y las 3 páginas su versión (Move 3.2.2, 3D Effect 0.1.5, Advanced Scene Switcher 1.37.2). La descarga de un release de GitHub termina en `release-assets.githubusercontent.com`. En H1, revisar por qué la lista dio 19 y no 20 (una entrada sin la marca esperada).
-1. **H1 – Catálogo con versiones**: repo creado, `sources.json` mudado con llaves `forum:`/`github:` y `modules` a mano, generador (foro + GitHub, canales, assets), rama `data`, latido de 24 h, alarmas, validación del esquema. Formato 1.0.
+1. **H1 – Catálogo con versiones** (hecho 2026-12-21, primera publicación run 50901180177: 92 entradas, 91 con versión estable; ruleset 30158775 en `data`): repo creado, `sources.json` mudado con llaves `forum:`/`github:` y `modules` a mano, generador (foro + GitHub, canales, assets), rama `data`, latido de 24 h, alarmas, validación del esquema. Formato 1.0.
 2. **H2 – Módulos desde los binarios**: por cada versión nueva, bajar el artefacto de Windows una vez y buscar las DLL que exportan `obs_module_load` (`pefile`; `.exe` con `7z` para NSIS e `innoextract` para Inno Setup, sin ejecutar nada). Llena `modules` (`modulesFrom: "binary"`), `minObs` (patrón `obs_module_ver`, como `inspectPluginBinary`) y `qt` (por las importaciones). Lo que no se pueda abrir queda `manual`. Formato 1.1.
 3. **H6 del plugin** (sección 9), cuando H1 lleve unos días publicando sin fallas.
 
