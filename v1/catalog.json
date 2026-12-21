@@ -1,0 +1,5084 @@
+{
+ "schema": "1.0",
+ "generated": "2026-12-21T21:17:23Z",
+ "retire": null,
+ "plugins": {
+  "forum:1692": {
+   "name": "3D Effect",
+   "forum": "https://obsproject.com/forum/resources/3d-effect.1692/",
+   "repo": "exeldro/obs-3d-effect",
+   "modules": [
+    "3d-effect"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.5",
+    "date": "2026-11-15",
+    "assets": [
+     {
+      "name": "3d-effect-0.1.5-macos-arm64.pkg",
+      "url": "https://github.com/exeldro/obs-3d-effect/releases/download/0.1.5/3d-effect-0.1.5-macos-arm64.pkg",
+      "size": 14092
+     },
+     {
+      "name": "3d-effect-0.1.5-macos-universal.pkg",
+      "url": "https://github.com/exeldro/obs-3d-effect/releases/download/0.1.5/3d-effect-0.1.5-macos-universal.pkg",
+      "size": 22025
+     },
+     {
+      "name": "3d-effect-0.1.5-macos-x86_64.pkg",
+      "url": "https://github.com/exeldro/obs-3d-effect/releases/download/0.1.5/3d-effect-0.1.5-macos-x86_64.pkg",
+      "size": 14421
+     },
+     {
+      "name": "3d-effect-0.1.5-ubuntu-22.04.tar.gz",
+      "url": "https://github.com/exeldro/obs-3d-effect/releases/download/0.1.5/3d-effect-0.1.5-ubuntu-22.04.tar.gz",
+      "size": 25906
+     },
+     {
+      "name": "3d-effect-0.1.5-window-installer.exe",
+      "url": "https://github.com/exeldro/obs-3d-effect/releases/download/0.1.5/3d-effect-0.1.5-window-installer.exe",
+      "size": 2253854
+     },
+     {
+      "name": "3d-effect-0.1.5-windows.zip",
+      "url": "https://github.com/exeldro/obs-3d-effect/releases/download/0.1.5/3d-effect-0.1.5-windows.zip",
+      "size": 220699
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.1.5",
+    "forumDate": "2026-11-15",
+    "github": "0.1.5"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/obs-3d-effect": {
+   "name": "3D Effect 2",
+   "repo": "hjmeneses/obs-3d-effect",
+   "modules": [
+    "3d-effect-2"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "2.0.0",
+    "date": "2026-11-25",
+    "assets": [
+     {
+      "name": "3d-effect-2-2.0.0-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/obs-3d-effect/releases/download/2.0.0/3d-effect-2-2.0.0-macos-universal.pkg",
+      "size": 493699
+     },
+     {
+      "name": "3d-effect-2-2.0.0-source.tar.xz",
+      "url": "https://github.com/hjmeneses/obs-3d-effect/releases/download/2.0.0/3d-effect-2-2.0.0-source.tar.xz",
+      "size": 35616
+     },
+     {
+      "name": "3d-effect-2-2.0.0-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/obs-3d-effect/releases/download/2.0.0/3d-effect-2-2.0.0-windows-x64.zip",
+      "size": 119738
+     },
+     {
+      "name": "3d-effect-2-2.0.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/obs-3d-effect/releases/download/2.0.0/3d-effect-2-2.0.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 3446
+     },
+     {
+      "name": "3d-effect-2-2.0.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/obs-3d-effect/releases/download/2.0.0/3d-effect-2-2.0.0-x86_64-linux-gnu.deb",
+      "size": 13144
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "2.0.0"
+   },
+   "errors": []
+  },
+  "forum:1662": {
+   "name": "9-Slice Filter",
+   "forum": "https://obsproject.com/forum/resources/9-slice-filter-plugin.1662/",
+   "modules": [
+    "filter-9slice"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "2.0.0",
+    "date": "2024-12-10",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1662/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "2.0.0",
+    "forumDate": "2024-12-10"
+   },
+   "errors": []
+  },
+  "forum:2394": {
+   "name": "Adjustment Layer",
+   "forum": "https://obsproject.com/forum/resources/adjustment-layer.2394/",
+   "modules": [
+    "adjustment-layer"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.1.2",
+    "date": "2026-11-05",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/2394/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.1.2",
+    "forumDate": "2026-11-05"
+   },
+   "errors": []
+  },
+  "forum:1856": {
+   "name": "Advanced Masks",
+   "forum": "https://obsproject.com/forum/resources/advanced-masks.1856/",
+   "repo": "FiniteSingularity/obs-advanced-masks",
+   "modules": [
+    "obs-advanced-masks"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.6.1",
+    "date": "2026-10-24",
+    "assets": [
+     {
+      "name": "obs-advanced-masks-1.6.1-macos-universal.pkg",
+      "url": "https://github.com/FiniteSingularity/obs-advanced-masks/releases/download/v1.6.1/obs-advanced-masks-1.6.1-macos-universal.pkg",
+      "size": 3655472
+     },
+     {
+      "name": "obs-advanced-masks-1.6.1-source.tar.xz",
+      "url": "https://github.com/FiniteSingularity/obs-advanced-masks/releases/download/v1.6.1/obs-advanced-masks-1.6.1-source.tar.xz",
+      "size": 122576
+     },
+     {
+      "name": "obs-advanced-masks-1.6.1-windows-legacy-x64.msi",
+      "url": "https://github.com/FiniteSingularity/obs-advanced-masks/releases/download/v1.6.1/obs-advanced-masks-1.6.1-windows-legacy-x64.msi",
+      "size": 2166784
+     },
+     {
+      "name": "obs-advanced-masks-1.6.1-windows-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-advanced-masks/releases/download/v1.6.1/obs-advanced-masks-1.6.1-windows-legacy-x64.zip",
+      "size": 1717666
+     },
+     {
+      "name": "obs-advanced-masks-1.6.1-windows-portable-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-advanced-masks/releases/download/v1.6.1/obs-advanced-masks-1.6.1-windows-portable-legacy-x64.zip",
+      "size": 1719110
+     },
+     {
+      "name": "obs-advanced-masks-1.6.1-windows-x64.msi",
+      "url": "https://github.com/FiniteSingularity/obs-advanced-masks/releases/download/v1.6.1/obs-advanced-masks-1.6.1-windows-x64.msi",
+      "size": 2170880
+     },
+     {
+      "name": "obs-advanced-masks-1.6.1-windows-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-advanced-masks/releases/download/v1.6.1/obs-advanced-masks-1.6.1-windows-x64.zip",
+      "size": 1717627
+     },
+     {
+      "name": "obs-advanced-masks-1.6.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/obs-advanced-masks/releases/download/v1.6.1/obs-advanced-masks-1.6.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 26002
+     },
+     {
+      "name": "obs-advanced-masks-1.6.1-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/obs-advanced-masks/releases/download/v1.6.1/obs-advanced-masks-1.6.1-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "size": 26004
+     },
+     {
+      "name": "obs-advanced-masks-1.6.1-x86_64-linux-gnu-legacy.deb",
+      "url": "https://github.com/FiniteSingularity/obs-advanced-masks/releases/download/v1.6.1/obs-advanced-masks-1.6.1-x86_64-linux-gnu-legacy.deb",
+      "size": 211826
+     },
+     {
+      "name": "obs-advanced-masks-1.6.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/FiniteSingularity/obs-advanced-masks/releases/download/v1.6.1/obs-advanced-masks-1.6.1-x86_64-linux-gnu.deb",
+      "size": 211896
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.6.1",
+    "forumDate": "2026-10-24",
+    "github": "1.6.1"
+   },
+   "errors": []
+  },
+  "forum:1900": {
+   "name": "Advanced Output Timer",
+   "forum": "https://obsproject.com/forum/resources/advanced-output-timer.1900/",
+   "repo": "marktheminer/advanced-output-timer",
+   "modules": [
+    "advanced-output-timer"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.1.0",
+    "date": "2025-04-06",
+    "assets": [
+     {
+      "name": "advanced-output-timer-1.1.0-macos-universal.pkg",
+      "url": "https://github.com/marktheminer/advanced-output-timer/releases/download/1.1.0/advanced-output-timer-1.1.0-macos-universal.pkg",
+      "size": 1040567
+     },
+     {
+      "name": "advanced-output-timer-1.1.0-source.tar.xz",
+      "url": "https://github.com/marktheminer/advanced-output-timer/releases/download/1.1.0/advanced-output-timer-1.1.0-source.tar.xz",
+      "size": 472840
+     },
+     {
+      "name": "advanced-output-timer-1.1.0-windows-x64-Installer.exe",
+      "url": "https://github.com/marktheminer/advanced-output-timer/releases/download/1.1.0/advanced-output-timer-1.1.0-windows-x64-Installer.exe",
+      "size": 2169825
+     },
+     {
+      "name": "advanced-output-timer-1.1.0-windows-x64.zip",
+      "url": "https://github.com/marktheminer/advanced-output-timer/releases/download/1.1.0/advanced-output-timer-1.1.0-windows-x64.zip",
+      "size": 522081
+     },
+     {
+      "name": "advanced-output-timer-1.1.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/marktheminer/advanced-output-timer/releases/download/1.1.0/advanced-output-timer-1.1.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 6050
+     },
+     {
+      "name": "advanced-output-timer-1.1.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/marktheminer/advanced-output-timer/releases/download/1.1.0/advanced-output-timer-1.1.0-x86_64-linux-gnu.deb",
+      "size": 20034
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.1.0",
+    "forumDate": "2025-04-06",
+    "github": "1.1.0"
+   },
+   "errors": []
+  },
+  "forum:395": {
+   "name": "Advanced Scene Switcher",
+   "forum": "https://obsproject.com/forum/resources/advanced-scene-switcher.395/",
+   "repo": "WarmUpTill/SceneSwitcher",
+   "modules": [
+    "advanced-scene-switcher"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.37.2",
+    "date": "2026-11-01",
+    "assets": [
+     {
+      "name": "advanced-scene-switcher-1.37.2-macos-universal.pkg",
+      "url": "https://github.com/WarmUpTill/SceneSwitcher/releases/download/1.37.2/advanced-scene-switcher-1.37.2-macos-universal.pkg",
+      "size": 106379099
+     },
+     {
+      "name": "advanced-scene-switcher-1.37.2-macos-universal.tar.xz",
+      "url": "https://github.com/WarmUpTill/SceneSwitcher/releases/download/1.37.2/advanced-scene-switcher-1.37.2-macos-universal.tar.xz",
+      "size": 83028300
+     },
+     {
+      "name": "advanced-scene-switcher-1.37.2-source.tar.xz",
+      "url": "https://github.com/WarmUpTill/SceneSwitcher/releases/download/1.37.2/advanced-scene-switcher-1.37.2-source.tar.xz",
+      "size": 972174032
+     },
+     {
+      "name": "advanced-scene-switcher-1.37.2-windows-x64-Installer.exe",
+      "url": "https://github.com/WarmUpTill/SceneSwitcher/releases/download/1.37.2/advanced-scene-switcher-1.37.2-windows-x64-Installer.exe",
+      "size": 110314092
+     },
+     {
+      "name": "advanced-scene-switcher-1.37.2-windows-x64-obs32.zip",
+      "url": "https://github.com/WarmUpTill/SceneSwitcher/releases/download/1.37.2/advanced-scene-switcher-1.37.2-windows-x64-obs32.zip",
+      "size": 161164347
+     },
+     {
+      "name": "advanced-scene-switcher-1.37.2-windows-x64-portable-obs32.zip",
+      "url": "https://github.com/WarmUpTill/SceneSwitcher/releases/download/1.37.2/advanced-scene-switcher-1.37.2-windows-x64-portable-obs32.zip",
+      "size": 161164485
+     },
+     {
+      "name": "advanced-scene-switcher-1.37.2-windows-x64.zip",
+      "url": "https://github.com/WarmUpTill/SceneSwitcher/releases/download/1.37.2/advanced-scene-switcher-1.37.2-windows-x64.zip",
+      "size": 161163416
+     },
+     {
+      "name": "advanced-scene-switcher-1.37.2-x86_64-ubuntu24.04-linux-gnu.ddeb",
+      "url": "https://github.com/WarmUpTill/SceneSwitcher/releases/download/1.37.2/advanced-scene-switcher-1.37.2-x86_64-ubuntu24.04-linux-gnu.ddeb",
+      "size": 157300576
+     },
+     {
+      "name": "advanced-scene-switcher-1.37.2-x86_64-ubuntu24.04-linux-gnu.deb",
+      "url": "https://github.com/WarmUpTill/SceneSwitcher/releases/download/1.37.2/advanced-scene-switcher-1.37.2-x86_64-ubuntu24.04-linux-gnu.deb",
+      "size": 60895906
+     },
+     {
+      "name": "advanced-scene-switcher-1.37.2-x86_64-ubuntu24.04-linux-gnu.tar.xz",
+      "url": "https://github.com/WarmUpTill/SceneSwitcher/releases/download/1.37.2/advanced-scene-switcher-1.37.2-x86_64-ubuntu24.04-linux-gnu.tar.xz",
+      "size": 152985712
+     },
+     {
+      "name": "advanced-scene-switcher-1.37.2-x86_64-ubuntu26.04-linux-gnu.ddeb",
+      "url": "https://github.com/WarmUpTill/SceneSwitcher/releases/download/1.37.2/advanced-scene-switcher-1.37.2-x86_64-ubuntu26.04-linux-gnu.ddeb",
+      "size": 164185516
+     },
+     {
+      "name": "advanced-scene-switcher-1.37.2-x86_64-ubuntu26.04-linux-gnu.deb",
+      "url": "https://github.com/WarmUpTill/SceneSwitcher/releases/download/1.37.2/advanced-scene-switcher-1.37.2-x86_64-ubuntu26.04-linux-gnu.deb",
+      "size": 60776208
+     },
+     {
+      "name": "advanced-scene-switcher-1.37.2-x86_64-ubuntu26.04-linux-gnu.tar.xz",
+      "url": "https://github.com/WarmUpTill/SceneSwitcher/releases/download/1.37.2/advanced-scene-switcher-1.37.2-x86_64-ubuntu26.04-linux-gnu.tar.xz",
+      "size": 157148576
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.37.2",
+    "forumDate": "2026-11-01",
+    "github": "1.37.2"
+   },
+   "errors": []
+  },
+  "forum:1742": {
+   "name": "Ashmanix Blur Filter",
+   "forum": "https://obsproject.com/forum/resources/ashmanix-blur-filter.1742/",
+   "modules": [
+    "blur-filter-obs-plugin"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.1.1",
+    "date": "2025-09-28",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1742/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.1.1",
+    "forumDate": "2025-09-28"
+   },
+   "errors": []
+  },
+  "forum:1610": {
+   "name": "Ashmanix Countdown Timer",
+   "forum": "https://obsproject.com/forum/resources/ashmanix-countdown-timer.1610/",
+   "modules": [
+    "obs-plugin-countdown"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "2.2.0",
+    "date": "2026-05-10",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1610/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "2.2.0",
+    "forumDate": "2026-05-10"
+   },
+   "errors": []
+  },
+  "forum:1483": {
+   "name": "Asynchronous Source Duplication",
+   "forum": "https://obsproject.com/forum/resources/asynchronous-source-duplication.1483/",
+   "repo": "norihiro/obs-async-source-duplication",
+   "modules": [
+    "obs-async-source-duplication"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.4.1",
+    "date": "2022-11-02",
+    "assets": [
+     {
+      "name": "obs-async-source-duplication-0.4.1-obs27-macos-x86_64.pkg",
+      "url": "https://github.com/norihiro/obs-async-source-duplication/releases/download/0.4.1/obs-async-source-duplication-0.4.1-obs27-macos-x86_64.pkg",
+      "size": 38665
+     },
+     {
+      "name": "obs-async-source-duplication-0.4.1-obs27-macos-x86_64.zip",
+      "url": "https://github.com/norihiro/obs-async-source-duplication/releases/download/0.4.1/obs-async-source-duplication-0.4.1-obs27-macos-x86_64.zip",
+      "size": 21062
+     },
+     {
+      "name": "obs-async-source-duplication-0.4.1-obs27-ubuntu-20.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-async-source-duplication/releases/download/0.4.1/obs-async-source-duplication-0.4.1-obs27-ubuntu-20.04-x86_64.deb",
+      "size": 34950
+     },
+     {
+      "name": "obs-async-source-duplication-0.4.1-obs27-Windows.zip",
+      "url": "https://github.com/norihiro/obs-async-source-duplication/releases/download/0.4.1/obs-async-source-duplication-0.4.1-obs27-Windows.zip",
+      "size": 112043
+     },
+     {
+      "name": "obs-async-source-duplication-0.4.1-obs28-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-async-source-duplication/releases/download/0.4.1/obs-async-source-duplication-0.4.1-obs28-macos-universal.pkg",
+      "size": 53419
+     },
+     {
+      "name": "obs-async-source-duplication-0.4.1-obs28-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-async-source-duplication/releases/download/0.4.1/obs-async-source-duplication-0.4.1-obs28-macos-universal.zip",
+      "size": 36701
+     },
+     {
+      "name": "obs-async-source-duplication-0.4.1-obs28-ubuntu-20.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-async-source-duplication/releases/download/0.4.1/obs-async-source-duplication-0.4.1-obs28-ubuntu-20.04-x86_64.deb",
+      "size": 35228
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.4.1",
+    "forumDate": "2022-11-02",
+    "github": "0.4.1"
+   },
+   "errors": []
+  },
+  "forum:1186": {
+   "name": "Audio Monitor",
+   "forum": "https://obsproject.com/forum/resources/audio-monitor.1186/",
+   "modules": [
+    "audio-monitor"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.10.1",
+    "date": "2026-04-26",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1186/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.10.1",
+    "forumDate": "2026-04-26"
+   },
+   "errors": []
+  },
+  "forum:1042": {
+   "name": "Audio Pan Filter",
+   "forum": "https://obsproject.com/forum/resources/audio-pan-filter.1042/",
+   "repo": "norihiro/obs-audio-pan-filter",
+   "modules": [
+    "obs-audio-pan-filter"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.2.3",
+    "date": "2022-11-02",
+    "assets": [
+     {
+      "name": "obs-audio-pan-filter-0.2.3-obs27-macos-x86_64.pkg",
+      "url": "https://github.com/norihiro/obs-audio-pan-filter/releases/download/0.2.3/obs-audio-pan-filter-0.2.3-obs27-macos-x86_64.pkg",
+      "size": 34601
+     },
+     {
+      "name": "obs-audio-pan-filter-0.2.3-obs27-macos-x86_64.zip",
+      "url": "https://github.com/norihiro/obs-audio-pan-filter/releases/download/0.2.3/obs-audio-pan-filter-0.2.3-obs27-macos-x86_64.zip",
+      "size": 16996
+     },
+     {
+      "name": "obs-audio-pan-filter-0.2.3-obs27-ubuntu-20.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-audio-pan-filter/releases/download/0.2.3/obs-audio-pan-filter-0.2.3-obs27-ubuntu-20.04-x86_64.deb",
+      "size": 15524
+     },
+     {
+      "name": "obs-audio-pan-filter-0.2.3-obs27-Windows.zip",
+      "url": "https://github.com/norihiro/obs-audio-pan-filter/releases/download/0.2.3/obs-audio-pan-filter-0.2.3-obs27-Windows.zip",
+      "size": 88446
+     },
+     {
+      "name": "obs-audio-pan-filter-0.2.3-obs28-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-audio-pan-filter/releases/download/0.2.3/obs-audio-pan-filter-0.2.3-obs28-macos-universal.pkg",
+      "size": 44720
+     },
+     {
+      "name": "obs-audio-pan-filter-0.2.3-obs28-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-audio-pan-filter/releases/download/0.2.3/obs-audio-pan-filter-0.2.3-obs28-macos-universal.zip",
+      "size": 28532
+     },
+     {
+      "name": "obs-audio-pan-filter-0.2.3-obs28-ubuntu-20.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-audio-pan-filter/releases/download/0.2.3/obs-audio-pan-filter-0.2.3-obs28-ubuntu-20.04-x86_64.deb",
+      "size": 15664
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.2.3",
+    "forumDate": "2022-11-02",
+    "github": "0.2.3"
+   },
+   "errors": []
+  },
+  "forum:1260": {
+   "name": "Background Removal",
+   "forum": "https://obsproject.com/forum/resources/background-removal-virtual-green-screen-low-light-enhance.1260/",
+   "repo": "royshil/obs-backgroundremoval",
+   "modules": [
+    "obs-backgroundremoval"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "2.1.0",
+    "date": "2026-12-20",
+    "assets": [
+     {
+      "name": "obs-backgroundremoval-2.1.0-1.fc44.aarch64.rpm",
+      "url": "https://github.com/royshil/obs-backgroundremoval/releases/download/2.1.0/obs-backgroundremoval-2.1.0-1.fc44.aarch64.rpm",
+      "size": 313730
+     },
+     {
+      "name": "obs-backgroundremoval-2.1.0-1.fc44.x86_64.rpm",
+      "url": "https://github.com/royshil/obs-backgroundremoval/releases/download/2.1.0/obs-backgroundremoval-2.1.0-1.fc44.x86_64.rpm",
+      "size": 317992
+     },
+     {
+      "name": "obs-backgroundremoval-2.1.0-macos.pkg",
+      "url": "https://github.com/royshil/obs-backgroundremoval/releases/download/2.1.0/obs-backgroundremoval-2.1.0-macos.pkg",
+      "size": 676906
+     },
+     {
+      "name": "obs-backgroundremoval-2.1.0-macos.plugin.dSYM.tar.xz",
+      "url": "https://github.com/royshil/obs-backgroundremoval/releases/download/2.1.0/obs-backgroundremoval-2.1.0-macos.plugin.dSYM.tar.xz",
+      "size": 1052720
+     },
+     {
+      "name": "obs-backgroundremoval-2.1.0-windows-x64-debug.7z",
+      "url": "https://github.com/royshil/obs-backgroundremoval/releases/download/2.1.0/obs-backgroundremoval-2.1.0-windows-x64-debug.7z",
+      "size": 1675891
+     },
+     {
+      "name": "obs-backgroundremoval-2.1.0-windows-x64.msi",
+      "url": "https://github.com/royshil/obs-backgroundremoval/releases/download/2.1.0/obs-backgroundremoval-2.1.0-windows-x64.msi",
+      "size": 614400
+     },
+     {
+      "name": "obs-backgroundremoval-dbgsym_2.1.0-1_amd64.ddeb",
+      "url": "https://github.com/royshil/obs-backgroundremoval/releases/download/2.1.0/obs-backgroundremoval-dbgsym_2.1.0-1_amd64.ddeb",
+      "size": 926962
+     },
+     {
+      "name": "obs-backgroundremoval-dbgsym_2.1.0-1_arm64.ddeb",
+      "url": "https://github.com/royshil/obs-backgroundremoval/releases/download/2.1.0/obs-backgroundremoval-dbgsym_2.1.0-1_arm64.ddeb",
+      "size": 922342
+     },
+     {
+      "name": "obs-backgroundremoval-debuginfo-2.1.0-1.fc44.aarch64.rpm",
+      "url": "https://github.com/royshil/obs-backgroundremoval/releases/download/2.1.0/obs-backgroundremoval-debuginfo-2.1.0-1.fc44.aarch64.rpm",
+      "size": 1375225
+     },
+     {
+      "name": "obs-backgroundremoval-debuginfo-2.1.0-1.fc44.x86_64.rpm",
+      "url": "https://github.com/royshil/obs-backgroundremoval/releases/download/2.1.0/obs-backgroundremoval-debuginfo-2.1.0-1.fc44.x86_64.rpm",
+      "size": 1383625
+     },
+     {
+      "name": "obs-backgroundremoval_2.1.0-1_amd64.deb",
+      "url": "https://github.com/royshil/obs-backgroundremoval/releases/download/2.1.0/obs-backgroundremoval_2.1.0-1_amd64.deb",
+      "size": 287508
+     },
+     {
+      "name": "obs-backgroundremoval_2.1.0-1_arm64.deb",
+      "url": "https://github.com/royshil/obs-backgroundremoval/releases/download/2.1.0/obs-backgroundremoval_2.1.0-1_arm64.deb",
+      "size": 283266
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "v1.4.1",
+    "forumDate": "2026-08-09",
+    "github": "2.1.0"
+   },
+   "errors": []
+  },
+  "forum:1987": {
+   "name": "Branch Output",
+   "forum": "https://obsproject.com/forum/resources/branch-output-streaming-recording-filter-for-source-scene.1987/",
+   "repo": "OPENSPHERE-Inc/branch-output",
+   "modules": [
+    "osi-branch-output"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.1.2",
+    "date": "2026-12-07",
+    "assets": [
+     {
+      "name": "osi-branch-output-1.1.2-macos-universal.pkg",
+      "url": "https://github.com/OPENSPHERE-Inc/branch-output/releases/download/1.1.2/osi-branch-output-1.1.2-macos-universal.pkg",
+      "size": 4235393
+     },
+     {
+      "name": "osi-branch-output-1.1.2-source.tar.xz",
+      "url": "https://github.com/OPENSPHERE-Inc/branch-output/releases/download/1.1.2/osi-branch-output-1.1.2-source.tar.xz",
+      "size": 6096536
+     },
+     {
+      "name": "osi-branch-output-1.1.2-windows-x64-Installer-signed.exe",
+      "url": "https://github.com/OPENSPHERE-Inc/branch-output/releases/download/1.1.2/osi-branch-output-1.1.2-windows-x64-Installer-signed.exe",
+      "size": 3037432
+     },
+     {
+      "name": "osi-branch-output-1.1.2-windows-x64-obs30-32-Installer-signed.exe",
+      "url": "https://github.com/OPENSPHERE-Inc/branch-output/releases/download/1.1.2/osi-branch-output-1.1.2-windows-x64-obs30-32-Installer-signed.exe",
+      "size": 3037152
+     },
+     {
+      "name": "osi-branch-output-1.1.2-windows-x64-obs30-32.zip",
+      "url": "https://github.com/OPENSPHERE-Inc/branch-output/releases/download/1.1.2/osi-branch-output-1.1.2-windows-x64-obs30-32.zip",
+      "size": 1884961
+     },
+     {
+      "name": "osi-branch-output-1.1.2-windows-x64.zip",
+      "url": "https://github.com/OPENSPHERE-Inc/branch-output/releases/download/1.1.2/osi-branch-output-1.1.2-windows-x64.zip",
+      "size": 1884491
+     },
+     {
+      "name": "osi-branch-output-1.1.2-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/OPENSPHERE-Inc/branch-output/releases/download/1.1.2/osi-branch-output-1.1.2-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 36584
+     },
+     {
+      "name": "osi-branch-output-1.1.2-x86_64-linux-gnu.deb",
+      "url": "https://github.com/OPENSPHERE-Inc/branch-output/releases/download/1.1.2/osi-branch-output-1.1.2-x86_64-linux-gnu.deb",
+      "size": 286834
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.1.2",
+    "forumDate": "2026-12-07",
+    "github": "1.1.2"
+   },
+   "errors": []
+  },
+  "forum:1653": {
+   "name": "Browser Transition",
+   "forum": "https://obsproject.com/forum/resources/browser-transition.1653/",
+   "modules": [
+    "browser-transition"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.3",
+    "date": "2024-01-17",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1653/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.1.3",
+    "forumDate": "2024-01-17"
+   },
+   "errors": []
+  },
+  "forum:1277": {
+   "name": "Color Monitor",
+   "forum": "https://obsproject.com/forum/resources/color-monitor.1277/",
+   "repo": "norihiro/obs-color-monitor",
+   "modules": [
+    "color-monitor"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.10.0",
+    "date": "2026-11-02",
+    "assets": [
+     {
+      "name": "color-monitor-0.10.0-1.fc41.src.rpm",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-1.fc41.src.rpm",
+      "size": 111806
+     },
+     {
+      "name": "color-monitor-0.10.0-1.fc41.x86_64.rpm",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-1.fc41.x86_64.rpm",
+      "size": 123711
+     },
+     {
+      "name": "color-monitor-0.10.0-1.fc42.src.rpm",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-1.fc42.src.rpm",
+      "size": 111804
+     },
+     {
+      "name": "color-monitor-0.10.0-1.fc42.x86_64.rpm",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-1.fc42.x86_64.rpm",
+      "size": 123897
+     },
+     {
+      "name": "color-monitor-0.10.0-obs30-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs30-macos-universal.pkg",
+      "size": 259630
+     },
+     {
+      "name": "color-monitor-0.10.0-obs30-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs30-macos-universal.zip",
+      "size": 248506
+     },
+     {
+      "name": "color-monitor-0.10.0-obs30-ubuntu-22.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs30-ubuntu-22.04-x86_64.deb",
+      "size": 2186826
+     },
+     {
+      "name": "color-monitor-0.10.0-obs30-Windows-x64-Installer.exe",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs30-Windows-x64-Installer.exe",
+      "size": 2781008
+     },
+     {
+      "name": "color-monitor-0.10.0-obs30-Windows-x64.zip",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs30-Windows-x64.zip",
+      "size": 4976738
+     },
+     {
+      "name": "color-monitor-0.10.0-obs31-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs31-macos-universal.pkg",
+      "size": 257563
+     },
+     {
+      "name": "color-monitor-0.10.0-obs31-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs31-macos-universal.zip",
+      "size": 245469
+     },
+     {
+      "name": "color-monitor-0.10.0-obs31-ubuntu-24.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs31-ubuntu-24.04-x86_64.deb",
+      "size": 2182916
+     },
+     {
+      "name": "color-monitor-0.10.0-obs31-Windows-x64-Installer.exe",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs31-Windows-x64-Installer.exe",
+      "size": 2802960
+     },
+     {
+      "name": "color-monitor-0.10.0-obs31-Windows-x64.zip",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs31-Windows-x64.zip",
+      "size": 5091938
+     },
+     {
+      "name": "color-monitor-0.10.0-obs32-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs32-macos-universal.pkg",
+      "size": 253678
+     },
+     {
+      "name": "color-monitor-0.10.0-obs32-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs32-macos-universal.zip",
+      "size": 240831
+     },
+     {
+      "name": "color-monitor-0.10.0-obs32-ubuntu-24.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs32-ubuntu-24.04-x86_64.deb",
+      "size": 2183036
+     },
+     {
+      "name": "color-monitor-0.10.0-obs32-Windows-arm64-Installer.exe",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs32-Windows-arm64-Installer.exe",
+      "size": 2810272
+     },
+     {
+      "name": "color-monitor-0.10.0-obs32-Windows-arm64.zip",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs32-Windows-arm64.zip",
+      "size": 5339746
+     },
+     {
+      "name": "color-monitor-0.10.0-obs32-Windows-x64-Installer.exe",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs32-Windows-x64-Installer.exe",
+      "size": 2802592
+     },
+     {
+      "name": "color-monitor-0.10.0-obs32-Windows-x64.zip",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs32-Windows-x64.zip",
+      "size": 5091938
+     },
+     {
+      "name": "color-monitor-0.10.0-obs33-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs33-macos-universal.pkg",
+      "size": 254995
+     },
+     {
+      "name": "color-monitor-0.10.0-obs33-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs33-macos-universal.zip",
+      "size": 242573
+     },
+     {
+      "name": "color-monitor-0.10.0-obs33-ubuntu-26.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs33-ubuntu-26.04-x86_64.deb",
+      "size": 2341670
+     },
+     {
+      "name": "color-monitor-0.10.0-obs33-Windows-arm64-Installer.exe",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs33-Windows-arm64-Installer.exe",
+      "size": 2855968
+     },
+     {
+      "name": "color-monitor-0.10.0-obs33-Windows-arm64.zip",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs33-Windows-arm64.zip",
+      "size": 5634382
+     },
+     {
+      "name": "color-monitor-0.10.0-obs33-Windows-x64-Installer.exe",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs33-Windows-x64-Installer.exe",
+      "size": 2857576
+     },
+     {
+      "name": "color-monitor-0.10.0-obs33-Windows-x64.zip",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-0.10.0-obs33-Windows-x64.zip",
+      "size": 5455182
+     },
+     {
+      "name": "color-monitor-debuginfo-0.10.0-1.fc41.x86_64.rpm",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-debuginfo-0.10.0-1.fc41.x86_64.rpm",
+      "size": 1313731
+     },
+     {
+      "name": "color-monitor-debuginfo-0.10.0-1.fc42.x86_64.rpm",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-debuginfo-0.10.0-1.fc42.x86_64.rpm",
+      "size": 1318359
+     },
+     {
+      "name": "color-monitor-debugsource-0.10.0-1.fc41.x86_64.rpm",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-debugsource-0.10.0-1.fc41.x86_64.rpm",
+      "size": 58355
+     },
+     {
+      "name": "color-monitor-debugsource-0.10.0-1.fc42.x86_64.rpm",
+      "url": "https://github.com/norihiro/obs-color-monitor/releases/download/0.10.0/color-monitor-debugsource-0.10.0-1.fc42.x86_64.rpm",
+      "size": 58049
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.10.0",
+    "forumDate": "2026-11-02",
+    "github": "0.10.0"
+   },
+   "errors": []
+  },
+  "forum:1780": {
+   "name": "Composite Blur",
+   "forum": "https://obsproject.com/forum/resources/composite-blur.1780/",
+   "repo": "FiniteSingularity/obs-composite-blur",
+   "modules": [
+    "obs-composite-blur"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.6.1",
+    "date": "2026-10-24",
+    "assets": [
+     {
+      "name": "obs-composite-blur-1.6.1-macos-universal.pkg",
+      "url": "https://github.com/FiniteSingularity/obs-composite-blur/releases/download/v1.6.1/obs-composite-blur-1.6.1-macos-universal.pkg",
+      "size": 640474
+     },
+     {
+      "name": "obs-composite-blur-1.6.1-source.tar.xz",
+      "url": "https://github.com/FiniteSingularity/obs-composite-blur/releases/download/v1.6.1/obs-composite-blur-1.6.1-source.tar.xz",
+      "size": 118164
+     },
+     {
+      "name": "obs-composite-blur-1.6.1-windows-legacy-x64.msi",
+      "url": "https://github.com/FiniteSingularity/obs-composite-blur/releases/download/v1.6.1/obs-composite-blur-1.6.1-windows-legacy-x64.msi",
+      "size": 1028096
+     },
+     {
+      "name": "obs-composite-blur-1.6.1-windows-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-composite-blur/releases/download/v1.6.1/obs-composite-blur-1.6.1-windows-legacy-x64.zip",
+      "size": 258798
+     },
+     {
+      "name": "obs-composite-blur-1.6.1-windows-portable-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-composite-blur/releases/download/v1.6.1/obs-composite-blur-1.6.1-windows-portable-legacy-x64.zip",
+      "size": 259575
+     },
+     {
+      "name": "obs-composite-blur-1.6.1-windows-x64.msi",
+      "url": "https://github.com/FiniteSingularity/obs-composite-blur/releases/download/v1.6.1/obs-composite-blur-1.6.1-windows-x64.msi",
+      "size": 1028096
+     },
+     {
+      "name": "obs-composite-blur-1.6.1-windows-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-composite-blur/releases/download/v1.6.1/obs-composite-blur-1.6.1-windows-x64.zip",
+      "size": 258635
+     },
+     {
+      "name": "obs-composite-blur-1.6.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/obs-composite-blur/releases/download/v1.6.1/obs-composite-blur-1.6.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 4890
+     },
+     {
+      "name": "obs-composite-blur-1.6.1-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/obs-composite-blur/releases/download/v1.6.1/obs-composite-blur-1.6.1-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "size": 4888
+     },
+     {
+      "name": "obs-composite-blur-1.6.1-x86_64-linux-gnu-legacy.deb",
+      "url": "https://github.com/FiniteSingularity/obs-composite-blur/releases/download/v1.6.1/obs-composite-blur-1.6.1-x86_64-linux-gnu-legacy.deb",
+      "size": 54748
+     },
+     {
+      "name": "obs-composite-blur-1.6.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/FiniteSingularity/obs-composite-blur/releases/download/v1.6.1/obs-composite-blur-1.6.1-x86_64-linux-gnu.deb",
+      "size": 54822
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.6.1",
+    "forumDate": "2026-10-24",
+    "github": "1.6.1"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/obs-device-switcher": {
+   "name": "Device Switcher",
+   "repo": "hjmeneses/obs-device-switcher",
+   "modules": [
+    "device-switcher"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.2.1",
+    "date": "2026-11-26",
+    "assets": [
+     {
+      "name": "device-switcher-0.2.1-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/obs-device-switcher/releases/download/0.2.1/device-switcher-0.2.1-macos-universal.pkg",
+      "size": 1427615
+     },
+     {
+      "name": "device-switcher-0.2.1-source.tar.xz",
+      "url": "https://github.com/hjmeneses/obs-device-switcher/releases/download/0.2.1/device-switcher-0.2.1-source.tar.xz",
+      "size": 40508
+     },
+     {
+      "name": "device-switcher-0.2.1-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/obs-device-switcher/releases/download/0.2.1/device-switcher-0.2.1-windows-x64.zip",
+      "size": 871825
+     },
+     {
+      "name": "device-switcher-0.2.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/obs-device-switcher/releases/download/0.2.1/device-switcher-0.2.1-x86_64-linux-gnu.deb",
+      "size": 48432
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.2.1"
+   },
+   "errors": []
+  },
+  "forum:801": {
+   "name": "Directory watch media",
+   "forum": "https://obsproject.com/forum/resources/directory-watch-media.801/",
+   "modules": [
+    "dir-watch-media"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.7.0",
+    "date": "2024-01-14",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/801/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.7.0",
+    "forumDate": "2024-01-14"
+   },
+   "errors": []
+  },
+  "forum:2024": {
+   "name": "Doom Transition",
+   "forum": "https://obsproject.com/forum/resources/doom-transition.2024/",
+   "repo": "LucienHH/obs-doom-transition",
+   "modules": [
+    "obs-doom-transition"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.4.2",
+    "date": "2025-08-05",
+    "assets": [
+     {
+      "name": "obs-doom-transition-1.4.2-windows-x64-Installer.exe",
+      "url": "https://github.com/LucienHH/obs-doom-transition/releases/download/1.4.2/obs-doom-transition-1.4.2-windows-x64-Installer.exe",
+      "size": 1891370
+     },
+     {
+      "name": "obs-doom-transition-1.4.2-windows-x64.zip",
+      "url": "https://github.com/LucienHH/obs-doom-transition/releases/download/1.4.2/obs-doom-transition-1.4.2-windows-x64.zip",
+      "size": 99068
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "1.4.2"
+   },
+   "errors": []
+  },
+  "forum:1254": {
+   "name": "Downstream Keyer",
+   "forum": "https://obsproject.com/forum/resources/downstream-keyer.1254/",
+   "repo": "exeldro/obs-downstream-keyer",
+   "modules": [
+    "downstream-keyer"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.4.5",
+    "date": "2026-10-28",
+    "assets": [
+     {
+      "name": "downstream-keyer-0.4.5-macos-universal.pkg",
+      "url": "https://github.com/exeldro/obs-downstream-keyer/releases/download/0.4.5/downstream-keyer-0.4.5-macos-universal.pkg",
+      "size": 1927645
+     },
+     {
+      "name": "downstream-keyer-0.4.5-source.tar.xz",
+      "url": "https://github.com/exeldro/obs-downstream-keyer/releases/download/0.4.5/downstream-keyer-0.4.5-source.tar.xz",
+      "size": 46892
+     },
+     {
+      "name": "downstream-keyer-0.4.5-windows-installer.exe",
+      "url": "https://github.com/exeldro/obs-downstream-keyer/releases/download/0.4.5/downstream-keyer-0.4.5-windows-installer.exe",
+      "size": 2654374
+     },
+     {
+      "name": "downstream-keyer-0.4.5-windows-programdata.zip",
+      "url": "https://github.com/exeldro/obs-downstream-keyer/releases/download/0.4.5/downstream-keyer-0.4.5-windows-programdata.zip",
+      "size": 894442
+     },
+     {
+      "name": "downstream-keyer-0.4.5-windows.zip",
+      "url": "https://github.com/exeldro/obs-downstream-keyer/releases/download/0.4.5/downstream-keyer-0.4.5-windows.zip",
+      "size": 894542
+     },
+     {
+      "name": "downstream-keyer-0.4.5-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/exeldro/obs-downstream-keyer/releases/download/0.4.5/downstream-keyer-0.4.5-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 12818
+     },
+     {
+      "name": "downstream-keyer-0.4.5-x86_64-linux-gnu.deb",
+      "url": "https://github.com/exeldro/obs-downstream-keyer/releases/download/0.4.5/downstream-keyer-0.4.5-x86_64-linux-gnu.deb",
+      "size": 67860
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.4.5",
+    "forumDate": "2026-10-28",
+    "github": "0.4.5"
+   },
+   "errors": []
+  },
+  "forum:2081": {
+   "name": "Draw",
+   "forum": "https://obsproject.com/forum/resources/draw.2081/",
+   "repo": "exeldro/obs-draw",
+   "modules": [
+    "draw-dock"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.3.3",
+    "date": "2026-10-25",
+    "assets": [
+     {
+      "name": "draw-dock-0.3.3-macos-universal.pkg",
+      "url": "https://github.com/exeldro/obs-draw/releases/download/0.3.3/draw-dock-0.3.3-macos-universal.pkg",
+      "size": 2029068
+     },
+     {
+      "name": "draw-dock-0.3.3-source.tar.xz",
+      "url": "https://github.com/exeldro/obs-draw/releases/download/0.3.3/draw-dock-0.3.3-source.tar.xz",
+      "size": 57608
+     },
+     {
+      "name": "draw-dock-0.3.3-windows-installer.exe",
+      "url": "https://github.com/exeldro/obs-draw/releases/download/0.3.3/draw-dock-0.3.3-windows-installer.exe",
+      "size": 3107836
+     },
+     {
+      "name": "draw-dock-0.3.3-windows-programdata.zip",
+      "url": "https://github.com/exeldro/obs-draw/releases/download/0.3.3/draw-dock-0.3.3-windows-programdata.zip",
+      "size": 1788028
+     },
+     {
+      "name": "draw-dock-0.3.3-windows.zip",
+      "url": "https://github.com/exeldro/obs-draw/releases/download/0.3.3/draw-dock-0.3.3-windows.zip",
+      "size": 1788146
+     },
+     {
+      "name": "draw-dock-0.3.3-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/exeldro/obs-draw/releases/download/0.3.3/draw-dock-0.3.3-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 14546
+     },
+     {
+      "name": "draw-dock-0.3.3-x86_64-linux-gnu.deb",
+      "url": "https://github.com/exeldro/obs-draw/releases/download/0.3.3/draw-dock-0.3.3-x86_64-linux-gnu.deb",
+      "size": 70224
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.3.3",
+    "forumDate": "2026-10-25",
+    "github": "0.3.3"
+   },
+   "errors": []
+  },
+  "forum:1035": {
+   "name": "Dynamic Delay",
+   "forum": "https://obsproject.com/forum/resources/dynamic-delay.1035/",
+   "modules": [
+    "dynamic-delay"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.4",
+    "date": "2022-11-29",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1035/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.1.4",
+    "forumDate": "2022-11-29"
+   },
+   "errors": []
+  },
+  "forum:1618": {
+   "name": "Frame Interleave Filter",
+   "forum": "https://obsproject.com/forum/resources/frame-interleave-filter.1618/",
+   "repo": "norihiro/obs-frame-interleave-filter",
+   "modules": [
+    "obs-frame-interleave-filter"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.2.0",
+    "date": "2025-11-19",
+    "assets": [
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-1-obs28-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-1-obs28-Windows-Installer.exe",
+      "size": 1991720
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-1-obs30-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-1-obs30-Windows-Installer.exe",
+      "size": 1991784
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-1-obs31-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-1-obs31-Windows-Installer.exe",
+      "size": 1991864
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-1-obs32-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-1-obs32-Windows-Installer.exe",
+      "size": 1991920
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs28-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs28-macos-universal.pkg",
+      "size": 43544
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs28-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs28-macos-universal.zip",
+      "size": 27329
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs28-ubuntu-22.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs28-ubuntu-22.04-x86_64.deb",
+      "size": 19858
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs28-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs28-Windows-Installer.exe",
+      "size": 1920216
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs28-Windows.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs28-Windows.zip",
+      "size": 503393
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs30-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs30-macos-universal.pkg",
+      "size": 43548
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs30-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs30-macos-universal.zip",
+      "size": 27335
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs30-ubuntu-22.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs30-ubuntu-22.04-x86_64.deb",
+      "size": 19962
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs30-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs30-Windows-Installer.exe",
+      "size": 1920224
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs30-Windows.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs30-Windows.zip",
+      "size": 503393
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs31-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs31-macos-universal.pkg",
+      "size": 43545
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs31-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs31-macos-universal.zip",
+      "size": 27320
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs31-ubuntu-24.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs31-ubuntu-24.04-x86_64.deb",
+      "size": 19930
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs31-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs31-Windows-Installer.exe",
+      "size": 1920224
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs31-Windows.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs31-Windows.zip",
+      "size": 503393
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs32-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs32-macos-universal.pkg",
+      "size": 42955
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs32-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs32-macos-universal.zip",
+      "size": 26598
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs32-ubuntu-24.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs32-ubuntu-24.04-x86_64.deb",
+      "size": 19910
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs32-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs32-Windows-Installer.exe",
+      "size": 1920216
+     },
+     {
+      "name": "obs-frame-interleave-filter-0.2.0-obs32-Windows.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs32-Windows.zip",
+      "size": 503393
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.2.0",
+    "forumDate": "2025-11-19",
+    "github": "0.2.0"
+   },
+   "errors": []
+  },
+  "forum:950": {
+   "name": "Freeze Filter",
+   "forum": "https://obsproject.com/forum/resources/freeze-filter.950/",
+   "modules": [
+    "freeze-filter"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.3.5",
+    "date": "2025-07-16",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/950/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.3.5",
+    "forumDate": "2025-07-16"
+   },
+   "errors": []
+  },
+  "forum:1172": {
+   "name": "Gradient Source",
+   "forum": "https://obsproject.com/forum/resources/gradient-source.1172/",
+   "modules": [
+    "gradient-source"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.3.2",
+    "date": "2023-06-22",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1172/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.3.2",
+    "forumDate": "2023-06-22"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/jjanamorphic-lens": {
+   "name": "JJAnamorphic Lens",
+   "repo": "hjmeneses/jjanamorphic-lens",
+   "modules": [
+    "jjanamorphic-lens"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.0",
+    "date": "2026-12-01",
+    "assets": [
+     {
+      "name": "jjanamorphic-lens-0.1.0-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/jjanamorphic-lens/releases/download/0.1.0/jjanamorphic-lens-0.1.0-macos-universal.pkg",
+      "size": 502893
+     },
+     {
+      "name": "jjanamorphic-lens-0.1.0-source.tar.xz",
+      "url": "https://github.com/hjmeneses/jjanamorphic-lens/releases/download/0.1.0/jjanamorphic-lens-0.1.0-source.tar.xz",
+      "size": 117632
+     },
+     {
+      "name": "jjanamorphic-lens-0.1.0-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/jjanamorphic-lens/releases/download/0.1.0/jjanamorphic-lens-0.1.0-windows-x64.zip",
+      "size": 121590
+     },
+     {
+      "name": "jjanamorphic-lens-0.1.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/jjanamorphic-lens/releases/download/0.1.0/jjanamorphic-lens-0.1.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 3222
+     },
+     {
+      "name": "jjanamorphic-lens-0.1.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/jjanamorphic-lens/releases/download/0.1.0/jjanamorphic-lens-0.1.0-x86_64-linux-gnu.deb",
+      "size": 16400
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.1.0"
+   },
+   "errors": []
+  },
+  "forum:1955": {
+   "name": "jrDockie",
+   "forum": "https://obsproject.com/forum/resources/jrdockie-save-and-load-window-and-dock-layouts.1955/",
+   "modules": [
+    "jrdockie"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "2.0",
+    "date": "2026-11-30",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1955/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "2.0",
+    "forumDate": "2026-11-30"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/k2i-voicebox": {
+   "name": "K2I Voice Box",
+   "repo": "hjmeneses/k2i-voicebox",
+   "modules": [
+    "k2i-voicebox"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.1",
+    "date": "2026-12-21",
+    "assets": [
+     {
+      "name": "k2i-voicebox-0.1.1-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/k2i-voicebox/releases/download/0.1.1/k2i-voicebox-0.1.1-macos-universal.pkg",
+      "size": 485075
+     },
+     {
+      "name": "k2i-voicebox-0.1.1-source.tar.xz",
+      "url": "https://github.com/hjmeneses/k2i-voicebox/releases/download/0.1.1/k2i-voicebox-0.1.1-source.tar.xz",
+      "size": 271348
+     },
+     {
+      "name": "k2i-voicebox-0.1.1-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/k2i-voicebox/releases/download/0.1.1/k2i-voicebox-0.1.1-windows-x64.zip",
+      "size": 119823
+     },
+     {
+      "name": "k2i-voicebox-0.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/k2i-voicebox/releases/download/0.1.1/k2i-voicebox-0.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 3416
+     },
+     {
+      "name": "k2i-voicebox-0.1.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/k2i-voicebox/releases/download/0.1.1/k2i-voicebox-0.1.1-x86_64-linux-gnu.deb",
+      "size": 15146
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.1.1"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/light-trace": {
+   "name": "Light Trace",
+   "repo": "hjmeneses/light-trace",
+   "modules": [
+    "light-trace"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.1",
+    "date": "2026-11-30",
+    "assets": [
+     {
+      "name": "light-trace-0.1.1-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/light-trace/releases/download/0.1.1/light-trace-0.1.1-macos-universal.pkg",
+      "size": 528264
+     },
+     {
+      "name": "light-trace-0.1.1-source.tar.xz",
+      "url": "https://github.com/hjmeneses/light-trace/releases/download/0.1.1/light-trace-0.1.1-source.tar.xz",
+      "size": 251464
+     },
+     {
+      "name": "light-trace-0.1.1-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/light-trace/releases/download/0.1.1/light-trace-0.1.1-windows-x64.zip",
+      "size": 149327
+     },
+     {
+      "name": "light-trace-0.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/light-trace/releases/download/0.1.1/light-trace-0.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 3800
+     },
+     {
+      "name": "light-trace-0.1.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/light-trace/releases/download/0.1.1/light-trace-0.1.1-x86_64-linux-gnu.deb",
+      "size": 22952
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.1.1"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/live-glass": {
+   "name": "Live Glass",
+   "repo": "hjmeneses/live-glass",
+   "modules": [
+    "live-glass"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.3.0",
+    "date": "2026-12-18",
+    "assets": [
+     {
+      "name": "live-glass-0.3.0-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/live-glass/releases/download/0.3.0/live-glass-0.3.0-macos-universal.pkg",
+      "size": 532517
+     },
+     {
+      "name": "live-glass-0.3.0-source.tar.xz",
+      "url": "https://github.com/hjmeneses/live-glass/releases/download/0.3.0/live-glass-0.3.0-source.tar.xz",
+      "size": 1014892
+     },
+     {
+      "name": "live-glass-0.3.0-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/live-glass/releases/download/0.3.0/live-glass-0.3.0-windows-x64.zip",
+      "size": 152422
+     },
+     {
+      "name": "live-glass-0.3.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/live-glass/releases/download/0.3.0/live-glass-0.3.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 3902
+     },
+     {
+      "name": "live-glass-0.3.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/live-glass/releases/download/0.3.0/live-glass-0.3.0-x86_64-linux-gnu.deb",
+      "size": 27904
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.3.0"
+   },
+   "errors": []
+  },
+  "github:kaito-tokyo/live-backgroundremoval-lite": {
+   "name": "Live Background Removal Lite",
+   "repo": "kaito-tokyo/live-backgroundremoval-lite",
+   "modules": [
+    "live-backgroundremoval-lite"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "4.0.1",
+    "date": "2026-04-19",
+    "assets": [
+     {
+      "name": "attestation.json",
+      "url": "https://github.com/kaito-tokyo/live-backgroundremoval-lite/releases/download/4.0.1/attestation.json",
+      "size": 12043
+     },
+     {
+      "name": "live-backgroundremoval-lite-4.0.1-macos-universal.dSYM.tar.xz",
+      "url": "https://github.com/kaito-tokyo/live-backgroundremoval-lite/releases/download/4.0.1/live-backgroundremoval-lite-4.0.1-macos-universal.dSYM.tar.xz",
+      "size": 14439712
+     },
+     {
+      "name": "live-backgroundremoval-lite-4.0.1-macos-universal.pkg",
+      "url": "https://github.com/kaito-tokyo/live-backgroundremoval-lite/releases/download/4.0.1/live-backgroundremoval-lite-4.0.1-macos-universal.pkg",
+      "size": 6953852
+     },
+     {
+      "name": "live-backgroundremoval-lite-4.0.1-windows-x64-pdb.zip",
+      "url": "https://github.com/kaito-tokyo/live-backgroundremoval-lite/releases/download/4.0.1/live-backgroundremoval-lite-4.0.1-windows-x64-pdb.zip",
+      "size": 10593457
+     },
+     {
+      "name": "live-backgroundremoval-lite-4.0.1-windows-x64.zip",
+      "url": "https://github.com/kaito-tokyo/live-backgroundremoval-lite/releases/download/4.0.1/live-backgroundremoval-lite-4.0.1-windows-x64.zip",
+      "size": 3683018
+     },
+     {
+      "name": "live-backgroundremoval-lite-4.0.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/kaito-tokyo/live-backgroundremoval-lite/releases/download/4.0.1/live-backgroundremoval-lite-4.0.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 31934380
+     },
+     {
+      "name": "live-backgroundremoval-lite-4.0.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/kaito-tokyo/live-backgroundremoval-lite/releases/download/4.0.1/live-backgroundremoval-lite-4.0.1-x86_64-linux-gnu.deb",
+      "size": 5246434
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "4.0.1"
+   },
+   "errors": []
+  },
+  "forum:1501": {
+   "name": "Main View Source",
+   "forum": "https://obsproject.com/forum/resources/main-view-source.1501/",
+   "repo": "norihiro/obs-main-view-source",
+   "modules": [
+    "obs-main-view-source"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.3.0",
+    "date": "2025-11-06",
+    "assets": [
+     {
+      "name": "obs-main-view-source-0.3.0-1-obs28-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-1-obs28-Windows-Installer.exe",
+      "size": 1996432
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-1-obs30-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-1-obs30-Windows-Installer.exe",
+      "size": 1995152
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-1-obs32-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-1-obs32-Windows-Installer.exe",
+      "size": 1995128
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs28-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs28-macos-universal.pkg",
+      "size": 45414
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs28-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs28-macos-universal.zip",
+      "size": 29246
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs28-ubuntu-22.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs28-ubuntu-22.04-x86_64.deb",
+      "size": 17462
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs28-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs28-Windows-Installer.exe",
+      "size": 1920192
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs28-Windows.zip",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs28-Windows.zip",
+      "size": 538123
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs30-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs30-macos-universal.pkg",
+      "size": 44675
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs30-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs30-macos-universal.zip",
+      "size": 28491
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs30-ubuntu-22.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs30-ubuntu-22.04-x86_64.deb",
+      "size": 16076
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs30-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs30-Windows-Installer.exe",
+      "size": 1920192
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs30-Windows.zip",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs30-Windows.zip",
+      "size": 521227
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs32-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs32-macos-universal.pkg",
+      "size": 43878
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs32-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs32-macos-universal.zip",
+      "size": 27606
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs32-ubuntu-24.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs32-ubuntu-24.04-x86_64.deb",
+      "size": 16094
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs32-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs32-Windows-Installer.exe",
+      "size": 1920192
+     },
+     {
+      "name": "obs-main-view-source-0.3.0-obs32-Windows.zip",
+      "url": "https://github.com/norihiro/obs-main-view-source/releases/download/0.3.0/obs-main-view-source-0.3.0-obs32-Windows.zip",
+      "size": 521227
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.3.0",
+    "forumDate": "2025-11-06",
+    "github": "0.3.0"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/markdown-fx": {
+   "name": "Markdown FX",
+   "repo": "hjmeneses/markdown-fx",
+   "modules": [
+    "markdown-fx"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.4.0",
+    "date": "2026-12-07",
+    "assets": [
+     {
+      "name": "markdown-fx-0.4.0-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/markdown-fx/releases/download/0.4.0/markdown-fx-0.4.0-macos-universal.pkg",
+      "size": 16704771
+     },
+     {
+      "name": "markdown-fx-0.4.0-source.tar.xz",
+      "url": "https://github.com/hjmeneses/markdown-fx/releases/download/0.4.0/markdown-fx-0.4.0-source.tar.xz",
+      "size": 2202948
+     },
+     {
+      "name": "markdown-fx-0.4.0-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/markdown-fx/releases/download/0.4.0/markdown-fx-0.4.0-windows-x64.zip",
+      "size": 5911593
+     },
+     {
+      "name": "markdown-fx-0.4.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/markdown-fx/releases/download/0.4.0/markdown-fx-0.4.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 84836
+     },
+     {
+      "name": "markdown-fx-0.4.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/markdown-fx/releases/download/0.4.0/markdown-fx-0.4.0-x86_64-linux-gnu.deb",
+      "size": 1024042
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.4.0"
+   },
+   "errors": []
+  },
+  "forum:1764": {
+   "name": "Markdown Source",
+   "forum": "https://obsproject.com/forum/resources/markdown-source.1764/",
+   "modules": [
+    "markdown"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.3.1",
+    "date": "2026-04-20",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1764/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.3.1",
+    "forumDate": "2026-04-20"
+   },
+   "errors": []
+  },
+  "forum:1032": {
+   "name": "Media Controls",
+   "forum": "https://obsproject.com/forum/resources/media-controls.1032/",
+   "modules": [
+    "media-controls"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.5.0",
+    "date": "2025-09-23",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1032/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.5.0",
+    "forumDate": "2025-09-23"
+   },
+   "errors": []
+  },
+  "forum:1765": {
+   "name": "Media Playlist Source",
+   "forum": "https://obsproject.com/forum/resources/media-playlist-source.1765/",
+   "repo": "CodeYan01/media-playlist-source",
+   "modules": [
+    "media-playlist-source"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.3",
+    "date": "2025-04-13",
+    "assets": [
+     {
+      "name": "media-playlist-source-0.1.3-macos-universal.pkg",
+      "url": "https://github.com/CodeYan01/media-playlist-source/releases/download/0.1.3/media-playlist-source-0.1.3-macos-universal.pkg",
+      "size": 520280
+     },
+     {
+      "name": "media-playlist-source-0.1.3-source.tar.xz",
+      "url": "https://github.com/CodeYan01/media-playlist-source/releases/download/0.1.3/media-playlist-source-0.1.3-source.tar.xz",
+      "size": 44808
+     },
+     {
+      "name": "media-playlist-source-0.1.3-windows-x64-Installer.exe",
+      "url": "https://github.com/CodeYan01/media-playlist-source/releases/download/0.1.3/media-playlist-source-0.1.3-windows-x64-Installer.exe",
+      "size": 1913507
+     },
+     {
+      "name": "media-playlist-source-0.1.3-windows-x64-Portable.zip",
+      "url": "https://github.com/CodeYan01/media-playlist-source/releases/download/0.1.3/media-playlist-source-0.1.3-windows-x64-Portable.zip",
+      "size": 145768
+     },
+     {
+      "name": "media-playlist-source-0.1.3-windows-x64.zip",
+      "url": "https://github.com/CodeYan01/media-playlist-source/releases/download/0.1.3/media-playlist-source-0.1.3-windows-x64.zip",
+      "size": 145794
+     },
+     {
+      "name": "media-playlist-source-0.1.3-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/CodeYan01/media-playlist-source/releases/download/0.1.3/media-playlist-source-0.1.3-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 4240
+     },
+     {
+      "name": "media-playlist-source-0.1.3-x86_64-linux-gnu.deb",
+      "url": "https://github.com/CodeYan01/media-playlist-source/releases/download/0.1.3/media-playlist-source-0.1.3-x86_64-linux-gnu.deb",
+      "size": 19936
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.1.3",
+    "forumDate": "2025-04-13",
+    "github": "0.1.3"
+   },
+   "errors": []
+  },
+  "forum:913": {
+   "name": "Move",
+   "forum": "https://obsproject.com/forum/resources/move.913/",
+   "repo": "exeldro/obs-move-transition",
+   "modules": [
+    "move-transition"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "3.2.2",
+    "date": "2026-11-14",
+    "assets": [
+     {
+      "name": "move-transition-3.2.2-macos-universal.pkg",
+      "url": "https://github.com/exeldro/obs-move-transition/releases/download/3.2.2/move-transition-3.2.2-macos-universal.pkg",
+      "size": 987963
+     },
+     {
+      "name": "move-transition-3.2.2-source.tar.xz",
+      "url": "https://github.com/exeldro/obs-move-transition/releases/download/3.2.2/move-transition-3.2.2-source.tar.xz",
+      "size": 125572
+     },
+     {
+      "name": "move-transition-3.2.2-windows-installer.exe",
+      "url": "https://github.com/exeldro/obs-move-transition/releases/download/3.2.2/move-transition-3.2.2-windows-installer.exe",
+      "size": 3056092
+     },
+     {
+      "name": "move-transition-3.2.2-windows-OBS33.zip",
+      "url": "https://github.com/exeldro/obs-move-transition/releases/download/3.2.2/move-transition-3.2.2-windows-OBS33.zip",
+      "size": 1709434
+     },
+     {
+      "name": "move-transition-3.2.2-windows-programdata.zip",
+      "url": "https://github.com/exeldro/obs-move-transition/releases/download/3.2.2/move-transition-3.2.2-windows-programdata.zip",
+      "size": 1709414
+     },
+     {
+      "name": "move-transition-3.2.2-windows.zip",
+      "url": "https://github.com/exeldro/obs-move-transition/releases/download/3.2.2/move-transition-3.2.2-windows.zip",
+      "size": 1709592
+     },
+     {
+      "name": "move-transition-3.2.2-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/exeldro/obs-move-transition/releases/download/3.2.2/move-transition-3.2.2-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 9802
+     },
+     {
+      "name": "move-transition-3.2.2-x86_64-linux-gnu.deb",
+      "url": "https://github.com/exeldro/obs-move-transition/releases/download/3.2.2/move-transition-3.2.2-x86_64-linux-gnu.deb",
+      "size": 255618
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "3.2.2",
+    "forumDate": "2026-11-14",
+    "github": "3.2.2"
+   },
+   "errors": []
+  },
+  "forum:1706": {
+   "name": "Muted Notification",
+   "forum": "https://obsproject.com/forum/resources/muted-notification.1706/",
+   "repo": "univrsal/muted-notification",
+   "modules": [
+    "muted-notification"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.0.2",
+    "date": "2024-07-20",
+    "assets": [
+     {
+      "name": "muted-notification-1.0.2-macos-universal.pkg",
+      "url": "https://github.com/univrsal/muted-notification/releases/download/1.0.2/muted-notification-1.0.2-macos-universal.pkg",
+      "size": 3301509
+     },
+     {
+      "name": "muted-notification-1.0.2-source.tar.xz",
+      "url": "https://github.com/univrsal/muted-notification/releases/download/1.0.2/muted-notification-1.0.2-source.tar.xz",
+      "size": 2439944
+     },
+     {
+      "name": "muted-notification-1.0.2-windows-x64-Installer.exe",
+      "url": "https://github.com/univrsal/muted-notification/releases/download/1.0.2/muted-notification-1.0.2-windows-x64-Installer.exe",
+      "size": 2687781
+     },
+     {
+      "name": "muted-notification-1.0.2-windows-x64.zip",
+      "url": "https://github.com/univrsal/muted-notification/releases/download/1.0.2/muted-notification-1.0.2-windows-x64.zip",
+      "size": 1254038
+     },
+     {
+      "name": "muted-notification-1.0.2-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/univrsal/muted-notification/releases/download/1.0.2/muted-notification-1.0.2-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 28178
+     },
+     {
+      "name": "muted-notification-1.0.2-x86_64-linux-gnu.deb",
+      "url": "https://github.com/univrsal/muted-notification/releases/download/1.0.2/muted-notification-1.0.2-x86_64-linux-gnu.deb",
+      "size": 380180
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.0.2",
+    "forumDate": "2024-07-20",
+    "github": "1.0.2"
+   },
+   "errors": []
+  },
+  "forum:1916": {
+   "name": "Noise",
+   "forum": "https://obsproject.com/forum/resources/noise.1916/",
+   "repo": "FiniteSingularity/obs-noise",
+   "modules": [
+    "obs-noise"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.1.1",
+    "date": "2026-10-26",
+    "assets": [
+     {
+      "name": "obs-noise-1.1.1-macos-universal.pkg",
+      "url": "https://github.com/FiniteSingularity/obs-noise/releases/download/v1.1.1/obs-noise-1.1.1-macos-universal.pkg",
+      "size": 518237
+     },
+     {
+      "name": "obs-noise-1.1.1-source.tar.xz",
+      "url": "https://github.com/FiniteSingularity/obs-noise/releases/download/v1.1.1/obs-noise-1.1.1-source.tar.xz",
+      "size": 95424
+     },
+     {
+      "name": "obs-noise-1.1.1-windows-legacy-x64.msi",
+      "url": "https://github.com/FiniteSingularity/obs-noise/releases/download/v1.1.1/obs-noise-1.1.1-windows-legacy-x64.msi",
+      "size": 966656
+     },
+     {
+      "name": "obs-noise-1.1.1-windows-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-noise/releases/download/v1.1.1/obs-noise-1.1.1-windows-legacy-x64.zip",
+      "size": 169834
+     },
+     {
+      "name": "obs-noise-1.1.1-windows-portable-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-noise/releases/download/v1.1.1/obs-noise-1.1.1-windows-portable-legacy-x64.zip",
+      "size": 170334
+     },
+     {
+      "name": "obs-noise-1.1.1-windows-x64.msi",
+      "url": "https://github.com/FiniteSingularity/obs-noise/releases/download/v1.1.1/obs-noise-1.1.1-windows-x64.msi",
+      "size": 970752
+     },
+     {
+      "name": "obs-noise-1.1.1-windows-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-noise/releases/download/v1.1.1/obs-noise-1.1.1-windows-x64.zip",
+      "size": 169690
+     },
+     {
+      "name": "obs-noise-1.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/obs-noise/releases/download/v1.1.1/obs-noise-1.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 4126
+     },
+     {
+      "name": "obs-noise-1.1.1-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/obs-noise/releases/download/v1.1.1/obs-noise-1.1.1-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "size": 4130
+     },
+     {
+      "name": "obs-noise-1.1.1-x86_64-linux-gnu-legacy.deb",
+      "url": "https://github.com/FiniteSingularity/obs-noise/releases/download/v1.1.1/obs-noise-1.1.1-x86_64-linux-gnu-legacy.deb",
+      "size": 29262
+     },
+     {
+      "name": "obs-noise-1.1.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/FiniteSingularity/obs-noise/releases/download/v1.1.1/obs-noise-1.1.1-x86_64-linux-gnu.deb",
+      "size": 29332
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.1.1",
+    "forumDate": "2026-10-28",
+    "github": "1.1.1"
+   },
+   "errors": []
+  },
+  "forum:1736": {
+   "name": "OBS-Shaderfilter",
+   "forum": "https://obsproject.com/forum/resources/obs-shaderfilter.1736/",
+   "repo": "exeldro/obs-shaderfilter",
+   "modules": [
+    "obs-shaderfilter"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "2.6.1",
+    "date": "2026-10-24",
+    "assets": [
+     {
+      "name": "obs-shaderfilter-2.6.1-macos-arm64.pkg",
+      "url": "https://github.com/exeldro/obs-shaderfilter/releases/download/2.6.1/obs-shaderfilter-2.6.1-macos-arm64.pkg",
+      "size": 4341507
+     },
+     {
+      "name": "obs-shaderfilter-2.6.1-macos-universal.pkg",
+      "url": "https://github.com/exeldro/obs-shaderfilter/releases/download/2.6.1/obs-shaderfilter-2.6.1-macos-universal.pkg",
+      "size": 4374091
+     },
+     {
+      "name": "obs-shaderfilter-2.6.1-macos-x86_64.pkg",
+      "url": "https://github.com/exeldro/obs-shaderfilter/releases/download/2.6.1/obs-shaderfilter-2.6.1-macos-x86_64.pkg",
+      "size": 4343552
+     },
+     {
+      "name": "obs-shaderfilter-2.6.1-ubuntu-22.04.tar.gz",
+      "url": "https://github.com/exeldro/obs-shaderfilter/releases/download/2.6.1/obs-shaderfilter-2.6.1-ubuntu-22.04.tar.gz",
+      "size": 4404140
+     },
+     {
+      "name": "obs-shaderfilter-2.6.1-windows-installer.exe",
+      "url": "https://github.com/exeldro/obs-shaderfilter/releases/download/2.6.1/obs-shaderfilter-2.6.1-windows-installer.exe",
+      "size": 6589801
+     },
+     {
+      "name": "obs-shaderfilter-2.6.1-windows.zip",
+      "url": "https://github.com/exeldro/obs-shaderfilter/releases/download/2.6.1/obs-shaderfilter-2.6.1-windows.zip",
+      "size": 4795506
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "2.6.1",
+    "forumDate": "2026-10-24",
+    "github": "2.6.1"
+   },
+   "errors": []
+  },
+  "forum:1866": {
+   "name": "OCR - Text Recognition & Detection",
+   "forum": "https://obsproject.com/forum/resources/ocr-text-recognition-detection-built-in-obs.1866/",
+   "repo": "royshil/obs-ocr",
+   "modules": [
+    "obs-ocr"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.0.8",
+    "date": "2024-11-25",
+    "assets": [
+     {
+      "name": "obs-ocr-0.0.8-macos-universal.pkg",
+      "url": "https://github.com/royshil/obs-ocr/releases/download/0.0.8/obs-ocr-0.0.8-macos-universal.pkg",
+      "size": 29038325
+     },
+     {
+      "name": "obs-ocr-0.0.8-source.tar.xz",
+      "url": "https://github.com/royshil/obs-ocr/releases/download/0.0.8/obs-ocr-0.0.8-source.tar.xz",
+      "size": 18664896
+     },
+     {
+      "name": "obs-ocr-0.0.8-windows-x64-Installer.exe",
+      "url": "https://github.com/royshil/obs-ocr/releases/download/0.0.8/obs-ocr-0.0.8-windows-x64-Installer.exe",
+      "size": 20758194
+     },
+     {
+      "name": "obs-ocr-0.0.8-windows-x64.zip",
+      "url": "https://github.com/royshil/obs-ocr/releases/download/0.0.8/obs-ocr-0.0.8-windows-x64.zip",
+      "size": 23110632
+     },
+     {
+      "name": "obs-ocr-0.0.8-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/royshil/obs-ocr/releases/download/0.0.8/obs-ocr-0.0.8-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 445832
+     },
+     {
+      "name": "obs-ocr-0.0.8-x86_64-linux-gnu.deb",
+      "url": "https://github.com/royshil/obs-ocr/releases/download/0.0.8/obs-ocr-0.0.8-x86_64-linux-gnu.deb",
+      "size": 22857402
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "v0.0.8",
+    "forumDate": "2024-11-25",
+    "github": "0.0.8"
+   },
+   "errors": []
+  },
+  "forum:1789": {
+   "name": "Pixel Art",
+   "forum": "https://obsproject.com/forum/resources/pixel-art.1789/",
+   "repo": "dspstanky/pixel-art",
+   "modules": [
+    "pixel-art"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.0.4",
+    "date": "2023-09-26",
+    "assets": [
+     {
+      "name": "pixel-art-0.0.4-macos-universal.pkg",
+      "url": "https://github.com/dspstanky/pixel-art/releases/download/0.0.4/pixel-art-0.0.4-macos-universal.pkg",
+      "size": 408894
+     },
+     {
+      "name": "pixel-art-0.0.4-source.tar.xz",
+      "url": "https://github.com/dspstanky/pixel-art/releases/download/0.0.4/pixel-art-0.0.4-source.tar.xz",
+      "size": 87148
+     },
+     {
+      "name": "pixel-art-0.0.4-windows-64.zip",
+      "url": "https://github.com/dspstanky/pixel-art/releases/download/0.0.4/pixel-art-0.0.4-windows-64.zip",
+      "size": 107907
+     },
+     {
+      "name": "pixel-art-0.0.4-windows-x64-Installer.exe",
+      "url": "https://github.com/dspstanky/pixel-art/releases/download/0.0.4/pixel-art-0.0.4-windows-x64-Installer.exe",
+      "size": 1686585
+     },
+     {
+      "name": "pixel-art-0.0.4-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/dspstanky/pixel-art/releases/download/0.0.4/pixel-art-0.0.4-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 3122
+     },
+     {
+      "name": "pixel-art-0.0.4-x86_64-linux-gnu.deb",
+      "url": "https://github.com/dspstanky/pixel-art/releases/download/0.0.4/pixel-art-0.0.4-x86_64-linux-gnu.deb",
+      "size": 8382
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.0.4",
+    "forumDate": "2023-09-26",
+    "github": "0.0.4"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/psx-fire": {
+   "name": "PSX Fire",
+   "repo": "hjmeneses/psx-fire",
+   "modules": [
+    "psx-fire"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.0",
+    "date": "2026-11-25",
+    "assets": [
+     {
+      "name": "psx-fire-0.1.0-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/psx-fire/releases/download/0.1.0/psx-fire-0.1.0-macos-universal.pkg",
+      "size": 481913
+     },
+     {
+      "name": "psx-fire-0.1.0-source.tar.xz",
+      "url": "https://github.com/hjmeneses/psx-fire/releases/download/0.1.0/psx-fire-0.1.0-source.tar.xz",
+      "size": 34296
+     },
+     {
+      "name": "psx-fire-0.1.0-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/psx-fire/releases/download/0.1.0/psx-fire-0.1.0-windows-x64.zip",
+      "size": 116075
+     },
+     {
+      "name": "psx-fire-0.1.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/psx-fire/releases/download/0.1.0/psx-fire-0.1.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 3136
+     },
+     {
+      "name": "psx-fire-0.1.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/psx-fire/releases/download/0.1.0/psx-fire-0.1.0-x86_64-linux-gnu.deb",
+      "size": 12374
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.1.0"
+   },
+   "errors": []
+  },
+  "forum:1287": {
+   "name": "Pthread Text",
+   "forum": "https://obsproject.com/forum/resources/pthread-text.1287/",
+   "repo": "norihiro/obs-text-pthread",
+   "modules": [
+    "text-pthread"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "3.0.0",
+    "date": "2026-12-05",
+    "assets": [
+     {
+      "name": "obs-studio-plugin-text-pthread-3.0.0-1.fc42.src.rpm",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/obs-studio-plugin-text-pthread-3.0.0-1.fc42.src.rpm",
+      "size": 54975
+     },
+     {
+      "name": "obs-studio-plugin-text-pthread-3.0.0-1.fc42.x86_64.rpm",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/obs-studio-plugin-text-pthread-3.0.0-1.fc42.x86_64.rpm",
+      "size": 34086
+     },
+     {
+      "name": "obs-studio-plugin-text-pthread-3.0.0-1.fc43.src.rpm",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/obs-studio-plugin-text-pthread-3.0.0-1.fc43.src.rpm",
+      "size": 55033
+     },
+     {
+      "name": "obs-studio-plugin-text-pthread-3.0.0-1.fc43.x86_64.rpm",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/obs-studio-plugin-text-pthread-3.0.0-1.fc43.x86_64.rpm",
+      "size": 34017
+     },
+     {
+      "name": "obs-studio-plugin-text-pthread-debuginfo-3.0.0-1.fc42.x86_64.rpm",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/obs-studio-plugin-text-pthread-debuginfo-3.0.0-1.fc42.x86_64.rpm",
+      "size": 53773
+     },
+     {
+      "name": "obs-studio-plugin-text-pthread-debuginfo-3.0.0-1.fc43.x86_64.rpm",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/obs-studio-plugin-text-pthread-debuginfo-3.0.0-1.fc43.x86_64.rpm",
+      "size": 53804
+     },
+     {
+      "name": "obs-studio-plugin-text-pthread-debugsource-3.0.0-1.fc42.x86_64.rpm",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/obs-studio-plugin-text-pthread-debugsource-3.0.0-1.fc42.x86_64.rpm",
+      "size": 18993
+     },
+     {
+      "name": "obs-studio-plugin-text-pthread-debugsource-3.0.0-1.fc43.x86_64.rpm",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/obs-studio-plugin-text-pthread-debugsource-3.0.0-1.fc43.x86_64.rpm",
+      "size": 18993
+     },
+     {
+      "name": "text-pthread-3.0.0-obs27-ubuntu-22.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/text-pthread-3.0.0-obs27-ubuntu-22.04-x86_64.deb",
+      "size": 71094
+     },
+     {
+      "name": "text-pthread-3.0.0-obs28-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/text-pthread-3.0.0-obs28-macos-universal.pkg",
+      "size": 9460670
+     },
+     {
+      "name": "text-pthread-3.0.0-obs28-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/text-pthread-3.0.0-obs28-macos-universal.zip",
+      "size": 9495995
+     },
+     {
+      "name": "text-pthread-3.0.0-obs28-ubuntu-22.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/text-pthread-3.0.0-obs28-ubuntu-22.04-x86_64.deb",
+      "size": 71174
+     },
+     {
+      "name": "text-pthread-3.0.0-obs31-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/text-pthread-3.0.0-obs31-Windows-Installer.exe",
+      "size": 9892088
+     },
+     {
+      "name": "text-pthread-3.0.0-obs31-Windows.zip",
+      "url": "https://github.com/norihiro/obs-text-pthread/releases/download/3.0.0/text-pthread-3.0.0-obs31-Windows.zip",
+      "size": 39729482
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "3.0.0",
+    "forumDate": "2026-12-05",
+    "github": "3.0.0"
+   },
+   "errors": []
+  },
+  "forum:2002": {
+   "name": "Quick Access Utility (QAU)",
+   "forum": "https://obsproject.com/forum/resources/quick-access-utility-qau.2002/",
+   "repo": "FiniteSingularity/obs-quick-access-utility",
+   "modules": [
+    "obs-quick-access-utility"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.1.1",
+    "date": "2026-10-28",
+    "assets": [
+     {
+      "name": "obs-quick-access-utility-1.1.1-macos-universal.pkg",
+      "url": "https://github.com/FiniteSingularity/obs-quick-access-utility/releases/download/1.1.1/obs-quick-access-utility-1.1.1-macos-universal.pkg",
+      "size": 3416605
+     },
+     {
+      "name": "obs-quick-access-utility-1.1.1-source.tar.xz",
+      "url": "https://github.com/FiniteSingularity/obs-quick-access-utility/releases/download/1.1.1/obs-quick-access-utility-1.1.1-source.tar.xz",
+      "size": 113912
+     },
+     {
+      "name": "obs-quick-access-utility-1.1.1-windows-legacy-x64.msi",
+      "url": "https://github.com/FiniteSingularity/obs-quick-access-utility/releases/download/1.1.1/obs-quick-access-utility-1.1.1-windows-legacy-x64.msi",
+      "size": 2043904
+     },
+     {
+      "name": "obs-quick-access-utility-1.1.1-windows-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-quick-access-utility/releases/download/1.1.1/obs-quick-access-utility-1.1.1-windows-legacy-x64.zip",
+      "size": 1523841
+     },
+     {
+      "name": "obs-quick-access-utility-1.1.1-windows-portable-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-quick-access-utility/releases/download/1.1.1/obs-quick-access-utility-1.1.1-windows-portable-legacy-x64.zip",
+      "size": 1523840
+     },
+     {
+      "name": "obs-quick-access-utility-1.1.1-windows-x64.msi",
+      "url": "https://github.com/FiniteSingularity/obs-quick-access-utility/releases/download/1.1.1/obs-quick-access-utility-1.1.1-windows-x64.msi",
+      "size": 2039808
+     },
+     {
+      "name": "obs-quick-access-utility-1.1.1-windows-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-quick-access-utility/releases/download/1.1.1/obs-quick-access-utility-1.1.1-windows-x64.zip",
+      "size": 1523668
+     },
+     {
+      "name": "obs-quick-access-utility-1.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/obs-quick-access-utility/releases/download/1.1.1/obs-quick-access-utility-1.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 22714
+     },
+     {
+      "name": "obs-quick-access-utility-1.1.1-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/obs-quick-access-utility/releases/download/1.1.1/obs-quick-access-utility-1.1.1-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "size": 22716
+     },
+     {
+      "name": "obs-quick-access-utility-1.1.1-x86_64-linux-gnu-legacy.deb",
+      "url": "https://github.com/FiniteSingularity/obs-quick-access-utility/releases/download/1.1.1/obs-quick-access-utility-1.1.1-x86_64-linux-gnu-legacy.deb",
+      "size": 177630
+     },
+     {
+      "name": "obs-quick-access-utility-1.1.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/FiniteSingularity/obs-quick-access-utility/releases/download/1.1.1/obs-quick-access-utility-1.1.1-x86_64-linux-gnu.deb",
+      "size": 177700
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.1.1",
+    "forumDate": "2026-10-28",
+    "github": "1.1.1"
+   },
+   "errors": []
+  },
+  "forum:2134": {
+   "name": "Record Rename",
+   "forum": "https://obsproject.com/forum/resources/record-rename.2134/",
+   "modules": [
+    "record-rename"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.3",
+    "date": "2025-11-24",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/2134/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.1.3",
+    "forumDate": "2025-11-24"
+   },
+   "errors": []
+  },
+  "forum:1008": {
+   "name": "Recursion Effect",
+   "forum": "https://obsproject.com/forum/resources/recursion-effect.1008/",
+   "modules": [
+    "recursion-effect"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.0",
+    "date": "2024-01-08",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1008/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.1.0",
+    "forumDate": "2024-01-08"
+   },
+   "errors": []
+  },
+  "forum:2312": {
+   "name": "Reorderable Audio Mixer",
+   "forum": "https://obsproject.com/forum/resources/reorderable-audio-mixer.2312/",
+   "repo": "FwogStudios/reorderable-audio-mixer",
+   "modules": [
+    "reorderable-audio-mixer"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.2.0",
+    "date": "2026-10-27",
+    "assets": [
+     {
+      "name": "reorderable-audio-mixer-1.2.0-windows-x64-plugins-dir.zip",
+      "url": "https://github.com/FwogStudios/reorderable-audio-mixer/releases/download/1.2.0/reorderable-audio-mixer-1.2.0-windows-x64-plugins-dir.zip",
+      "size": 1065937
+     },
+     {
+      "name": "reorderable-audio-mixer-1.2.0-windows-x64.zip",
+      "url": "https://github.com/FwogStudios/reorderable-audio-mixer/releases/download/1.2.0/reorderable-audio-mixer-1.2.0-windows-x64.zip",
+      "size": 1066071
+     },
+     {
+      "name": "reorderable-audio-mixer-1.2.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/FwogStudios/reorderable-audio-mixer/releases/download/1.2.0/reorderable-audio-mixer-1.2.0-x86_64-linux-gnu.deb",
+      "size": 64898
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.2.0",
+    "forumDate": "2026-10-28",
+    "github": "1.2.0"
+   },
+   "errors": []
+  },
+  "forum:686": {
+   "name": "Replay Source",
+   "forum": "https://obsproject.com/forum/resources/replay-source.686/",
+   "repo": "exeldro/obs-replay-source",
+   "modules": [
+    "replay-source"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.8.2",
+    "date": "2026-11-02",
+    "assets": [
+     {
+      "name": "replay-source-1.8.2-macos-arm64.pkg",
+      "url": "https://github.com/exeldro/obs-replay-source/releases/download/1.8.2/replay-source-1.8.2-macos-arm64.pkg",
+      "size": 41398
+     },
+     {
+      "name": "replay-source-1.8.2-macos-universal.pkg",
+      "url": "https://github.com/exeldro/obs-replay-source/releases/download/1.8.2/replay-source-1.8.2-macos-universal.pkg",
+      "size": 75707
+     },
+     {
+      "name": "replay-source-1.8.2-macos-x86_64.pkg",
+      "url": "https://github.com/exeldro/obs-replay-source/releases/download/1.8.2/replay-source-1.8.2-macos-x86_64.pkg",
+      "size": 43747
+     },
+     {
+      "name": "replay-source-1.8.2-ubuntu-22.04.tar.gz",
+      "url": "https://github.com/exeldro/obs-replay-source/releases/download/1.8.2/replay-source-1.8.2-ubuntu-22.04.tar.gz",
+      "size": 146793
+     },
+     {
+      "name": "replay-source-1.8.2-windows-installer.exe",
+      "url": "https://github.com/exeldro/obs-replay-source/releases/download/1.8.2/replay-source-1.8.2-windows-installer.exe",
+      "size": 2298206
+     },
+     {
+      "name": "replay-source-1.8.2-windows.zip",
+      "url": "https://github.com/exeldro/obs-replay-source/releases/download/1.8.2/replay-source-1.8.2-windows.zip",
+      "size": 405040
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.8.2",
+    "forumDate": "2026-11-02",
+    "github": "1.8.2"
+   },
+   "errors": []
+  },
+  "forum:1972": {
+   "name": "Retro Effects",
+   "forum": "https://obsproject.com/forum/resources/retro-effects.1972/",
+   "repo": "FiniteSingularity/obs-retro-effects",
+   "modules": [
+    "obs-retro-effects"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.1.1",
+    "date": "2026-10-24",
+    "assets": [
+     {
+      "name": "obs-retro-effects-1.1.1-macos-universal.pkg",
+      "url": "https://github.com/FiniteSingularity/obs-retro-effects/releases/download/1.1.1/obs-retro-effects-1.1.1-macos-universal.pkg",
+      "size": 823094
+     },
+     {
+      "name": "obs-retro-effects-1.1.1-source.tar.xz",
+      "url": "https://github.com/FiniteSingularity/obs-retro-effects/releases/download/1.1.1/obs-retro-effects-1.1.1-source.tar.xz",
+      "size": 211180
+     },
+     {
+      "name": "obs-retro-effects-1.1.1-windows-legacy-x64.msi",
+      "url": "https://github.com/FiniteSingularity/obs-retro-effects/releases/download/1.1.1/obs-retro-effects-1.1.1-windows-legacy-x64.msi",
+      "size": 1159168
+     },
+     {
+      "name": "obs-retro-effects-1.1.1-windows-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-retro-effects/releases/download/1.1.1/obs-retro-effects-1.1.1-windows-legacy-x64.zip",
+      "size": 390670
+     },
+     {
+      "name": "obs-retro-effects-1.1.1-windows-portable-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-retro-effects/releases/download/1.1.1/obs-retro-effects-1.1.1-windows-portable-legacy-x64.zip",
+      "size": 392976
+     },
+     {
+      "name": "obs-retro-effects-1.1.1-windows-x64.msi",
+      "url": "https://github.com/FiniteSingularity/obs-retro-effects/releases/download/1.1.1/obs-retro-effects-1.1.1-windows-x64.msi",
+      "size": 1159168
+     },
+     {
+      "name": "obs-retro-effects-1.1.1-windows-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-retro-effects/releases/download/1.1.1/obs-retro-effects-1.1.1-windows-x64.zip",
+      "size": 390631
+     },
+     {
+      "name": "obs-retro-effects-1.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/obs-retro-effects/releases/download/1.1.1/obs-retro-effects-1.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 6126
+     },
+     {
+      "name": "obs-retro-effects-1.1.1-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/obs-retro-effects/releases/download/1.1.1/obs-retro-effects-1.1.1-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "size": 6126
+     },
+     {
+      "name": "obs-retro-effects-1.1.1-x86_64-linux-gnu-legacy.deb",
+      "url": "https://github.com/FiniteSingularity/obs-retro-effects/releases/download/1.1.1/obs-retro-effects-1.1.1-x86_64-linux-gnu-legacy.deb",
+      "size": 162088
+     },
+     {
+      "name": "obs-retro-effects-1.1.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/FiniteSingularity/obs-retro-effects/releases/download/1.1.1/obs-retro-effects-1.1.1-x86_64-linux-gnu.deb",
+      "size": 162168
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.1.1",
+    "forumDate": "2026-10-24",
+    "github": "1.1.1"
+   },
+   "errors": []
+  },
+  "forum:1813": {
+   "name": "RewardsTheater",
+   "forum": "https://obsproject.com/forum/resources/rewardstheater.1813/",
+   "repo": "gottagofaster236/RewardsTheater",
+   "modules": [
+    "RewardsTheater"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.1.5",
+    "date": "2026-06-24",
+    "assets": [
+     {
+      "name": "RewardsTheater-1.1.5-macos-universal.pkg",
+      "url": "https://github.com/gottagofaster236/RewardsTheater/releases/download/1.1.5/RewardsTheater-1.1.5-macos-universal.pkg",
+      "size": 20038004
+     },
+     {
+      "name": "RewardsTheater-1.1.5-windows-x64.zip",
+      "url": "https://github.com/gottagofaster236/RewardsTheater/releases/download/1.1.5/RewardsTheater-1.1.5-windows-x64.zip",
+      "size": 15746680
+     },
+     {
+      "name": "RewardsTheater-1.1.5-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/gottagofaster236/RewardsTheater/releases/download/1.1.5/RewardsTheater-1.1.5-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 195438
+     },
+     {
+      "name": "RewardsTheater-1.1.5-x86_64-linux-gnu.deb",
+      "url": "https://github.com/gottagofaster236/RewardsTheater/releases/download/1.1.5/RewardsTheater-1.1.5-x86_64-linux-gnu.deb",
+      "size": 882104
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.1.5",
+    "forumDate": "2026-06-24",
+    "github": "1.1.5"
+   },
+   "errors": []
+  },
+  "forum:1434": {
+   "name": "Scene Collection Manager",
+   "forum": "https://obsproject.com/forum/resources/scene-collection-manager.1434/",
+   "modules": [
+    "scene-collection-manager"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.2.0",
+    "date": "2026-04-11",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1434/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.2.0",
+    "forumDate": "2026-04-11"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/scene-explorer": {
+   "name": "Scene Explorer",
+   "repo": "hjmeneses/scene-explorer",
+   "modules": [
+    "scene-explorer"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.2.0",
+    "date": "2026-12-14",
+    "assets": [
+     {
+      "name": "scene-explorer-0.2.0-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/scene-explorer/releases/download/0.2.0/scene-explorer-0.2.0-macos-universal.pkg",
+      "size": 1445640
+     },
+     {
+      "name": "scene-explorer-0.2.0-source.tar.xz",
+      "url": "https://github.com/hjmeneses/scene-explorer/releases/download/0.2.0/scene-explorer-0.2.0-source.tar.xz",
+      "size": 54664
+     },
+     {
+      "name": "scene-explorer-0.2.0-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/scene-explorer/releases/download/0.2.0/scene-explorer-0.2.0-windows-x64.zip",
+      "size": 963622
+     },
+     {
+      "name": "scene-explorer-0.2.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/scene-explorer/releases/download/0.2.0/scene-explorer-0.2.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 9520
+     },
+     {
+      "name": "scene-explorer-0.2.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/scene-explorer/releases/download/0.2.0/scene-explorer-0.2.0-x86_64-linux-gnu.deb",
+      "size": 56494
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.2.0"
+   },
+   "errors": []
+  },
+  "forum:1398": {
+   "name": "Scene Notes Dock",
+   "forum": "https://obsproject.com/forum/resources/scene-notes-dock.1398/",
+   "modules": [
+    "scene-notes-dock"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.3.0",
+    "date": "2025-09-23",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1398/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.3.0",
+    "forumDate": "2025-09-23"
+   },
+   "errors": []
+  },
+  "forum:1500": {
+   "name": "Scene Tree View",
+   "forum": "https://obsproject.com/forum/resources/scene-tree-folder-plugin-for-obs-studio.1500/",
+   "repo": "DigitOtter/obs_scene_tree_view",
+   "modules": [
+    "obs_scene_tree_view"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.6",
+    "date": "2023-08-21",
+    "assets": [
+     {
+      "name": "obs_scene_tree_view_win_v0_1_6.zip",
+      "url": "https://github.com/DigitOtter/obs_scene_tree_view/releases/download/v0.1.6/obs_scene_tree_view_win_v0_1_6.zip",
+      "size": 43816
+     },
+     {
+      "name": "obs_scene_tree_view_win_v0_1_6.zip.asc",
+      "url": "https://github.com/DigitOtter/obs_scene_tree_view/releases/download/v0.1.6/obs_scene_tree_view_win_v0_1_6.zip.asc",
+      "size": 252
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.1.5",
+    "forumDate": "2022-09-03",
+    "github": "0.1.6"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/schnusky-depth-engine": {
+   "name": "Schnusky Depth Engine",
+   "repo": "hjmeneses/schnusky-depth-engine",
+   "modules": [
+    "schnusky-depth-engine"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.0",
+    "date": "2026-12-11",
+    "assets": [
+     {
+      "name": "schnusky-depth-engine-0.1.0-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/schnusky-depth-engine/releases/download/0.1.0/schnusky-depth-engine-0.1.0-macos-universal.pkg",
+      "size": 10460390
+     },
+     {
+      "name": "schnusky-depth-engine-0.1.0-source.tar.xz",
+      "url": "https://github.com/hjmeneses/schnusky-depth-engine/releases/download/0.1.0/schnusky-depth-engine-0.1.0-source.tar.xz",
+      "size": 116572
+     },
+     {
+      "name": "schnusky-depth-engine-0.1.0-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/schnusky-depth-engine/releases/download/0.1.0/schnusky-depth-engine-0.1.0-windows-x64.zip",
+      "size": 6032508
+     },
+     {
+      "name": "schnusky-depth-engine-0.1.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/schnusky-depth-engine/releases/download/0.1.0/schnusky-depth-engine-0.1.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 6616
+     },
+     {
+      "name": "schnusky-depth-engine-0.1.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/schnusky-depth-engine/releases/download/0.1.0/schnusky-depth-engine-0.1.0-x86_64-linux-gnu.deb",
+      "size": 8041164
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.1.0"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/schnusky-fx": {
+   "name": "Schnusky FX Engine",
+   "repo": "hjmeneses/schnusky-fx",
+   "modules": [
+    "schnusky-fx"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.2",
+    "date": "2026-12-11",
+    "assets": [
+     {
+      "name": "schnusky-fx-0.1.2-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/schnusky-fx/releases/download/0.1.2/schnusky-fx-0.1.2-macos-universal.pkg",
+      "size": 596595
+     },
+     {
+      "name": "schnusky-fx-0.1.2-source.tar.xz",
+      "url": "https://github.com/hjmeneses/schnusky-fx/releases/download/0.1.2/schnusky-fx-0.1.2-source.tar.xz",
+      "size": 440172
+     },
+     {
+      "name": "schnusky-fx-0.1.2-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/schnusky-fx/releases/download/0.1.2/schnusky-fx-0.1.2-windows-x64.zip",
+      "size": 203816
+     },
+     {
+      "name": "schnusky-fx-0.1.2-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/schnusky-fx/releases/download/0.1.2/schnusky-fx-0.1.2-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 4552
+     },
+     {
+      "name": "schnusky-fx-0.1.2-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/schnusky-fx/releases/download/0.1.2/schnusky-fx-0.1.2-x86_64-linux-gnu.deb",
+      "size": 55722
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.1.2"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/schnusky-jxl": {
+   "name": "Schnusky JXL",
+   "repo": "hjmeneses/schnusky-jxl",
+   "modules": [
+    "schnusky-jxl"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.1",
+    "date": "2026-12-14",
+    "assets": [
+     {
+      "name": "schnusky-jxl-0.1.1-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/schnusky-jxl/releases/download/0.1.1/schnusky-jxl-0.1.1-macos-universal.pkg",
+      "size": 11084183
+     },
+     {
+      "name": "schnusky-jxl-0.1.1-source.tar.xz",
+      "url": "https://github.com/hjmeneses/schnusky-jxl/releases/download/0.1.1/schnusky-jxl-0.1.1-source.tar.xz",
+      "size": 891528
+     },
+     {
+      "name": "schnusky-jxl-0.1.1-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/schnusky-jxl/releases/download/0.1.1/schnusky-jxl-0.1.1-windows-x64.zip",
+      "size": 3849394
+     },
+     {
+      "name": "schnusky-jxl-0.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/schnusky-jxl/releases/download/0.1.1/schnusky-jxl-0.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 48418
+     },
+     {
+      "name": "schnusky-jxl-0.1.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/schnusky-jxl/releases/download/0.1.1/schnusky-jxl-0.1.1-x86_64-linux-gnu.deb",
+      "size": 787206
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.1.1"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/schnusky-loupe": {
+   "name": "Schnusky Loupe for OBS",
+   "repo": "hjmeneses/schnusky-loupe",
+   "modules": [
+    "schnusky-loupe"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.2.0",
+    "date": "2026-12-07",
+    "assets": [
+     {
+      "name": "schnusky-loupe-0.2.0-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/schnusky-loupe/releases/download/0.2.0/schnusky-loupe-0.2.0-macos-universal.pkg",
+      "size": 501330
+     },
+     {
+      "name": "schnusky-loupe-0.2.0-source.tar.xz",
+      "url": "https://github.com/hjmeneses/schnusky-loupe/releases/download/0.2.0/schnusky-loupe-0.2.0-source.tar.xz",
+      "size": 632408
+     },
+     {
+      "name": "schnusky-loupe-0.2.0-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/schnusky-loupe/releases/download/0.2.0/schnusky-loupe-0.2.0-windows-x64.zip",
+      "size": 148478
+     },
+     {
+      "name": "schnusky-loupe-0.2.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/schnusky-loupe/releases/download/0.2.0/schnusky-loupe-0.2.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 3394
+     },
+     {
+      "name": "schnusky-loupe-0.2.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/schnusky-loupe/releases/download/0.2.0/schnusky-loupe-0.2.0-x86_64-linux-gnu.deb",
+      "size": 17230
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.2.0"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/schnusky-natural-pitch": {
+   "name": "Schnusky Natural Pitch",
+   "repo": "hjmeneses/schnusky-natural-pitch",
+   "modules": [
+    "schnusky-natural-pitch"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.2",
+    "date": "2026-12-14",
+    "assets": [
+     {
+      "name": "schnusky-natural-pitch-0.1.2-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/schnusky-natural-pitch/releases/download/0.1.2/schnusky-natural-pitch-0.1.2-macos-universal.pkg",
+      "size": 2167824
+     },
+     {
+      "name": "schnusky-natural-pitch-0.1.2-source.tar.xz",
+      "url": "https://github.com/hjmeneses/schnusky-natural-pitch/releases/download/0.1.2/schnusky-natural-pitch-0.1.2-source.tar.xz",
+      "size": 2195820
+     },
+     {
+      "name": "schnusky-natural-pitch-0.1.2-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/schnusky-natural-pitch/releases/download/0.1.2/schnusky-natural-pitch-0.1.2-windows-x64.zip",
+      "size": 1366893
+     },
+     {
+      "name": "schnusky-natural-pitch-0.1.2-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/schnusky-natural-pitch/releases/download/0.1.2/schnusky-natural-pitch-0.1.2-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 14076
+     },
+     {
+      "name": "schnusky-natural-pitch-0.1.2-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/schnusky-natural-pitch/releases/download/0.1.2/schnusky-natural-pitch-0.1.2-x86_64-linux-gnu.deb",
+      "size": 128184
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.1.2"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/schnusky-perfect-pitch": {
+   "name": "Schnusky Perfect Pitch",
+   "repo": "hjmeneses/schnusky-perfect-pitch",
+   "modules": [
+    "schnusky-perfect-pitch"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.0",
+    "date": "2026-12-15",
+    "assets": [
+     {
+      "name": "schnusky-perfect-pitch-0.1.0-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/schnusky-perfect-pitch/releases/download/0.1.0/schnusky-perfect-pitch-0.1.0-macos-universal.pkg",
+      "size": 230400
+     },
+     {
+      "name": "schnusky-perfect-pitch-0.1.0-source.tar.xz",
+      "url": "https://github.com/hjmeneses/schnusky-perfect-pitch/releases/download/0.1.0/schnusky-perfect-pitch-0.1.0-source.tar.xz",
+      "size": 51988
+     },
+     {
+      "name": "schnusky-perfect-pitch-0.1.0-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/schnusky-perfect-pitch/releases/download/0.1.0/schnusky-perfect-pitch-0.1.0-windows-x64.zip",
+      "size": 189239
+     },
+     {
+      "name": "schnusky-perfect-pitch-0.1.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/schnusky-perfect-pitch/releases/download/0.1.0/schnusky-perfect-pitch-0.1.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 4432
+     },
+     {
+      "name": "schnusky-perfect-pitch-0.1.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/schnusky-perfect-pitch/releases/download/0.1.0/schnusky-perfect-pitch-0.1.0-x86_64-linux-gnu.deb",
+      "size": 22108
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.1.0"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/schnusky-plugin-manager": {
+   "name": "Schnusky Plugin Manager",
+   "repo": "hjmeneses/schnusky-plugin-manager",
+   "modules": [
+    "schnusky-plugin-manager"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.2.0",
+    "date": "2026-12-21",
+    "assets": [
+     {
+      "name": "schnusky-plugin-manager-0.2.0-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/schnusky-plugin-manager/releases/download/0.2.0/schnusky-plugin-manager-0.2.0-macos-universal.pkg",
+      "size": 6594769
+     },
+     {
+      "name": "schnusky-plugin-manager-0.2.0-source.tar.xz",
+      "url": "https://github.com/hjmeneses/schnusky-plugin-manager/releases/download/0.2.0/schnusky-plugin-manager-0.2.0-source.tar.xz",
+      "size": 108636
+     },
+     {
+      "name": "schnusky-plugin-manager-0.2.0-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/schnusky-plugin-manager/releases/download/0.2.0/schnusky-plugin-manager-0.2.0-windows-x64.zip",
+      "size": 2902952
+     },
+     {
+      "name": "schnusky-plugin-manager-0.2.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/schnusky-plugin-manager/releases/download/0.2.0/schnusky-plugin-manager-0.2.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 30036
+     },
+     {
+      "name": "schnusky-plugin-manager-0.2.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/schnusky-plugin-manager/releases/download/0.2.0/schnusky-plugin-manager-0.2.0-x86_64-linux-gnu.deb",
+      "size": 419090
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.2.0"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/schnusky-squircle": {
+   "name": "Schnusky Squircle for OBS",
+   "repo": "hjmeneses/schnusky-squircle",
+   "modules": [
+    "squircle"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.1",
+    "date": "2026-12-14",
+    "assets": [
+     {
+      "name": "squircle-0.1.1-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/schnusky-squircle/releases/download/0.1.1/squircle-0.1.1-macos-universal.pkg",
+      "size": 467420
+     },
+     {
+      "name": "squircle-0.1.1-source.tar.xz",
+      "url": "https://github.com/hjmeneses/schnusky-squircle/releases/download/0.1.1/squircle-0.1.1-source.tar.xz",
+      "size": 57712
+     },
+     {
+      "name": "squircle-0.1.1-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/schnusky-squircle/releases/download/0.1.1/squircle-0.1.1-windows-x64.zip",
+      "size": 105048
+     },
+     {
+      "name": "squircle-0.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/schnusky-squircle/releases/download/0.1.1/squircle-0.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 2892
+     },
+     {
+      "name": "squircle-0.1.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/schnusky-squircle/releases/download/0.1.1/squircle-0.1.1-x86_64-linux-gnu.deb",
+      "size": 8234
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.1.1"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/shader-dock": {
+   "name": "Shader Dock",
+   "repo": "hjmeneses/shader-dock",
+   "modules": [
+    "shader-dock"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.3.0",
+    "date": "2026-12-21",
+    "assets": [
+     {
+      "name": "shader-dock-0.3.0-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.3.0/shader-dock-0.3.0-macos-universal.pkg",
+      "size": 2919512
+     },
+     {
+      "name": "shader-dock-0.3.0-source.tar.xz",
+      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.3.0/shader-dock-0.3.0-source.tar.xz",
+      "size": 223328
+     },
+     {
+      "name": "shader-dock-0.3.0-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.3.0/shader-dock-0.3.0-windows-x64.zip",
+      "size": 1613277
+     },
+     {
+      "name": "shader-dock-0.3.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.3.0/shader-dock-0.3.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 19280
+     },
+     {
+      "name": "shader-dock-0.3.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.3.0/shader-dock-0.3.0-x86_64-linux-gnu.deb",
+      "size": 223096
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.3.0"
+   },
+   "errors": []
+  },
+  "forum:2114": {
+   "name": "Shadertastic",
+   "forum": "https://obsproject.com/forum/resources/shadertastic.2114/",
+   "repo": "xurei/shadertastic",
+   "modules": [
+    "shadertastic"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.3.1",
+    "date": "2026-10-20",
+    "assets": [
+     {
+      "name": "shadertastic-1.3.1-macos-universal.pkg",
+      "url": "https://github.com/xurei/shadertastic/releases/download/1.3.1/shadertastic-1.3.1-macos-universal.pkg",
+      "size": 27341376
+     },
+     {
+      "name": "shadertastic-1.3.1-source.tar.xz",
+      "url": "https://github.com/xurei/shadertastic/releases/download/1.3.1/shadertastic-1.3.1-source.tar.xz",
+      "size": 7179008
+     },
+     {
+      "name": "shadertastic-1.3.1-windows-x64.exe",
+      "url": "https://github.com/xurei/shadertastic/releases/download/1.3.1/shadertastic-1.3.1-windows-x64.exe",
+      "size": 14519464
+     },
+     {
+      "name": "shadertastic-1.3.1-windows-x64.zip",
+      "url": "https://github.com/xurei/shadertastic/releases/download/1.3.1/shadertastic-1.3.1-windows-x64.zip",
+      "size": 13177580
+     },
+     {
+      "name": "shadertastic-1.3.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/xurei/shadertastic/releases/download/1.3.1/shadertastic-1.3.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 5746550
+     },
+     {
+      "name": "shadertastic-1.3.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/xurei/shadertastic/releases/download/1.3.1/shadertastic-1.3.1-x86_64-linux-gnu.deb",
+      "size": 14015408
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.3.1",
+    "forumDate": "2026-10-20",
+    "github": "1.3.1"
+   },
+   "errors": []
+  },
+  "forum:1725": {
+   "name": "Shutdown Plugin",
+   "forum": "https://obsproject.com/forum/resources/shutdown-plugin.1725/",
+   "repo": "noris-plugins-for-obs/shutdown-plugin",
+   "modules": [
+    "shutdown-plugin"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.4.0",
+    "date": "2026-11-01",
+    "assets": [
+     {
+      "name": "shutdown-plugin-0.4.0-obs28-ubuntu-22.04-x86_64.deb",
+      "url": "https://github.com/noris-plugins-for-obs/shutdown-plugin/releases/download/0.4.0/shutdown-plugin-0.4.0-obs28-ubuntu-22.04-x86_64.deb",
+      "size": 151818
+     },
+     {
+      "name": "shutdown-plugin-0.4.0-obs28-Windows-x64-Installer.exe",
+      "url": "https://github.com/noris-plugins-for-obs/shutdown-plugin/releases/download/0.4.0/shutdown-plugin-0.4.0-obs28-Windows-x64-Installer.exe",
+      "size": 2171760
+     },
+     {
+      "name": "shutdown-plugin-0.4.0-obs28-Windows-x64.zip",
+      "url": "https://github.com/noris-plugins-for-obs/shutdown-plugin/releases/download/0.4.0/shutdown-plugin-0.4.0-obs28-Windows-x64.zip",
+      "size": 1525940
+     },
+     {
+      "name": "shutdown-plugin-0.4.0-obs31-ubuntu-24.04-x86_64.deb",
+      "url": "https://github.com/noris-plugins-for-obs/shutdown-plugin/releases/download/0.4.0/shutdown-plugin-0.4.0-obs31-ubuntu-24.04-x86_64.deb",
+      "size": 158010
+     },
+     {
+      "name": "shutdown-plugin-0.4.0-obs31-Windows-x64-Installer.exe",
+      "url": "https://github.com/noris-plugins-for-obs/shutdown-plugin/releases/download/0.4.0/shutdown-plugin-0.4.0-obs31-Windows-x64-Installer.exe",
+      "size": 2184112
+     },
+     {
+      "name": "shutdown-plugin-0.4.0-obs31-Windows-x64.zip",
+      "url": "https://github.com/noris-plugins-for-obs/shutdown-plugin/releases/download/0.4.0/shutdown-plugin-0.4.0-obs31-Windows-x64.zip",
+      "size": 1575092
+     },
+     {
+      "name": "shutdown-plugin-0.4.0-obs32-Windows-arm64-Installer.exe",
+      "url": "https://github.com/noris-plugins-for-obs/shutdown-plugin/releases/download/0.4.0/shutdown-plugin-0.4.0-obs32-Windows-arm64-Installer.exe",
+      "size": 2201648
+     },
+     {
+      "name": "shutdown-plugin-0.4.0-obs32-Windows-arm64.zip",
+      "url": "https://github.com/noris-plugins-for-obs/shutdown-plugin/releases/download/0.4.0/shutdown-plugin-0.4.0-obs32-Windows-arm64.zip",
+      "size": 1731764
+     },
+     {
+      "name": "shutdown-plugin-0.4.0-obs33-ubuntu-26.04-x86_64.deb",
+      "url": "https://github.com/noris-plugins-for-obs/shutdown-plugin/releases/download/0.4.0/shutdown-plugin-0.4.0-obs33-ubuntu-26.04-x86_64.deb",
+      "size": 167542
+     },
+     {
+      "name": "shutdown-plugin-0.4.0-obs33-Windows-arm64-Installer.exe",
+      "url": "https://github.com/noris-plugins-for-obs/shutdown-plugin/releases/download/0.4.0/shutdown-plugin-0.4.0-obs33-Windows-arm64-Installer.exe",
+      "size": 2214720
+     },
+     {
+      "name": "shutdown-plugin-0.4.0-obs33-Windows-arm64.zip",
+      "url": "https://github.com/noris-plugins-for-obs/shutdown-plugin/releases/download/0.4.0/shutdown-plugin-0.4.0-obs33-Windows-arm64.zip",
+      "size": 1805208
+     },
+     {
+      "name": "shutdown-plugin-0.4.0-obs33-Windows-x64-Installer.exe",
+      "url": "https://github.com/noris-plugins-for-obs/shutdown-plugin/releases/download/0.4.0/shutdown-plugin-0.4.0-obs33-Windows-x64-Installer.exe",
+      "size": 2197024
+     },
+     {
+      "name": "shutdown-plugin-0.4.0-obs33-Windows-x64.zip",
+      "url": "https://github.com/noris-plugins-for-obs/shutdown-plugin/releases/download/0.4.0/shutdown-plugin-0.4.0-obs33-Windows-x64.zip",
+      "size": 1664408
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.3.0",
+    "forumDate": "2025-12-20",
+    "github": "0.4.0"
+   },
+   "errors": []
+  },
+  "forum:1470": {
+   "name": "Soundboard Dock",
+   "forum": "https://obsproject.com/forum/resources/soundboard-dock.1470/",
+   "repo": "cg2121/obs-soundboard",
+   "modules": [
+    "obs-soundboard"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "2.0.0",
+    "date": "2025-06-12",
+    "assets": [
+     {
+      "name": "obs-soundboard-2.0.0-macos-universal.pkg",
+      "url": "https://github.com/cg2121/obs-soundboard/releases/download/2.0.0/obs-soundboard-2.0.0-macos-universal.pkg",
+      "size": 2000642
+     },
+     {
+      "name": "obs-soundboard-2.0.0-source.tar.xz",
+      "url": "https://github.com/cg2121/obs-soundboard/releases/download/2.0.0/obs-soundboard-2.0.0-source.tar.xz",
+      "size": 41860
+     },
+     {
+      "name": "obs-soundboard-2.0.0-windows-x64-Installer.exe",
+      "url": "https://github.com/cg2121/obs-soundboard/releases/download/2.0.0/obs-soundboard-2.0.0-windows-x64-Installer.exe",
+      "size": 2552336
+     },
+     {
+      "name": "obs-soundboard-2.0.0-windows-x64-Portable.zip",
+      "url": "https://github.com/cg2121/obs-soundboard/releases/download/2.0.0/obs-soundboard-2.0.0-windows-x64-Portable.zip",
+      "size": 1125304
+     },
+     {
+      "name": "obs-soundboard-2.0.0-windows-x64.zip",
+      "url": "https://github.com/cg2121/obs-soundboard/releases/download/2.0.0/obs-soundboard-2.0.0-windows-x64.zip",
+      "size": 1125288
+     },
+     {
+      "name": "obs-soundboard-2.0.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/cg2121/obs-soundboard/releases/download/2.0.0/obs-soundboard-2.0.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 18274
+     },
+     {
+      "name": "obs-soundboard-2.0.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/cg2121/obs-soundboard/releases/download/2.0.0/obs-soundboard-2.0.0-x86_64-linux-gnu.deb",
+      "size": 68320
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "2.0.0",
+    "forumDate": "2025-06-11",
+    "github": "2.0.0"
+   },
+   "errors": []
+  },
+  "forum:1632": {
+   "name": "Source Clone",
+   "forum": "https://obsproject.com/forum/resources/source-clone.1632/",
+   "modules": [
+    "source-clone"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.2.3",
+    "date": "2026-03-13",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1632/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.2.3",
+    "forumDate": "2026-03-13"
+   },
+   "errors": []
+  },
+  "forum:1261": {
+   "name": "Source Copy",
+   "forum": "https://obsproject.com/forum/resources/source-copy.1261/",
+   "repo": "exeldro/obs-source-copy",
+   "modules": [
+    "source-copy"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.4.0",
+    "date": "2026-11-15",
+    "assets": [
+     {
+      "name": "source-copy-0.4.0-macos-universal.pkg",
+      "url": "https://github.com/exeldro/obs-source-copy/releases/download/0.4.0/source-copy-0.4.0-macos-universal.pkg",
+      "size": 933735
+     },
+     {
+      "name": "source-copy-0.4.0-source.tar.xz",
+      "url": "https://github.com/exeldro/obs-source-copy/releases/download/0.4.0/source-copy-0.4.0-source.tar.xz",
+      "size": 39116
+     },
+     {
+      "name": "source-copy-0.4.0-windows-installer.exe",
+      "url": "https://github.com/exeldro/obs-source-copy/releases/download/0.4.0/source-copy-0.4.0-windows-installer.exe",
+      "size": 2974634
+     },
+     {
+      "name": "source-copy-0.4.0-windows-OBS33.zip",
+      "url": "https://github.com/exeldro/obs-source-copy/releases/download/0.4.0/source-copy-0.4.0-windows-OBS33.zip",
+      "size": 1497273
+     },
+     {
+      "name": "source-copy-0.4.0-windows-programdata.zip",
+      "url": "https://github.com/exeldro/obs-source-copy/releases/download/0.4.0/source-copy-0.4.0-windows-programdata.zip",
+      "size": 1497293
+     },
+     {
+      "name": "source-copy-0.4.0-windows.zip",
+      "url": "https://github.com/exeldro/obs-source-copy/releases/download/0.4.0/source-copy-0.4.0-windows.zip",
+      "size": 1497423
+     },
+     {
+      "name": "source-copy-0.4.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/exeldro/obs-source-copy/releases/download/0.4.0/source-copy-0.4.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 6930
+     },
+     {
+      "name": "source-copy-0.4.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/exeldro/obs-source-copy/releases/download/0.4.0/source-copy-0.4.0-x86_64-linux-gnu.deb",
+      "size": 36526
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.4.0",
+    "forumDate": "2026-11-15",
+    "github": "0.4.0"
+   },
+   "errors": []
+  },
+  "forum:1628": {
+   "name": "Source Defaults",
+   "forum": "https://obsproject.com/forum/resources/source-defaults.1628/",
+   "repo": "CodeYan01/source-defaults",
+   "modules": [
+    "source-defaults"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.2.0",
+    "date": "2025-10-16",
+    "assets": [
+     {
+      "name": "source-defaults-1.2.0-macos-universal.pkg",
+      "url": "https://github.com/CodeYan01/source-defaults/releases/download/1.2.0/source-defaults-1.2.0-macos-universal.pkg",
+      "size": 470383
+     },
+     {
+      "name": "source-defaults-1.2.0-source.tar.xz",
+      "url": "https://github.com/CodeYan01/source-defaults/releases/download/1.2.0/source-defaults-1.2.0-source.tar.xz",
+      "size": 35352
+     },
+     {
+      "name": "source-defaults-1.2.0-windows-x64-Installer.exe",
+      "url": "https://github.com/CodeYan01/source-defaults/releases/download/1.2.0/source-defaults-1.2.0-windows-x64-Installer.exe",
+      "size": 2025272
+     },
+     {
+      "name": "source-defaults-1.2.0-windows-x64-Portable.zip",
+      "url": "https://github.com/CodeYan01/source-defaults/releases/download/1.2.0/source-defaults-1.2.0-windows-x64-Portable.zip",
+      "size": 123031
+     },
+     {
+      "name": "source-defaults-1.2.0-windows-x64.zip",
+      "url": "https://github.com/CodeYan01/source-defaults/releases/download/1.2.0/source-defaults-1.2.0-windows-x64.zip",
+      "size": 123021
+     },
+     {
+      "name": "source-defaults-1.2.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/CodeYan01/source-defaults/releases/download/1.2.0/source-defaults-1.2.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 3636
+     },
+     {
+      "name": "source-defaults-1.2.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/CodeYan01/source-defaults/releases/download/1.2.0/source-defaults-1.2.0-x86_64-linux-gnu.deb",
+      "size": 11144
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.2.0",
+    "forumDate": "2025-10-16",
+    "github": "1.2.0"
+   },
+   "errors": []
+  },
+  "forum:1317": {
+   "name": "Source Dock",
+   "forum": "https://obsproject.com/forum/resources/source-dock.1317/",
+   "modules": [
+    "source-dock"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.5.1",
+    "date": "2026-03-07",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1317/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.5.1",
+    "forumDate": "2026-03-07"
+   },
+   "errors": []
+  },
+  "forum:2696": {
+   "name": "Source Inspector Dock",
+   "forum": "https://obsproject.com/forum/resources/source-inspector-dock.2696/",
+   "repo": "prgmitchell/source-inspector-dock",
+   "modules": [
+    "source-inspector-dock"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.2.1",
+    "date": "2026-11-16",
+    "assets": [
+     {
+      "name": "SHA256SUMS.txt",
+      "url": "https://github.com/prgmitchell/source-inspector-dock/releases/download/v1.2.1/SHA256SUMS.txt",
+      "size": 459
+     },
+     {
+      "name": "source-inspector-dock-1.2.1-macos-universal.pkg",
+      "url": "https://github.com/prgmitchell/source-inspector-dock/releases/download/v1.2.1/source-inspector-dock-1.2.1-macos-universal.pkg",
+      "size": 308677
+     },
+     {
+      "name": "source-inspector-dock-1.2.1-windows-x64-setup.exe",
+      "url": "https://github.com/prgmitchell/source-inspector-dock/releases/download/v1.2.1/source-inspector-dock-1.2.1-windows-x64-setup.exe",
+      "size": 2009592
+     },
+     {
+      "name": "source-inspector-dock-1.2.1-windows-x64.zip",
+      "url": "https://github.com/prgmitchell/source-inspector-dock/releases/download/v1.2.1/source-inspector-dock-1.2.1-windows-x64.zip",
+      "size": 1814395
+     },
+     {
+      "name": "source-inspector-dock-1.2.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/prgmitchell/source-inspector-dock/releases/download/v1.2.1/source-inspector-dock-1.2.1-x86_64-linux-gnu.deb",
+      "size": 165882
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.2.0",
+    "forumDate": "2026-11-16",
+    "github": "1.2.1"
+   },
+   "errors": []
+  },
+  "github:exeldro/obs-source-profiler": {
+   "name": "Source Profiler",
+   "repo": "exeldro/obs-source-profiler",
+   "modules": [
+    "source-profiler"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.0.9",
+    "date": "2025-04-15",
+    "assets": [
+     {
+      "name": "source-profiler-0.0.9-macos-universal.pkg",
+      "url": "https://github.com/exeldro/obs-source-profiler/releases/download/0.0.9/source-profiler-0.0.9-macos-universal.pkg",
+      "size": 1215340
+     },
+     {
+      "name": "source-profiler-0.0.9-windows-installer.exe",
+      "url": "https://github.com/exeldro/obs-source-profiler/releases/download/0.0.9/source-profiler-0.0.9-windows-installer.exe",
+      "size": 2354888
+     },
+     {
+      "name": "source-profiler-0.0.9-windows.zip",
+      "url": "https://github.com/exeldro/obs-source-profiler/releases/download/0.0.9/source-profiler-0.0.9-windows.zip",
+      "size": 822944
+     },
+     {
+      "name": "source-profiler-0.0.9-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/exeldro/obs-source-profiler/releases/download/0.0.9/source-profiler-0.0.9-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 12450
+     },
+     {
+      "name": "source-profiler-0.0.9-x86_64-linux-gnu.deb",
+      "url": "https://github.com/exeldro/obs-source-profiler/releases/download/0.0.9/source-profiler-0.0.9-x86_64-linux-gnu.deb",
+      "size": 49100
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.0.9"
+   },
+   "errors": []
+  },
+  "forum:1285": {
+   "name": "Source Record",
+   "forum": "https://obsproject.com/forum/resources/source-record.1285/",
+   "repo": "exeldro/obs-source-record",
+   "modules": [
+    "source-record"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.5.0",
+    "date": "2026-11-07",
+    "assets": [
+     {
+      "name": "source-record-0.5.0-macos-arm64.pkg",
+      "url": "https://github.com/exeldro/obs-source-record/releases/download/0.5.0/source-record-0.5.0-macos-arm64.pkg",
+      "size": 39445
+     },
+     {
+      "name": "source-record-0.5.0-macos-universal.pkg",
+      "url": "https://github.com/exeldro/obs-source-record/releases/download/0.5.0/source-record-0.5.0-macos-universal.pkg",
+      "size": 71768
+     },
+     {
+      "name": "source-record-0.5.0-macos-x86_64.pkg",
+      "url": "https://github.com/exeldro/obs-source-record/releases/download/0.5.0/source-record-0.5.0-macos-x86_64.pkg",
+      "size": 40807
+     },
+     {
+      "name": "source-record-0.5.0-ubuntu-22.04.tar.gz",
+      "url": "https://github.com/exeldro/obs-source-record/releases/download/0.5.0/source-record-0.5.0-ubuntu-22.04.tar.gz",
+      "size": 110933
+     },
+     {
+      "name": "source-record-0.5.0-windows-installer.exe",
+      "url": "https://github.com/exeldro/obs-source-record/releases/download/0.5.0/source-record-0.5.0-windows-installer.exe",
+      "size": 2279828
+     },
+     {
+      "name": "source-record-0.5.0-windows-OBS33.zip",
+      "url": "https://github.com/exeldro/obs-source-record/releases/download/0.5.0/source-record-0.5.0-windows-OBS33.zip",
+      "size": 198220
+     },
+     {
+      "name": "source-record-0.5.0-windows.zip",
+      "url": "https://github.com/exeldro/obs-source-record/releases/download/0.5.0/source-record-0.5.0-windows.zip",
+      "size": 394677
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.5.0",
+    "forumDate": "2026-11-07",
+    "github": "0.5.0"
+   },
+   "errors": []
+  },
+  "forum:2315": {
+   "name": "Source Search Dock",
+   "forum": "https://obsproject.com/forum/resources/source-search-dock.2315/",
+   "repo": "TheTomCanuck/streaming-source-search-plugin",
+   "modules": [
+    "obs-source-search"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.0.0",
+    "date": "2025-12-29",
+    "assets": [
+     {
+      "name": "obs-source-search-1.0.0-windows-x64.zip",
+      "url": "https://github.com/TheTomCanuck/streaming-source-search-plugin/releases/download/1.0.0/obs-source-search-1.0.0-windows-x64.zip",
+      "size": 869422
+     },
+     {
+      "name": "obs-source-search-1.0.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/TheTomCanuck/streaming-source-search-plugin/releases/download/1.0.0/obs-source-search-1.0.0-x86_64-linux-gnu.deb",
+      "size": 49220
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.0.0",
+    "forumDate": "2025-12-29",
+    "github": "1.0.0"
+   },
+   "errors": []
+  },
+  "forum:941": {
+   "name": "Source Switcher",
+   "forum": "https://obsproject.com/forum/resources/source-switcher.941/",
+   "repo": "exeldro/obs-source-switcher",
+   "modules": [
+    "source-switcher"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.4.4",
+    "date": "2026-05-28",
+    "assets": [
+     {
+      "name": "source-switcher-0.4.4-macos-arm64.pkg",
+      "url": "https://github.com/exeldro/obs-source-switcher/releases/download/0.4.4/source-switcher-0.4.4-macos-arm64.pkg",
+      "size": 22504
+     },
+     {
+      "name": "source-switcher-0.4.4-macos-universal.pkg",
+      "url": "https://github.com/exeldro/obs-source-switcher/releases/download/0.4.4/source-switcher-0.4.4-macos-universal.pkg",
+      "size": 37861
+     },
+     {
+      "name": "source-switcher-0.4.4-macos-x86_64.pkg",
+      "url": "https://github.com/exeldro/obs-source-switcher/releases/download/0.4.4/source-switcher-0.4.4-macos-x86_64.pkg",
+      "size": 23147
+     },
+     {
+      "name": "source-switcher-0.4.4-ubuntu-22.04.tar.gz",
+      "url": "https://github.com/exeldro/obs-source-switcher/releases/download/0.4.4/source-switcher-0.4.4-ubuntu-22.04.tar.gz",
+      "size": 50164
+     },
+     {
+      "name": "source-switcher-0.4.4-windows-installer.exe",
+      "url": "https://github.com/exeldro/obs-source-switcher/releases/download/0.4.4/source-switcher-0.4.4-windows-installer.exe",
+      "size": 2214488
+     },
+     {
+      "name": "source-switcher-0.4.4-windows.zip",
+      "url": "https://github.com/exeldro/obs-source-switcher/releases/download/0.4.4/source-switcher-0.4.4-windows.zip",
+      "size": 278106
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.4.4",
+    "forumDate": "2026-05-28",
+    "github": "0.4.4"
+   },
+   "errors": []
+  },
+  "forum:861": {
+   "name": "spectralizer",
+   "forum": "https://obsproject.com/forum/resources/spectralizer.861/",
+   "repo": "univrsal/spectralizer",
+   "modules": [
+    "spectralizer"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.3.4",
+    "date": "2021-01-28",
+    "assets": [
+     {
+      "name": "spectralizer.v1.3.4.bin.linux.x64.zip",
+      "url": "https://github.com/univrsal/spectralizer/releases/download/v1.3.4/spectralizer.v1.3.4.bin.linux.x64.zip",
+      "size": 71651
+     },
+     {
+      "name": "spectralizer.v1.3.4.bin.linux.x64.zip.sig",
+      "url": "https://github.com/univrsal/spectralizer/releases/download/v1.3.4/spectralizer.v1.3.4.bin.linux.x64.zip.sig",
+      "size": 590
+     },
+     {
+      "name": "spectralizer.v1.3.4.bin.windows.zip",
+      "url": "https://github.com/univrsal/spectralizer/releases/download/v1.3.4/spectralizer.v1.3.4.bin.windows.zip",
+      "size": 2375679
+     },
+     {
+      "name": "spectralizer.v1.3.4.bin.windows.zip.sig",
+      "url": "https://github.com/univrsal/spectralizer/releases/download/v1.3.4/spectralizer.v1.3.4.bin.windows.zip.sig",
+      "size": 590
+     },
+     {
+      "name": "spectralizer.v1.3.4.installer.windows.exe",
+      "url": "https://github.com/univrsal/spectralizer/releases/download/v1.3.4/spectralizer.v1.3.4.installer.windows.exe",
+      "size": 3295767
+     },
+     {
+      "name": "spectralizer.v1.3.4.installer.windows.exe.sig",
+      "url": "https://github.com/univrsal/spectralizer/releases/download/v1.3.4/spectralizer.v1.3.4.installer.windows.exe.sig",
+      "size": 590
+     },
+     {
+      "name": "spectralizer.v1.3.4.linux.x64.deb",
+      "url": "https://github.com/univrsal/spectralizer/releases/download/v1.3.4/spectralizer.v1.3.4.linux.x64.deb",
+      "size": 48756
+     },
+     {
+      "name": "spectralizer.v1.3.4.linux.x64.deb.sig",
+      "url": "https://github.com/univrsal/spectralizer/releases/download/v1.3.4/spectralizer.v1.3.4.linux.x64.deb.sig",
+      "size": 590
+     },
+     {
+      "name": "spectralizer.v1.3.4.macos.pkg",
+      "url": "https://github.com/univrsal/spectralizer/releases/download/v1.3.4/spectralizer.v1.3.4.macos.pkg",
+      "size": 46717
+     },
+     {
+      "name": "spectralizer.v1.3.4.macos.pkg.sig",
+      "url": "https://github.com/univrsal/spectralizer/releases/download/v1.3.4/spectralizer.v1.3.4.macos.pkg.sig",
+      "size": 590
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "v1.3.4",
+    "forumDate": "2021-01-28",
+    "github": "1.3.4"
+   },
+   "errors": []
+  },
+  "forum:1704": {
+   "name": "StreamUP Scene as Transition",
+   "forum": "https://obsproject.com/forum/resources/streamup-scene-as-transition.1704/",
+   "modules": [
+    "streamup-scene-as-transition"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.3.1",
+    "date": "2026-04-14",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1704/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "v1.3.1",
+    "forumDate": "2026-04-14"
+   },
+   "errors": []
+  },
+  "forum:1800": {
+   "name": "Stroke Glow Shadow",
+   "forum": "https://obsproject.com/forum/resources/stroke-glow-shadow.1800/",
+   "repo": "FiniteSingularity/obs-stroke-glow-shadow",
+   "modules": [
+    "obs-stroke-glow-shadow"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.6.1",
+    "date": "2026-10-24",
+    "assets": [
+     {
+      "name": "obs-stroke-glow-shadow-1.6.1-macos-universal.pkg",
+      "url": "https://github.com/FiniteSingularity/obs-stroke-glow-shadow/releases/download/v1.6.1/obs-stroke-glow-shadow-1.6.1-macos-universal.pkg",
+      "size": 563831
+     },
+     {
+      "name": "obs-stroke-glow-shadow-1.6.1-source.tar.xz",
+      "url": "https://github.com/FiniteSingularity/obs-stroke-glow-shadow/releases/download/v1.6.1/obs-stroke-glow-shadow-1.6.1-source.tar.xz",
+      "size": 101288
+     },
+     {
+      "name": "obs-stroke-glow-shadow-1.6.1-windows-legacy-x64.msi",
+      "url": "https://github.com/FiniteSingularity/obs-stroke-glow-shadow/releases/download/v1.6.1/obs-stroke-glow-shadow-1.6.1-windows-legacy-x64.msi",
+      "size": 987136
+     },
+     {
+      "name": "obs-stroke-glow-shadow-1.6.1-windows-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-stroke-glow-shadow/releases/download/v1.6.1/obs-stroke-glow-shadow-1.6.1-windows-legacy-x64.zip",
+      "size": 198768
+     },
+     {
+      "name": "obs-stroke-glow-shadow-1.6.1-windows-portable-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-stroke-glow-shadow/releases/download/v1.6.1/obs-stroke-glow-shadow-1.6.1-windows-portable-legacy-x64.zip",
+      "size": 199168
+     },
+     {
+      "name": "obs-stroke-glow-shadow-1.6.1-windows-x64.msi",
+      "url": "https://github.com/FiniteSingularity/obs-stroke-glow-shadow/releases/download/v1.6.1/obs-stroke-glow-shadow-1.6.1-windows-x64.msi",
+      "size": 991232
+     },
+     {
+      "name": "obs-stroke-glow-shadow-1.6.1-windows-x64.zip",
+      "url": "https://github.com/FiniteSingularity/obs-stroke-glow-shadow/releases/download/v1.6.1/obs-stroke-glow-shadow-1.6.1-windows-x64.zip",
+      "size": 198601
+     },
+     {
+      "name": "obs-stroke-glow-shadow-1.6.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/obs-stroke-glow-shadow/releases/download/v1.6.1/obs-stroke-glow-shadow-1.6.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 4788
+     },
+     {
+      "name": "obs-stroke-glow-shadow-1.6.1-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/obs-stroke-glow-shadow/releases/download/v1.6.1/obs-stroke-glow-shadow-1.6.1-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "size": 4786
+     },
+     {
+      "name": "obs-stroke-glow-shadow-1.6.1-x86_64-linux-gnu-legacy.deb",
+      "url": "https://github.com/FiniteSingularity/obs-stroke-glow-shadow/releases/download/v1.6.1/obs-stroke-glow-shadow-1.6.1-x86_64-linux-gnu-legacy.deb",
+      "size": 34338
+     },
+     {
+      "name": "obs-stroke-glow-shadow-1.6.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/FiniteSingularity/obs-stroke-glow-shadow/releases/download/v1.6.1/obs-stroke-glow-shadow-1.6.1-x86_64-linux-gnu.deb",
+      "size": 34398
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.6.1",
+    "forumDate": "2026-10-28",
+    "github": "1.6.1"
+   },
+   "errors": []
+  },
+  "forum:2174": {
+   "name": "SVG Source",
+   "forum": "https://obsproject.com/forum/resources/svg-source.2174/",
+   "repo": "FiniteSingularity/svg-source",
+   "modules": [
+    "svg-source"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.1.0",
+    "date": "2026-10-28",
+    "assets": [
+     {
+      "name": "svg-source-1.1.0-macos-universal.pkg",
+      "url": "https://github.com/FiniteSingularity/svg-source/releases/download/1.1.0/svg-source-1.1.0-macos-universal.pkg",
+      "size": 579023
+     },
+     {
+      "name": "svg-source-1.1.0-source.tar.xz",
+      "url": "https://github.com/FiniteSingularity/svg-source/releases/download/1.1.0/svg-source-1.1.0-source.tar.xz",
+      "size": 49532
+     },
+     {
+      "name": "svg-source-1.1.0-windows-legacy-x64.msi",
+      "url": "https://github.com/FiniteSingularity/svg-source/releases/download/1.1.0/svg-source-1.1.0-windows-legacy-x64.msi",
+      "size": 1277952
+     },
+     {
+      "name": "svg-source-1.1.0-windows-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/svg-source/releases/download/1.1.0/svg-source-1.1.0-windows-legacy-x64.zip",
+      "size": 556763
+     },
+     {
+      "name": "svg-source-1.1.0-windows-portable-legacy-x64.zip",
+      "url": "https://github.com/FiniteSingularity/svg-source/releases/download/1.1.0/svg-source-1.1.0-windows-portable-legacy-x64.zip",
+      "size": 556825
+     },
+     {
+      "name": "svg-source-1.1.0-windows-x64.msi",
+      "url": "https://github.com/FiniteSingularity/svg-source/releases/download/1.1.0/svg-source-1.1.0-windows-x64.msi",
+      "size": 1277952
+     },
+     {
+      "name": "svg-source-1.1.0-windows-x64.zip",
+      "url": "https://github.com/FiniteSingularity/svg-source/releases/download/1.1.0/svg-source-1.1.0-windows-x64.zip",
+      "size": 556615
+     },
+     {
+      "name": "svg-source-1.1.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/svg-source/releases/download/1.1.0/svg-source-1.1.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 5162
+     },
+     {
+      "name": "svg-source-1.1.0-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "url": "https://github.com/FiniteSingularity/svg-source/releases/download/1.1.0/svg-source-1.1.0-x86_64-linux-gnu-legacy-dbgsym.ddeb",
+      "size": 5162
+     },
+     {
+      "name": "svg-source-1.1.0-x86_64-linux-gnu-legacy.deb",
+      "url": "https://github.com/FiniteSingularity/svg-source/releases/download/1.1.0/svg-source-1.1.0-x86_64-linux-gnu-legacy.deb",
+      "size": 18560
+     },
+     {
+      "name": "svg-source-1.1.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/FiniteSingularity/svg-source/releases/download/1.1.0/svg-source-1.1.0-x86_64-linux-gnu.deb",
+      "size": 18630
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.1.0",
+    "forumDate": "2026-10-28",
+    "github": "1.1.0"
+   },
+   "errors": []
+  },
+  "github:hjmeneses/svg-vector": {
+   "name": "SVG Vector",
+   "repo": "hjmeneses/svg-vector",
+   "modules": [
+    "svg-vector"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.1",
+    "date": "2026-12-07",
+    "assets": [
+     {
+      "name": "svg-vector-0.1.1-macos-universal.pkg",
+      "url": "https://github.com/hjmeneses/svg-vector/releases/download/0.1.1/svg-vector-0.1.1-macos-universal.pkg",
+      "size": 11619475
+     },
+     {
+      "name": "svg-vector-0.1.1-source.tar.xz",
+      "url": "https://github.com/hjmeneses/svg-vector/releases/download/0.1.1/svg-vector-0.1.1-source.tar.xz",
+      "size": 24470396
+     },
+     {
+      "name": "svg-vector-0.1.1-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/svg-vector/releases/download/0.1.1/svg-vector-0.1.1-windows-x64.zip",
+      "size": 5627379
+     },
+     {
+      "name": "svg-vector-0.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/svg-vector/releases/download/0.1.1/svg-vector-0.1.1-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 66256
+     },
+     {
+      "name": "svg-vector-0.1.1-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/svg-vector/releases/download/0.1.1/svg-vector-0.1.1-x86_64-linux-gnu.deb",
+      "size": 1050110
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "github": "0.1.1"
+   },
+   "errors": []
+  },
+  "forum:1167": {
+   "name": "Time Warp Scan",
+   "forum": "https://obsproject.com/forum/resources/time-warp-scan.1167/",
+   "repo": "exeldro/obs-time-warp-scan",
+   "modules": [
+    "time-warp-scan"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.1.8",
+    "date": "2026-10-24",
+    "assets": [
+     {
+      "name": "time-warp-scan-0.1.8-macos-arm64.pkg",
+      "url": "https://github.com/exeldro/obs-time-warp-scan/releases/download/0.1.8/time-warp-scan-0.1.8-macos-arm64.pkg",
+      "size": 13019
+     },
+     {
+      "name": "time-warp-scan-0.1.8-macos-universal.pkg",
+      "url": "https://github.com/exeldro/obs-time-warp-scan/releases/download/0.1.8/time-warp-scan-0.1.8-macos-universal.pkg",
+      "size": 20877
+     },
+     {
+      "name": "time-warp-scan-0.1.8-macos-x86_64.pkg",
+      "url": "https://github.com/exeldro/obs-time-warp-scan/releases/download/0.1.8/time-warp-scan-0.1.8-macos-x86_64.pkg",
+      "size": 13360
+     },
+     {
+      "name": "time-warp-scan-0.1.8-ubuntu-22.04.tar.gz",
+      "url": "https://github.com/exeldro/obs-time-warp-scan/releases/download/0.1.8/time-warp-scan-0.1.8-ubuntu-22.04.tar.gz",
+      "size": 25341
+     },
+     {
+      "name": "time-warp-scan-0.1.8-windows-installer.exe",
+      "url": "https://github.com/exeldro/obs-time-warp-scan/releases/download/0.1.8/time-warp-scan-0.1.8-windows-installer.exe",
+      "size": 2167319
+     },
+     {
+      "name": "time-warp-scan-0.1.8-windows.zip",
+      "url": "https://github.com/exeldro/obs-time-warp-scan/releases/download/0.1.8/time-warp-scan-0.1.8-windows.zip",
+      "size": 214790
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.1.8",
+    "forumDate": "2026-10-24",
+    "github": "0.1.8"
+   },
+   "errors": []
+  },
+  "forum:1174": {
+   "name": "Transition Table",
+   "forum": "https://obsproject.com/forum/resources/transition-table.1174/",
+   "modules": [
+    "transition-table"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.3.1",
+    "date": "2025-12-16",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1174/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.3.1",
+    "forumDate": "2025-12-16"
+   },
+   "errors": []
+  },
+  "forum:843": {
+   "name": "Tuna",
+   "forum": "https://obsproject.com/forum/resources/tuna.843/",
+   "repo": "univrsal/tuna",
+   "modules": [
+    "tuna"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.9.12",
+    "date": "2026-10-24",
+    "assets": [
+     {
+      "name": "tuna-1.9.12-macos-universal.pkg",
+      "url": "https://github.com/univrsal/tuna/releases/download/1.9.12/tuna-1.9.12-macos-universal.pkg",
+      "size": 19354395
+     },
+     {
+      "name": "tuna-1.9.12-source.tar.xz",
+      "url": "https://github.com/univrsal/tuna/releases/download/1.9.12/tuna-1.9.12-source.tar.xz",
+      "size": 2133392
+     },
+     {
+      "name": "tuna-1.9.12-windows-x64-Installer.exe",
+      "url": "https://github.com/univrsal/tuna/releases/download/1.9.12/tuna-1.9.12-windows-x64-Installer.exe",
+      "size": 6572280
+     },
+     {
+      "name": "tuna-1.9.12-windows-x64.zip",
+      "url": "https://github.com/univrsal/tuna/releases/download/1.9.12/tuna-1.9.12-windows-x64.zip",
+      "size": 7640564
+     },
+     {
+      "name": "tuna-1.9.12-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/univrsal/tuna/releases/download/1.9.12/tuna-1.9.12-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 150004
+     },
+     {
+      "name": "tuna-1.9.12-x86_64-linux-gnu.deb",
+      "url": "https://github.com/univrsal/tuna/releases/download/1.9.12/tuna-1.9.12-x86_64-linux-gnu.deb",
+      "size": 1023352
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "v1.9.11",
+    "forumDate": "2025-09-12",
+    "github": "1.9.12"
+   },
+   "errors": []
+  },
+  "forum:1756": {
+   "name": "URL/API Source",
+   "forum": "https://obsproject.com/forum/resources/url-api-source-live-data-media-and-ai-on-obs-made-simple.1756/",
+   "repo": "royshil/obs-urlsource",
+   "modules": [
+    "obs-urlsource"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.4.0",
+    "date": "2025-11-15",
+    "assets": [
+     {
+      "name": "obs-urlsource-0.4.0-macos-universal.pkg",
+      "url": "https://github.com/royshil/obs-urlsource/releases/download/0.4.0/obs-urlsource-0.4.0-macos-universal.pkg",
+      "size": 18152502
+     },
+     {
+      "name": "obs-urlsource-0.4.0-source.tar.xz",
+      "url": "https://github.com/royshil/obs-urlsource/releases/download/0.4.0/obs-urlsource-0.4.0-source.tar.xz",
+      "size": 29268524
+     },
+     {
+      "name": "obs-urlsource-0.4.0-windows-x64.zip",
+      "url": "https://github.com/royshil/obs-urlsource/releases/download/0.4.0/obs-urlsource-0.4.0-windows-x64.zip",
+      "size": 7009986
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "v0.4.0",
+    "forumDate": "2025-11-15",
+    "github": "0.4.0"
+   },
+   "errors": []
+  },
+  "forum:1623": {
+   "name": "VBAN Audio Plugin",
+   "forum": "https://obsproject.com/forum/resources/vban-audio.1623/",
+   "repo": "norihiro/obs-vban",
+   "modules": [
+    "obs-vban"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.3.1",
+    "date": "2025-11-05",
+    "assets": [
+     {
+      "name": "obs-vban-0.3.1-1-obs28-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-1-obs28-Windows-Installer.exe",
+      "size": 2052232
+     },
+     {
+      "name": "obs-vban-0.3.1-1-obs30-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-1-obs30-Windows-Installer.exe",
+      "size": 2052360
+     },
+     {
+      "name": "obs-vban-0.3.1-1-obs31-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-1-obs31-Windows-Installer.exe",
+      "size": 2052240
+     },
+     {
+      "name": "obs-vban-0.3.1-1-obs32-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-1-obs32-Windows-Installer.exe",
+      "size": 2051912
+     },
+     {
+      "name": "obs-vban-0.3.1-obs28-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs28-macos-universal.pkg",
+      "size": 72964
+     },
+     {
+      "name": "obs-vban-0.3.1-obs28-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs28-macos-universal.zip",
+      "size": 56228
+     },
+     {
+      "name": "obs-vban-0.3.1-obs28-ubuntu-22.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs28-ubuntu-22.04-x86_64.deb",
+      "size": 69686
+     },
+     {
+      "name": "obs-vban-0.3.1-obs28-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs28-Windows-Installer.exe",
+      "size": 1925136
+     },
+     {
+      "name": "obs-vban-0.3.1-obs28-Windows.zip",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs28-Windows.zip",
+      "size": 854641
+     },
+     {
+      "name": "obs-vban-0.3.1-obs30-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs30-macos-universal.pkg",
+      "size": 72954
+     },
+     {
+      "name": "obs-vban-0.3.1-obs30-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs30-macos-universal.zip",
+      "size": 56219
+     },
+     {
+      "name": "obs-vban-0.3.1-obs30-ubuntu-22.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs30-ubuntu-22.04-x86_64.deb",
+      "size": 69832
+     },
+     {
+      "name": "obs-vban-0.3.1-obs30-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs30-Windows-Installer.exe",
+      "size": 1925136
+     },
+     {
+      "name": "obs-vban-0.3.1-obs30-Windows.zip",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs30-Windows.zip",
+      "size": 855153
+     },
+     {
+      "name": "obs-vban-0.3.1-obs31-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs31-macos-universal.pkg",
+      "size": 72857
+     },
+     {
+      "name": "obs-vban-0.3.1-obs31-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs31-macos-universal.zip",
+      "size": 56110
+     },
+     {
+      "name": "obs-vban-0.3.1-obs31-ubuntu-24.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs31-ubuntu-24.04-x86_64.deb",
+      "size": 69636
+     },
+     {
+      "name": "obs-vban-0.3.1-obs31-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs31-Windows-Installer.exe",
+      "size": 1925136
+     },
+     {
+      "name": "obs-vban-0.3.1-obs31-Windows.zip",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs31-Windows.zip",
+      "size": 855153
+     },
+     {
+      "name": "obs-vban-0.3.1-obs32-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs32-macos-universal.pkg",
+      "size": 71615
+     },
+     {
+      "name": "obs-vban-0.3.1-obs32-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs32-macos-universal.zip",
+      "size": 54806
+     },
+     {
+      "name": "obs-vban-0.3.1-obs32-ubuntu-24.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs32-ubuntu-24.04-x86_64.deb",
+      "size": 69586
+     },
+     {
+      "name": "obs-vban-0.3.1-obs32-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs32-Windows-Installer.exe",
+      "size": 1925128
+     },
+     {
+      "name": "obs-vban-0.3.1-obs32-Windows.zip",
+      "url": "https://github.com/norihiro/obs-vban/releases/download/0.3.1/obs-vban-0.3.1-obs32-Windows.zip",
+      "size": 855153
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.3.1",
+    "forumDate": "2024-11-06",
+    "github": "0.3.1"
+   },
+   "errors": []
+  },
+  "forum:1000": {
+   "name": "VNC Source",
+   "forum": "https://obsproject.com/forum/resources/vnc-source.1000/",
+   "repo": "norihiro/obs-vnc",
+   "modules": [
+    "obs-vnc"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "0.6.2",
+    "date": "2025-10-24",
+    "assets": [
+     {
+      "name": "obs-vnc-0.6.2-1-obs28-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-vnc/releases/download/0.6.2/obs-vnc-0.6.2-1-obs28-Windows-Installer.exe",
+      "size": 6705600
+     },
+     {
+      "name": "obs-vnc-0.6.2-obs28-macos-arm64.pkg",
+      "url": "https://github.com/norihiro/obs-vnc/releases/download/0.6.2/obs-vnc-0.6.2-obs28-macos-arm64.pkg",
+      "size": 6794068
+     },
+     {
+      "name": "obs-vnc-0.6.2-obs28-macos-arm64.zip",
+      "url": "https://github.com/norihiro/obs-vnc/releases/download/0.6.2/obs-vnc-0.6.2-obs28-macos-arm64.zip",
+      "size": 6781319
+     },
+     {
+      "name": "obs-vnc-0.6.2-obs28-ubuntu-22.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-vnc/releases/download/0.6.2/obs-vnc-0.6.2-obs28-ubuntu-22.04-x86_64.deb",
+      "size": 46842
+     },
+     {
+      "name": "obs-vnc-0.6.2-obs28-Windows-Installer.exe",
+      "url": "https://github.com/norihiro/obs-vnc/releases/download/0.6.2/obs-vnc-0.6.2-obs28-Windows-Installer.exe",
+      "size": 6696304
+     },
+     {
+      "name": "obs-vnc-0.6.2-obs28-Windows.zip",
+      "url": "https://github.com/norihiro/obs-vnc/releases/download/0.6.2/obs-vnc-0.6.2-obs28-Windows.zip",
+      "size": 8209374
+     },
+     {
+      "name": "obs-vnc-0.6.2-obs31-ubuntu-24.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-vnc/releases/download/0.6.2/obs-vnc-0.6.2-obs31-ubuntu-24.04-x86_64.deb",
+      "size": 45428
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "0.6.2",
+    "forumDate": "2025-10-24",
+    "github": "0.6.2"
+   },
+   "errors": []
+  },
+  "forum:1423": {
+   "name": "Waveform",
+   "forum": "https://obsproject.com/forum/resources/waveform.1423/",
+   "repo": "phandasm/waveform",
+   "modules": [
+    "waveform"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.9.1",
+    "date": "2026-07-14",
+    "assets": [
+     {
+      "name": "Waveform_v1.9.1_MacOS_arm64.pkg",
+      "url": "https://github.com/phandasm/waveform/releases/download/v1.9.1/Waveform_v1.9.1_MacOS_arm64.pkg",
+      "size": 454888
+     },
+     {
+      "name": "Waveform_v1.9.1_MacOS_x86_64.pkg",
+      "url": "https://github.com/phandasm/waveform/releases/download/v1.9.1/Waveform_v1.9.1_MacOS_x86_64.pkg",
+      "size": 1456803
+     },
+     {
+      "name": "Waveform_v1.9.1_OBS_32.0.4_MacOS_arm64.pkg",
+      "url": "https://github.com/phandasm/waveform/releases/download/v1.9.1/Waveform_v1.9.1_OBS_32.0.4_MacOS_arm64.pkg",
+      "size": 454889
+     },
+     {
+      "name": "Waveform_v1.9.1_OBS_32.0.4_MacOS_x86_64.pkg",
+      "url": "https://github.com/phandasm/waveform/releases/download/v1.9.1/Waveform_v1.9.1_OBS_32.0.4_MacOS_x86_64.pkg",
+      "size": 1456789
+     },
+     {
+      "name": "Waveform_v1.9.1_OBS_32.0.4_Windows_x86_64.zip",
+      "url": "https://github.com/phandasm/waveform/releases/download/v1.9.1/Waveform_v1.9.1_OBS_32.0.4_Windows_x86_64.zip",
+      "size": 2865594
+     },
+     {
+      "name": "Waveform_v1.9.1_OBS_32.0.4_Windows_x86_64_setup.exe",
+      "url": "https://github.com/phandasm/waveform/releases/download/v1.9.1/Waveform_v1.9.1_OBS_32.0.4_Windows_x86_64_setup.exe",
+      "size": 4127178
+     },
+     {
+      "name": "Waveform_v1.9.1_Ubuntu_x86_64.deb",
+      "url": "https://github.com/phandasm/waveform/releases/download/v1.9.1/Waveform_v1.9.1_Ubuntu_x86_64.deb",
+      "size": 1458818
+     },
+     {
+      "name": "Waveform_v1.9.1_Windows_x86_64.zip",
+      "url": "https://github.com/phandasm/waveform/releases/download/v1.9.1/Waveform_v1.9.1_Windows_x86_64.zip",
+      "size": 2860114
+     },
+     {
+      "name": "Waveform_v1.9.1_Windows_x86_64_setup.exe",
+      "url": "https://github.com/phandasm/waveform/releases/download/v1.9.1/Waveform_v1.9.1_Windows_x86_64_setup.exe",
+      "size": 4126671
+     }
+    ],
+    "from": [
+     "forum",
+     "github"
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "1.9.1",
+    "forumDate": "2026-07-14",
+    "github": "1.9.1"
+   },
+   "errors": []
+  },
+  "forum:1338": {
+   "name": "win-capture-audio",
+   "forum": "https://obsproject.com/forum/resources/win-capture-audio.1338/",
+   "repo": "bozbez/win-capture-audio",
+   "modules": [
+    "win-capture-audio"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": null,
+   "beta": {
+    "version": "2.2.3-beta",
+    "date": "2022-07-29",
+    "assets": [
+     {
+      "name": "win-capture-audio-2.2.3-beta-setup.exe",
+      "url": "https://github.com/bozbez/win-capture-audio/releases/download/v2.2.3-beta/win-capture-audio-2.2.3-beta-setup.exe",
+      "size": 4028902
+     },
+     {
+      "name": "win-capture-audio-2.2.3-beta.zip",
+      "url": "https://github.com/bozbez/win-capture-audio/releases/download/v2.2.3-beta/win-capture-audio-2.2.3-beta.zip",
+      "size": 13854281
+     }
+    ],
+    "from": [
+     "github"
+    ]
+   },
+   "seen": {
+    "forum": "v2.2.3-beta",
+    "forumDate": "2022-07-29",
+    "githubBeta": "2.2.3-beta"
+   },
+   "errors": []
+  },
+  "forum:1681": {
+   "name": "xObsAsyncImageSource",
+   "forum": "https://obsproject.com/forum/resources/xobsasyncimagesource-asynchronous-image-source.1681/",
+   "modules": [
+    "xObsAsyncImageSource"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.2",
+    "date": "2026-11-27",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1681/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "v1.2",
+    "forumDate": "2026-11-27"
+   },
+   "errors": []
+  },
+  "forum:1677": {
+   "name": "xObsBrowserAutoRefresh",
+   "forum": "https://obsproject.com/forum/resources/xobsbrowserautorefresh-timed-automatic-browser-source-refreshing.1677/",
+   "modules": [
+    "xObsBrowserAutoRefresh"
+   ],
+   "modulesFrom": "manual",
+   "checked": "2026-12-21T21:17:23Z",
+   "stable": {
+    "version": "1.2",
+    "date": "2026-07-07",
+    "from": [
+     "forum"
+    ],
+    "assets": [
+     {
+      "name": "forum",
+      "url": "https://obsproject.com/forum/resources/1677/download",
+      "size": null
+     }
+    ]
+   },
+   "beta": null,
+   "seen": {
+    "forum": "v1.2",
+    "forumDate": "2026-07-07"
+   },
+   "errors": []
+  }
+ }
+}
