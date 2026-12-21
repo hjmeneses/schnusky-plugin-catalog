@@ -18,12 +18,16 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
-SCHEMA = "1.1"
-UA = "schnusky-plugin-catalog/1.1 (+https://github.com/hjmeneses/schnusky-plugin-catalog)"
+# Con -I (modo aislado) el directorio del script no entra en sys.path: binary_scan está al lado
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+SCHEMA = "1.2"
+UA = "schnusky-plugin-catalog/1.2 (+https://github.com/hjmeneses/schnusky-plugin-catalog)"
 FORUM = "https://obsproject.com/forum/"
 FORUM_LIST = FORUM + "plugins/?order=last_update&page={}"
 FORUM_DELAY = 1.0  # s entre peticiones al foro
 MAX_LIST_PAGES = 40  # tope de seguridad (hoy son 17)
+MAX_BUNDLE = 6  # más módulos que esto en un artefacto = paquete de varios plugins: no se asignan
 MIN_KEEP = 0.8  # alarma si las entradas con versión caen más del 20 %
 SLOTS = 4  # corridas por día: lo que se revisa "una vez al día" se reparte entre ellas
 
@@ -304,6 +308,12 @@ def validate(cat):
                 problems.append(f"{key}: {f}")
         if e.get("repo") and e.get("repoFrom") not in ("manual", "forum"):
             problems.append(f"{key}: repoFrom")
+        if e.get("modulesFrom") not in ("manual", "binary"):
+            problems.append(f"{key}: modulesFrom")
+        if "qt" in e and e["qt"] not in (5, 6):
+            problems.append(f"{key}: qt")
+        if "minObs" in e and not re.match(r"^\d+\.\d+\.\d+$", str(e["minObs"])):
+            problems.append(f"{key}: minObs")
         for channel in ("stable", "beta"):
             c = e.get(channel)
             if c is None:
@@ -518,6 +528,78 @@ def build(sources, previous, token, now):
     }
 
 
+def scan_binaries(plugins, prev_plugins, max_downloads, max_seconds):
+    """H2: módulos, OBS mínimo y Qt desde el artefacto de Windows de GitHub (SPEC.md, sección 11).
+    Un artefacto se revisa una vez por versión; lo que no cabe en esta corrida queda para la siguiente.
+    Devuelve avisos para el resumen."""
+    import tempfile
+
+    import binary_scan
+
+    # Módulos a mano de cada entrada: un paquete que los trae no se queda con ellos
+    claimed = {m.lower(): k for k, e in plugins.items() if e["modulesFrom"] == "manual" for m in e["modules"]}
+
+    def apply(key, e, result):
+        apply_binary(e, result, {m for m, owner in claimed.items() if owner != key})
+
+    pending = []
+    for key, e in plugins.items():
+        prev_bin = prev_plugins.get(key, {}).get("seen", {}).get("binary")
+        channel = e["stable"] or e["beta"]
+        asset = binary_scan.pick_windows_asset(channel["assets"]) if channel and "github" in channel["from"] else None
+        stamp = f"{binary_scan.SCAN_VERSION}|{channel['version']}|{asset['name']}" if asset else None
+        if prev_bin and (stamp is None or prev_bin.get("stamp") == stamp):
+            apply(key, e, prev_bin)  # sin artefacto nuevo: vale lo de antes
+        elif asset:
+            pending.append((key, e, asset, stamp, prev_bin))
+    # Primero lo que no tiene módulo, y lo actualizado más recientemente
+    pending.sort(key=lambda p: p[1].get("updated") or "", reverse=True)
+    pending.sort(key=lambda p: bool(p[1]["modules"]))  # estable: conserva lo reciente primero
+
+    notes, start, done = [], time.monotonic(), 0
+    with tempfile.TemporaryDirectory() as tmp:
+        for key, e, asset, stamp, prev_bin in pending:
+            if done >= max_downloads or time.monotonic() - start > max_seconds:
+                if prev_bin:
+                    apply(key, e, prev_bin)  # se queda lo anterior hasta revisar la versión nueva
+                continue
+            done += 1
+            path = os.path.join(tmp, re.sub(r"[^\w.-]", "_", asset["name"]))
+            try:
+                binary_scan.download(asset["url"], path, UA)
+                r = binary_scan.scan(path)
+                result = {"stamp": stamp, "modules": r["modules"], "via": r["via"]}
+                for f in ("minObs", "qt"):
+                    if r[f]:
+                        result[f] = r[f]
+            except Exception as ex:  # binarios ajenos: cualquier falla queda anotada, no tumba la corrida
+                result = {"stamp": stamp, "error": str(ex)[:200]}
+            finally:
+                if os.path.exists(path):
+                    os.remove(path)
+            apply(key, e, result)
+    left = len(pending) - done
+    notes.append(f"binarios: {done} revisados en esta corrida, {left} pendientes")
+    for e in plugins.values():
+        b = e["seen"].get("binary") or {}
+        if e["modulesFrom"] == "manual" and e["modules"] and b.get("modules") and \
+                sorted(m.lower() for m in b["modules"]) != sorted(m.lower() for m in e["modules"]):
+            notes.append(f"{e['name']}: a mano {e['modules']}, en el binario {b['modules']}")
+    return notes
+
+
+def apply_binary(e, result, taken):
+    """Pone lo del binario en la entrada. `taken`: módulos que ya son (a mano) de otras entradas."""
+    e["seen"]["binary"] = result
+    mods = [m for m in result.get("modules", []) if m.lower() not in taken]
+    if mods and not e["modules"] and len(mods) <= MAX_BUNDLE:
+        e["modules"] = mods
+        e["modulesFrom"] = "binary"
+    for f in ("minObs", "qt"):
+        if result.get(f):
+            e[f] = result[f]
+
+
 def comparable(cat):
     """El catálogo sin las horas de la corrida: para saber si algo cambió de verdad."""
     if not cat:
@@ -560,6 +642,8 @@ def main():
     ap.add_argument("--sources", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--previous")
+    ap.add_argument("--max-downloads", type=int, default=40, help="artefactos a revisar por corrida (H2)")
+    ap.add_argument("--max-binary-seconds", type=int, default=480)
     args = ap.parse_args()
 
     sources = json.load(open(args.sources, encoding="utf-8"))
@@ -570,6 +654,8 @@ def main():
     now = datetime.now(timezone.utc)
     try:
         cat = build(sources, previous, os.environ.get("GITHUB_TOKEN", ""), now)
+        bin_notes = scan_binaries(cat["plugins"], (previous or {}).get("plugins", {}),
+                                  args.max_downloads, args.max_binary_seconds)
         problems = validate(cat)
         if problems:
             raise Alarm("validación:\n  " + "\n  ".join(problems))
@@ -607,6 +693,8 @@ def main():
         print("  - " + name)
     for line in dups:
         print("  = " + line)
+    for line in bin_notes:
+        print("  # " + line)
     for line in errs:
         print("  ! " + line)
 
@@ -618,7 +706,7 @@ def main():
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
             f.write(f"### Catálogo: {count_versions(plugins)}/{len(plugins)} con versión\n\n")
             f.write("\n".join(f"- {line}" for line in diff) or "Sin cambios de versión.")
-            for title, rows in (("Altas", added), ("Bajas", removed), ("Repetidos (corregir en sources.json)", dups),
+            for title, rows in (("Altas", added), ("Bajas", removed), ("Repetidos (corregir en sources.json)", dups), ("Binarios", bin_notes),
                                 ("Errores", errs)):
                 if rows:
                     f.write(f"\n\n**{title}**\n\n" + "\n".join(f"- {r}" for r in rows))

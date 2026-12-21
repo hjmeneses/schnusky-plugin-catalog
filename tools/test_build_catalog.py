@@ -2,6 +2,7 @@
 
 import unittest
 
+import binary_scan as bs
 import build_catalog as bc
 
 ITEM = """<div class="structItem structItem--resource js-inlineModContainer" data-author="x">
@@ -139,6 +140,36 @@ class CombineTest(unittest.TestCase):
         self.assertIsNone(beta)
         _, beta = bc.combine({}, None, {}, self.gh("2.0.0"), self.gh("2.1.0-beta"), None)
         self.assertEqual(beta["version"], "2.1.0-beta")
+
+
+class BinaryPickTest(unittest.TestCase):
+    def pick(self, *names):
+        a = bs.pick_windows_asset([{"name": n, "url": "u", "size": 1} for n in names])
+        return a["name"] if a else None
+
+    def test_prefers_windows_zip(self):
+        self.assertEqual(self.pick("p-1.0-macos-universal.pkg", "p-1.0-x86_64-linux-gnu.deb",
+                                   "p-1.0-windows-x64-Installer.exe", "p-1.0-windows-x64.zip"),
+                         "p-1.0-windows-x64.zip")
+
+    def test_source_in_name_is_not_junk(self):  # obs-async-source-duplication
+        self.assertEqual(self.pick("obs-async-source-duplication-0.4.1-obs27-Windows.zip"),
+                         "obs-async-source-duplication-0.4.1-obs27-Windows.zip")
+
+    def test_rejects_other_platforms_and_debug(self):
+        self.assertIsNone(self.pick("p-macos-universal.zip", "p.so", "p-src.tar.gz", "p-debug-symbols.zip",
+                                    "p-arm64.zip", "p-win32.zip"))
+
+    def test_generic_zip_and_bare_dll(self):
+        self.assertEqual(self.pick("Bango.Cat.zip"), "Bango.Cat.zip")
+        self.assertEqual(self.pick("autostarter.dll", "autostarter.zip"), "autostarter.dll")  # seguro de Windows
+
+    def test_version_with_32_is_fine(self):
+        self.assertEqual(self.pick("p-1.32.0-windows.zip"), "p-1.32.0-windows.zip")
+
+    def test_qt(self):
+        self.assertEqual(bs.qt_major(["KERNEL32.dll", "Qt6Core.dll", "obs.dll"]), 6)
+        self.assertIsNone(bs.qt_major(["obs.dll"]))
 
 
 if __name__ == "__main__":
