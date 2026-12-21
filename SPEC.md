@@ -37,9 +37,10 @@ El módulo de OBS es un **dato** de la entrada (`modules`), no la llave. El clie
 
 En la rama `main`:
 
-- `data/sources.json`: tabla curada a mano, **fuente única** (se muda desde `schnusky-plugin-manager/data/sources.json`: 73 entradas, 71 con foro, 50 con repo, ya verificadas). Por llave: `name`, `forum`, `repo`, `modules` (a mano en H1), y opcionales `channel` (`stable` por defecto) o `skip` con motivo.
+- `data/sources.json`: tabla curada a mano, **fuente única** (mudada en H1 desde `schnusky-plugin-manager/data/sources.json`: 73 módulos de terceros → 73 entradas, 71 con foro y 2 solo GitHub, más 19 propias = 92). Por llave: `name`, `forum`, `repo`, `modules` (a mano en H1).
 - `tools/build_catalog.py`: el generador (Python 3.12, solo biblioteca estándar en H1).
-- `.github/workflows/catalog.yaml`.
+- `tools/test_build_catalog.py`: pruebas sin red (versiones, lista del foro con etiquetas, regla de origen, combinación de fuentes); corren antes de generar.
+- `.github/workflows/catalog.yaml`: programado, manual y al cambiar `sources.json` o el generador.
 
 En la rama `data` (solo el bot escribe ahí):
 
@@ -71,6 +72,7 @@ Rama `data` con commits en vez de GitHub Pages: el repo sigue "activo" (GitHub a
         ]
       },
       "beta": null,
+      "seen": { "forum": "3.1.2", "forumDate": "2026-12-10", "github": "3.1.2" },
       "errors": []
     }
   }
@@ -84,6 +86,8 @@ Rama `data` con commits en vez de GitHub Pages: el repo sigue "activo" (GitHub a
 - `stable` / `beta`: el plugin ya maneja canales. `beta` sale de los prereleases de GitHub; el foro solo da estable.
 - `from`: qué fuentes confirmaron esa versión. Con varias, gana la más alta (misma regla que el plugin, SPEC 7).
 - `assets`: los del release de GitHub tal cual; el cliente elige (ya lo hace `pickGithubAsset`). Sin repo, va el enlace de descarga del foro.
+- `seen`: lo que dijo cada fuente (`forum`, `forumDate`, `github`, `githubBeta`), para depurar y para que la corrida siguiente conserve lo último bueno si una fuente falla.
+- Una página del foro sin versión (Doom Transition) no es un error: la versión sale de GitHub. Un prerelease del foro (`v2.2.3-beta`, win-capture-audio) no cuenta como estable.
 - Una fecha no es una versión (`2020-05-17` en "Multiple RTMP outputs"): se descarta, igual que en el plugin.
 
 Campos previstos para 1.1 (H2), que un cliente 1.0 ignora sin romperse: `minObs`, `qt`, `modulesFrom: "binary"`.
@@ -91,9 +95,9 @@ Campos previstos para 1.1 (H2), que un cliente 1.0 ignora sin romperse: `minObs`
 ## 7. La Action
 
 - `cron: '23 */6 * * *'` (minuto raro para no caer en la hora en punto) y `workflow_dispatch`.
-- **Foro**: la lista `?order=last_update` (las páginas necesarias hasta llegar a una fecha ya vista) y la página de cada recurso como mucho una vez al día. User-Agent propio con la URL del repo; 1 s entre peticiones.
-- **GitHub**: `GET /repos/{r}/releases` con el `GITHUB_TOKEN` de la Action (1,000 por hora por repo) y ETag guardado entre corridas.
-- **Cuándo hace commit**: si cambió alguna versión, o si el último commit tiene más de 24 h (latido). Así `generated` nunca pasa de ~30 h en un archivo sano y el repo se mantiene activo. Si el commit anterior también fue solo latido, se rehace (amend + force push en `data`) en vez de sumar otro: el historial guarda solo cambios reales de versión y no crece ~365 commits al año.
+- **Foro**: la lista `forum/plugins/?order=last_update` (dirección canónica; la de `resources/categories/…` redirige ahí), con páginas hasta llegar al día de la corrida anterior (máximo 5). Un plugin que aparece ahí toma la versión de la lista. Los demás leen su página una vez al día: cada uno en la corrida `id % 4` del día, sin guardar estado. La primera corrida lee todas (~71 páginas, ~140 s); las siguientes ~70 s. User-Agent propio con la URL del repo; 1 s entre peticiones al foro. Ojo: un plugin con etiqueta (`Semi-free`) trae un enlace antes del título; la expresión lo salta (la de "Nuevos" en el plugin, `parseForumNew`, no, y pierde esos plugins).
+- **GitHub**: `GET /repos/{r}/releases?per_page=30` con el `GITHUB_TOKEN` de la Action (1,000 por hora por repo; ~70 repos por corrida). Sin ETag: con token sobra cupo y no hay que guardar estado. Si un repo se mudó y sus descargas ya son de otro dueño, no se publican y la entrada lleva el error.
+- **Cuándo hace commit**: si cambió alguna versión, o si el último commit tiene más de 24 h (latido). Así `generated` nunca pasa de ~30 h en un archivo sano y el repo se mantiene activo. Decisión de H1: **sin amend**. Un ruleset protege `data` contra force push y borrado, y el `GITHUB_TOKEN` no puede saltárselo; se aceptan ~1 a 4 commits al día de datos. Es una rama solo de datos: si algún día pesa, se rehace a mano quitando el ruleset un momento.
 - **Alarmas** (la corrida falla, GitHub manda correo, y **no se publica**):
   - la lista del foro no se pudo leer o salió vacía (cambió el HTML);
   - las entradas con versión caen más del 20 % respecto a la corrida anterior;
