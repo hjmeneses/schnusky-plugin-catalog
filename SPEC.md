@@ -6,10 +6,10 @@ Estado: aprobada (2026-12-21). Repo aún sin crear en GitHub; siguiente paso H0.
 
 Schnusky Plugin Manager revisa versiones desde cada OBS, por su cuenta (SPEC del plugin, sección 7):
 
-- **GitHub sin token**: 60 peticiones por hora por IP. Con ~50 repos de terceros y 18 propios, una sola revisión puede agotar el cupo.
-- **Foro de OBS**: la lista por última actualización más una página por plugin, desde cada usuario y por cada plugin.
-- **Catálogo de StreamUP**: hoy es la única fuente para 72 de 112 plugins, se queda atrás (jrDockie 0.2.7 vs 2.0) y es de un tercero que ya no usamos.
 - **El nombre no coincide**: el foro dice `move` (recurso 913), el módulo de OBS es `move-transition`. Hoy se resuelve a mano en `data/sources.json` o con el catálogo de StreamUP; un plugin que no está en ninguno queda sin fuente, y en la pestaña "Nuevos" no se sabe el módulo hasta instalar.
+- **Catálogo de StreamUP**: hoy es la única fuente para 72 de 112 plugins, se queda atrás (jrDockie 0.2.7 vs 2.0) y es de un tercero que ya no usamos.
+- **Foro de OBS**: la lista por última actualización más una página por plugin, desde cada usuario y por cada plugin. Con el catálogo se lee una vez para todos.
+- **GitHub sin token**: 60 peticiones por hora por IP. En teoría ~68 repos no caben en una revisión, pero en los logs del usuario no se ha visto agotarse (el plugin usa ETag, y un 304 no gasta cupo). Es un beneficio menor, no el motivo principal.
 
 ## 2. Objetivo
 
@@ -93,11 +93,12 @@ Campos previstos para 1.1 (H2), que un cliente 1.0 ignora sin romperse: `minObs`
 - `cron: '23 */6 * * *'` (minuto raro para no caer en la hora en punto) y `workflow_dispatch`.
 - **Foro**: la lista `?order=last_update` (las páginas necesarias hasta llegar a una fecha ya vista) y la página de cada recurso como mucho una vez al día. User-Agent propio con la URL del repo; 1 s entre peticiones.
 - **GitHub**: `GET /repos/{r}/releases` con el `GITHUB_TOKEN` de la Action (1,000 por hora por repo) y ETag guardado entre corridas.
-- **Cuándo hace commit**: si cambió alguna versión, o si el último commit tiene más de 24 h (latido). Así `generated` nunca pasa de ~30 h en un archivo sano y el repo se mantiene activo.
+- **Cuándo hace commit**: si cambió alguna versión, o si el último commit tiene más de 24 h (latido). Así `generated` nunca pasa de ~30 h en un archivo sano y el repo se mantiene activo. Si el commit anterior también fue solo latido, se rehace (amend + force push en `data`) en vez de sumar otro: el historial guarda solo cambios reales de versión y no crece ~365 commits al año.
 - **Alarmas** (la corrida falla, GitHub manda correo, y **no se publica**):
   - la lista del foro no se pudo leer o salió vacía (cambió el HTML);
   - las entradas con versión caen más del 20 % respecto a la corrida anterior;
-  - el archivo generado no pasa la validación del esquema.
+  - el archivo generado no pasa la validación del esquema;
+  - algún `assets[].url` no cumple la regla de origen de la sección 9, punto 8 (la Action nunca publica una URL que el cliente rechazaría).
 
   Una corrida fallida deja el archivo anterior; si fallan varias seguidas, el cliente lo ve viejo y pasa a modo directo.
 
@@ -119,10 +120,15 @@ Solo se programa lo de 1.0 (`schema`, `generated`, `retire`). v2/v3 queda escrit
 5. Ajuste "Forzar modo directo", para probar el respaldo (es el camino que menos se usa y el primero que se rompe sin que nadie lo note).
 6. El administrador fijo arriba si hay versión nueva; aviso con fecha si `retire` no es `null`.
 7. "Nuevos" sigue leyendo el foro `?order=resource_date` directo en H6; pasarlo al catálogo sería un campo nuevo (1.x).
+8. **Origen de las descargas** (propuesta de la sesión del H5, 2026-12-21): el catálogo lo escribe un bot, y un token robado o una edición de la rama `data` podría mandar a todos los clientes a un binario malo; `inspectPluginBinary` revisa OBS/Qt, no procedencia. Por eso:
+   - la URL **del catálogo** tiene que ser `https://github.com/<repo de esa entrada>/releases/download/…` (o la API de assets de ese repo) o `https://obsproject.com/forum/resources/<id de esa entrada>/download`;
+   - y la URL **final**, tras seguir las redirecciones (`HttpResponse.finalUrl`, ya disponible en `prepare()`), tiene que ser la misma o el CDN de releases de GitHub (`release-assets.githubusercontent.com` / `objects.githubusercontent.com`: GitHub siempre redirige ahí, así que `finalUrl` no es `github.com/<repo>`). La del foro solo se sigue a GitHub del mismo repo, como hoy. Los hosts exactos del CDN se confirman en H1;
+   - el `repo` y el `forum` de cada entrada se comparan con la copia incluida en el plugin; si cambiaron, no se instala directo: la entrada se marca "la fuente cambió" y se pide confirmación mostrando el antes y el después. Un repo que se mudó de verdad pasa por esa confirmación una vez y queda en la copia del siguiente build.
 
 ## 10. Riesgos
 
 - **El foro puede bloquear las IP de GitHub** (centros de datos, posible Cloudflare). Es lo primero que se prueba (H0). Si falla: correr el generador desde la OCI propia y empujar a la rama `data`, o leer el foro solo desde el cliente.
+- **Catálogo alterado**: con un token robado o una edición de la rama `data`, el archivo podría apuntar a binarios de otro lado. Mitigación en la sección 9, punto 8: el cliente solo acepta descargas del repo o recurso del foro de esa entrada, y un cambio de fuente contra la copia incluida pide confirmación. Además, la rama `data` protegida: solo el workflow escribe. Ojo: el latido rehace commits con force push, así que la regla tiene que permitírselo al workflow y a nadie más; confirmar en H1 que un ruleset lo permite, o quitar el amend.
 - **Términos del foro**: sin API (pide clave), se lee el HTML público. Una corrida cada 6 h, User-Agent identificado, 1 s entre peticiones: menos carga que hoy (cada cliente lee todas las páginas).
 - **Privacidad**: `sources.json` refleja los plugins que usa el dueño. Ya es público en el repo del plugin (commit 89de313); mudarlo no expone nada nuevo.
 - **Formato de v1**: lo que se equivoque en 1.0 se queda para siempre (quitar es caro). Revisar el ejemplo de la sección 6 antes de programar.
