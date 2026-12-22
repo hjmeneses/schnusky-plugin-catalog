@@ -213,7 +213,11 @@ def read_forum_list():
 # ---------------------------------------------------------------- GitHub
 
 def read_github(repo, token):
-    """(stable, beta) como dicts {version, date, assets} o None; levanta RuntimeError si falla."""
+    """(stable, beta, bare): stable y beta como dicts {version, date, assets} o None; bare, la versión más alta
+    de un release sin archivos o None. Levanta RuntimeError si falla.
+
+    Un release sin archivos no cuenta: es una etiqueta con notas, no algo que se pueda instalar (exeldro publica
+    los binarios en el foro; obs-gradient-source 0.3.3 solo existe así). Se anota en bare para que se vea."""
     headers = {"Accept": "application/vnd.github+json"}
     if token:
         headers["Authorization"] = f"Bearer {token}"
@@ -221,11 +225,15 @@ def read_github(repo, token):
     if status != 200:
         raise RuntimeError(f"GitHub {repo}: HTTP {status}")
     best = {False: None, True: None}
+    bare = None
     for rel in json.loads(body):
         if rel.get("draft"):
             continue
         v = Version.parse(rel.get("tag_name")) or Version.parse(rel.get("name"))
         if not v:
+            continue
+        if not rel.get("assets"):
+            bare = v if bare is None or bare < v else bare
             continue
         pre = bool(rel.get("prerelease")) or v.pre
         cur = best[pre]
@@ -248,7 +256,9 @@ def read_github(repo, token):
     stable, beta = best[False], best[True]
     if beta and stable and not stable[0] < beta[0]:
         beta = None
-    return pack(stable), pack(beta)
+    if bare and stable and not stable[0] < bare:
+        bare = None  # ya hay una más nueva o igual con archivos: no hay nada que contar
+    return pack(stable), pack(beta), bare.clean() if bare else None
 
 
 def canonical_repo(repo, token):
@@ -263,11 +273,14 @@ def canonical_repo(repo, token):
 
 
 def previous_github(prev):
-    """Lo que la corrida anterior sacó de GitHub, para reusarlo sin consultar."""
+    """Lo que la corrida anterior sacó de GitHub, para reusarlo sin consultar. Lo que vino de un release sin
+    archivos (catálogos de antes de esa regla) no se reusa."""
     out = []
     for ch in ("stable", "beta"):
         c = prev.get(ch)
-        out.append({k: c[k] for k in ("version", "date", "assets")} if c and "github" in c.get("from", []) else None)
+        ok = c and "github" in c.get("from", []) and c.get("assets")
+        out.append({k: c[k] for k in ("version", "date", "assets")} if ok else None)
+    out.append(prev.get("seen", {}).get("githubNoFiles"))
     return tuple(out)
 
 
@@ -448,11 +461,11 @@ def build(sources, previous, token, now):
                     repo = prev["repo"]  # el nombre actual que se resolvió antes (repo renombrado)
 
         # GitHub: lo curado en cada corrida; lo automático, una vez al día
-        github_stable = github_beta = None
+        github_stable = github_beta = github_bare = None
         if repo:
             if entry["curated"] or daily or not prev or prev.get("repo") != repo:
                 try:
-                    github_stable, github_beta = read_github(repo, token)
+                    github_stable, github_beta, github_bare = read_github(repo, token)
                     rule = {"repo": repo, "forum": entry.get("forum", "")}
                     moved = any(not url_allowed(a["url"], rule)
                                 for g in (github_stable, github_beta) if g for a in g["assets"])
@@ -470,11 +483,13 @@ def build(sources, previous, token, now):
                             errors.append(f"GitHub: descargas fuera de {repo} (¿repo mudado? corregir en "
                                           f"sources.json): {bad[0]}")
                             g["assets"] = [a for a in g["assets"] if url_allowed(a["url"], rule)]
+                    # Si no quedó ningún archivo, ese release tampoco se puede instalar
+                    github_stable, github_beta = (g if g and g["assets"] else None for g in (github_stable, github_beta))
                 except RuntimeError as e:
                     errors.append(str(e))
-                    github_stable, github_beta = previous_github(prev)
+                    github_stable, github_beta, github_bare = previous_github(prev)
             else:
-                github_stable, github_beta = previous_github(prev)
+                github_stable, github_beta, github_bare = previous_github(prev)
 
         stable, beta = combine(entry, fid, forum_seen, github_stable, github_beta, prev)
         seen = {}
@@ -492,6 +507,8 @@ def build(sources, previous, token, now):
             seen["github"] = github_stable["version"]
         if github_beta:
             seen["githubBeta"] = github_beta["version"]
+        if github_bare:
+            seen["githubNoFiles"] = github_bare  # release más nuevo, pero sin archivos: no cuenta
 
         out = {"name": entry["name"]}
         if entry.get("forum"):

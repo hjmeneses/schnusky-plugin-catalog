@@ -142,6 +142,42 @@ class CombineTest(unittest.TestCase):
         self.assertEqual(beta["version"], "2.1.0-beta")
 
 
+class BareReleaseTest(unittest.TestCase):  # exeldro/obs-gradient-source 0.3.3: release sin archivos
+    def releases(self, *rels):
+        import json
+        body = json.dumps([{"tag_name": t, "published_at": "2025-11-11T00:00:00Z",
+                            "assets": [{"name": "a.zip", "browser_download_url": "u", "size": 1}] if files else []}
+                           for t, files in rels]).encode()
+        old = bc.fetch
+        bc.fetch = lambda url, headers=None: (200, body)
+        try:
+            return bc.read_github("o/r", None)
+        finally:
+            bc.fetch = old
+
+    def test_only_bare(self):  # Gradient Source: nada con archivos, la versión sale del foro
+        stable, beta, bare = self.releases(("0.3.3", False), ("0.3.2", False))
+        self.assertEqual((stable, beta, bare), (None, None, "0.3.3"))
+        stable, _ = bc.combine({}, "1172", {"version": "0.3.2"}, stable, beta, None)
+        self.assertEqual((stable["version"], stable["from"]), ("0.3.2", ["forum"]))
+        # Si el foro publica la 0.3.3, se baja del foro
+        stable, _ = bc.combine({}, "1172", {"version": "0.3.3"}, None, None, None)
+        self.assertEqual(stable["assets"][0]["url"], "https://obsproject.com/forum/resources/1172/download")
+
+    def test_bare_newer_than_files(self):  # el último sin archivos: cuenta el anterior que sí tiene
+        stable, _, bare = self.releases(("2.0", False), ("1.9", True))
+        self.assertEqual((stable["version"], bare), ("1.9", "2.0"))
+
+    def test_bare_older_is_not_noted(self):
+        _, _, bare = self.releases(("2.0", True), ("1.9", False))
+        self.assertIsNone(bare)
+
+    def test_previous_bare_not_reused(self):  # catálogos de antes de la regla
+        prev = {"stable": {"version": "0.3.3", "date": "x", "assets": [], "from": ["github"]},
+                "seen": {"githubNoFiles": "0.3.3"}}
+        self.assertEqual(bc.previous_github(prev), (None, None, "0.3.3"))
+
+
 class BinaryPickTest(unittest.TestCase):
     def pick(self, *names):
         a = bs.pick_windows_asset([{"name": n, "url": "u", "size": 1} for n in names])
