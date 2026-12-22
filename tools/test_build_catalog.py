@@ -219,5 +219,56 @@ class ScanRetryTest(unittest.TestCase):
         self.assertEqual(self.tried, ["p-windows.zip"])
 
 
+class ScanKindTest(unittest.TestCase):
+    """Qué cuenta como error y qué como "no trae plugin", y qué se vuelve a revisar al subir el escáner."""
+
+    def setUp(self):
+        import tempfile
+        self.dir = tempfile.TemporaryDirectory()
+
+    def tearDown(self):
+        self.dir.cleanup()
+
+    def file(self, name, data):
+        import os
+        p = os.path.join(self.dir.name, name)
+        with open(p, "wb") as f:
+            f.write(data)
+        return p
+
+    def test_installer_kind(self):
+        self.assertEqual(bs.installer_kind(self.file("a.exe", b"MZ..Inno Setup Setup Data (6.7.0) (u)")), "Inno Setup 6.7.0")
+        self.assertEqual(bs.installer_kind(self.file("b.exe", b"MZ..Nullsoft Install System")), "NSIS")
+        self.assertEqual(bs.installer_kind(self.file("c.exe", b"MZ..PyInstaller..")), "PyInstaller")
+        self.assertIsNone(bs.installer_kind(self.file("d.exe", b"MZ....")))
+
+    def test_build_folder_zip_is_no_plugin(self):  # Celestial Hymns: carpeta de CMake con CompilerIdC.exe
+        import zipfile
+        p = self.file("x-Windows.zip", b"")
+        with zipfile.ZipFile(p, "w") as z:
+            z.writestr("CMakeFiles/CompilerIdC/CompilerIdC.exe", b"MZ....")
+            z.writestr("CMakeCache.txt", b"x")
+        with self.assertRaises(bs.NoPlugin):
+            bs.scan(p)
+
+    def test_no_plugin_is_not_error(self):
+        p = self.file("x.zip", b"")
+        import zipfile
+        with zipfile.ZipFile(p, "w") as z:
+            z.writestr("readme.txt", b"linux only")
+        r = bc.scan_asset(type("M", (), {"download": staticmethod(lambda *a: None), "scan": staticmethod(bs.scan),
+                                         "NoPlugin": bs.NoPlugin})(), {"name": "x.zip", "url": "u"}, self.dir.name)
+        self.assertIn("none", r)
+        self.assertNotIn("error", r)
+
+    def test_rescan_only_errors(self):
+        ok, err = {"stamp": "2|1.0|p.zip", "modules": ["p"]}, {"stamp": "2|1.0|p.exe", "error": "x"}
+        self.assertTrue(bc.same_scan(ok, "3|1.0|p.zip", 2))
+        self.assertFalse(bc.same_scan(err, "3|1.0|p.exe", 2))
+        self.assertFalse(bc.same_scan(ok, "3|1.1|p.zip", 2))  # versión nueva del plugin
+        self.assertFalse(bc.same_scan(ok, "3|1.0|p.zip", 3))  # FULL_SCAN subió: todo de nuevo
+        self.assertTrue(bc.same_scan(err, "2|1.0|p.exe", 2))  # mismo sello: no se reintenta
+
+
 if __name__ == "__main__":
     unittest.main()

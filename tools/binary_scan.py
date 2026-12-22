@@ -13,8 +13,11 @@ import tempfile
 import urllib.request
 import zipfile
 
-# Sube cuando cambia cómo se lee un artefacto: lo revisado con una versión anterior se revisa de nuevo
-SCAN_VERSION = 2
+# Sube cuando cambia cómo se lee un artefacto
+SCAN_VERSION = 3
+# Subir SCAN_VERSION vuelve a revisar solo lo que tuvo error; lo revisado con una versión menor que
+# FULL_SCAN se revisa todo de nuevo (subirla solo si cambia cómo se lee lo que ya salía bien)
+FULL_SCAN = 2
 MAX_ASSET = 400 * 1024 * 1024  # no se baja nada más grande
 MAX_DLL = 200 * 1024 * 1024
 MACHINE_X64 = 0x8664
@@ -177,6 +180,35 @@ def _dlls_from_dir(root):
                         yield os.path.relpath(p, root), fh.read()
 
 
+class NoPlugin(RuntimeError):
+    """El artefacto se leyó bien y no trae un plugin de OBS para Windows x64 (de Linux, un programa
+    aparte, una carpeta de compilación): es un resultado, no una falla que atender."""
+
+
+INSTALLERS = ("Inno Setup", "NSIS", "MSI")
+PROGRAMS = ("PyInstaller", ".NET")
+
+def installer_kind(path):
+    """Qué es un .exe por sus firmas, sin ejecutarlo: "Inno Setup 6.7.0", "NSIS", "PyInstaller", ".NET" o None.
+    En un Inno se dice la versión: innoextract 1.9 no lee los formatos de 6.3 en adelante."""
+    with open(path, "rb") as fh:
+        data = fh.read(MAX_ASSET)
+    if data[:8] == b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
+        return "MSI"
+    m = re.search(rb"Inno Setup Setup Data \(([\d.]+)", data)
+    if m:
+        return "Inno Setup " + m.group(1).decode()
+    if b"Inno Setup" in data:
+        return "Inno Setup"
+    if b"Nullsoft" in data:
+        return "NSIS"
+    if b"PyInstaller" in data or b"_MEIPASS" in data:
+        return "PyInstaller"
+    if b"mscoree.dll" in data:
+        return ".NET"
+    return None
+
+
 def _extract(path, dest):
     """Abre un instalador sin ejecutarlo. Devuelve el nombre de la herramienta que sirvió, o None."""
     low = path.lower()
@@ -215,17 +247,26 @@ def scan(path, depth=0):
                     inner = [i for i in z.infolist() if i.filename.lower().endswith((".exe", ".msi", ".zip"))
                              and 0 < i.file_size <= MAX_ASSET]
                     inner.sort(key=lambda i: KINDS.index(os.path.splitext(i.filename.lower())[1]))
-                    if inner:
-                        target = os.path.join(tmp, "inner" + os.path.splitext(inner[0].filename)[1].lower())
-                        with z.open(inner[0]) as src, open(target, "wb") as dst:
+                    for i in inner:
+                        target = os.path.join(tmp, "inner" + os.path.splitext(i.filename)[1].lower())
+                        with z.open(i) as src, open(target, "wb") as dst:
                             shutil.copyfileobj(src, dst)
+                        # Un .exe que no es instalador (el programa mismo, o CompilerIdC.exe de una carpeta
+                        # de compilación de CMake) no se abre: no es el empaque del plugin
+                        if target.endswith(".exe") and not (installer_kind(target) or "").startswith(INSTALLERS) \
+                                and not re.search(r"setup|install", os.path.basename(i.filename), re.I):
+                            os.remove(target)
+                            continue
                         r = scan(target, depth + 1)
                         r["via"] = "zip+" + r["via"]
                         return r
         else:
             via = _extract(path, tmp)
             if not via:
-                raise RuntimeError("no se pudo abrir el instalador")
+                kind = installer_kind(path)
+                if kind in PROGRAMS:
+                    raise NoPlugin(f"programa aparte, no instalador ({kind})")
+                raise RuntimeError(f"no se pudo abrir el instalador ({kind or 'tipo desconocido'})")
             dlls = list(_dlls_from_dir(tmp))
         modules, min_obs, qt = [], [], []
         for name, data in dlls:
@@ -246,7 +287,7 @@ def scan(path, depth=0):
             if q:
                 qt.append(q)
         if not modules:
-            raise RuntimeError(f"sin plugins x64 de OBS ({via}, {len(dlls)} DLL)")
+            raise NoPlugin(f"sin plugins x64 de OBS ({via}, {len(dlls)} DLL)")
         key = lambda v: tuple(int(x) for x in v.split("."))
         return {
             "modules": sorted(modules),

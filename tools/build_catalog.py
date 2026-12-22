@@ -550,7 +550,9 @@ def scan_binaries(plugins, prev_plugins, max_downloads, max_seconds):
         assets = binary_scan.windows_assets(channel["assets"]) if channel and "github" in channel["from"] else []
         # El sello va con el primer candidato: si cambia cuál va primero, se revisa de nuevo
         stamp = f"{binary_scan.SCAN_VERSION}|{channel['version']}|{assets[0]['name']}" if assets else None
-        if prev_bin and (stamp is None or prev_bin.get("stamp") == stamp):
+        if prev_bin and (stamp is None or same_scan(prev_bin, stamp, binary_scan.FULL_SCAN)):
+            if stamp and prev_bin.get("stamp") != stamp:
+                prev_bin = dict(prev_bin, stamp=stamp)  # vale con el escáner nuevo: no se vuelve a bajar
             apply(key, e, prev_bin)  # sin artefacto nuevo: vale lo de antes
         elif assets:
             pending.append((key, e, assets[:MAX_TRIES], stamp, prev_bin))
@@ -583,6 +585,10 @@ def scan_binaries(plugins, prev_plugins, max_downloads, max_seconds):
     left = len(pending) - done
     notes.append(f"binarios: {done} revisados en esta corrida ({downloads} descargas), {left} pendientes")
     for e in plugins.values():
+        err = (e["seen"].get("binary") or {}).get("error")
+        if err:
+            notes.append(f"{e['name']}: binario: {err}")
+    for e in plugins.values():
         b = e["seen"].get("binary") or {}
         if e["modulesFrom"] == "manual" and e["modules"] and b.get("modules") and \
                 sorted(m.lower() for m in b["modules"]) != sorted(m.lower() for m in e["modules"]):
@@ -601,11 +607,26 @@ def scan_asset(binary_scan, asset, tmp):
             if r[f]:
                 result[f] = r[f]
         return result
+    except binary_scan.NoPlugin as ex:
+        return {"none": str(ex)[:200]}  # se leyó bien: no hay nada que atender
     except Exception as ex:
         return {"error": str(ex)[:200]}
     finally:
         if os.path.exists(path):
             os.remove(path)
+
+
+def same_scan(prev_bin, stamp, full_scan):
+    """¿Vale lo revisado antes? Mismo sello, o solo subió SCAN_VERSION y antes no hubo error: subir la
+    versión vuelve a revisar solo lo que falló. Lo revisado con una versión menor que `full_scan` se
+    revisa siempre."""
+    old = (prev_bin.get("stamp") or "").split("|", 1)
+    new = stamp.split("|", 1)
+    if old == new:
+        return True
+    if len(old) != 2 or old[1] != new[1] or not old[0].isdigit() or int(old[0]) < full_scan:
+        return False
+    return "error" not in prev_bin
 
 
 def apply_binary(e, result, taken):
