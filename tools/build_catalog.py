@@ -28,6 +28,7 @@ FORUM_LIST = FORUM + "plugins/?order=last_update&page={}"
 FORUM_DELAY = 1.0  # s entre peticiones al foro
 MAX_LIST_PAGES = 40  # tope de seguridad (hoy son 17)
 MAX_BUNDLE = 6  # más módulos que esto en un artefacto = paquete de varios plugins: no se asignan
+MAX_TRIES = 3  # artefactos que se prueban por versión si el primero falla o no trae módulos
 MIN_KEEP = 0.8  # alarma si las entradas con versión caen más del 20 %
 SLOTS = 4  # corridas por día: lo que se revisa "una vez al día" se reparte entre ellas
 
@@ -546,46 +547,65 @@ def scan_binaries(plugins, prev_plugins, max_downloads, max_seconds):
     for key, e in plugins.items():
         prev_bin = prev_plugins.get(key, {}).get("seen", {}).get("binary")
         channel = e["stable"] or e["beta"]
-        asset = binary_scan.pick_windows_asset(channel["assets"]) if channel and "github" in channel["from"] else None
-        stamp = f"{binary_scan.SCAN_VERSION}|{channel['version']}|{asset['name']}" if asset else None
+        assets = binary_scan.windows_assets(channel["assets"]) if channel and "github" in channel["from"] else []
+        # El sello va con el primer candidato: si cambia cuál va primero, se revisa de nuevo
+        stamp = f"{binary_scan.SCAN_VERSION}|{channel['version']}|{assets[0]['name']}" if assets else None
         if prev_bin and (stamp is None or prev_bin.get("stamp") == stamp):
             apply(key, e, prev_bin)  # sin artefacto nuevo: vale lo de antes
-        elif asset:
-            pending.append((key, e, asset, stamp, prev_bin))
+        elif assets:
+            pending.append((key, e, assets[:MAX_TRIES], stamp, prev_bin))
     # Primero lo que no tiene módulo, y lo actualizado más recientemente
     pending.sort(key=lambda p: p[1].get("updated") or "", reverse=True)
     pending.sort(key=lambda p: bool(p[1]["modules"]))  # estable: conserva lo reciente primero
 
-    notes, start, done = [], time.monotonic(), 0
+    notes, start, done, downloads = [], time.monotonic(), 0, 0
     with tempfile.TemporaryDirectory() as tmp:
-        for key, e, asset, stamp, prev_bin in pending:
-            if done >= max_downloads or time.monotonic() - start > max_seconds:
+        for key, e, assets, stamp, prev_bin in pending:
+            if downloads >= max_downloads or time.monotonic() - start > max_seconds:
                 if prev_bin:
                     apply(key, e, prev_bin)  # se queda lo anterior hasta revisar la versión nueva
                 continue
             done += 1
-            path = os.path.join(tmp, re.sub(r"[^\w.-]", "_", asset["name"]))
-            try:
-                binary_scan.download(asset["url"], path, UA)
-                r = binary_scan.scan(path)
-                result = {"stamp": stamp, "modules": r["modules"], "via": r["via"]}
-                for f in ("minObs", "qt"):
-                    if r[f]:
-                        result[f] = r[f]
-            except Exception as ex:  # binarios ajenos: cualquier falla queda anotada, no tumba la corrida
-                result = {"stamp": stamp, "error": str(ex)[:200]}
-            finally:
-                if os.path.exists(path):
-                    os.remove(path)
+            result = None
+            for i, asset in enumerate(assets):
+                if i and (downloads >= max_downloads or time.monotonic() - start > max_seconds):
+                    break  # sin presupuesto para otro candidato: queda la falla del anterior
+                downloads += 1
+                r = scan_asset(binary_scan, asset, tmp)
+                r["stamp"] = stamp
+                if i:
+                    r["asset"] = asset["name"]  # no fue el primero: se dice cuál sirvió
+                if r.get("modules") or result is None:
+                    result = r
+                if r.get("modules"):
+                    break  # falló o no trajo módulos de OBS: se prueba el siguiente
             apply(key, e, result)
     left = len(pending) - done
-    notes.append(f"binarios: {done} revisados en esta corrida, {left} pendientes")
+    notes.append(f"binarios: {done} revisados en esta corrida ({downloads} descargas), {left} pendientes")
     for e in plugins.values():
         b = e["seen"].get("binary") or {}
         if e["modulesFrom"] == "manual" and e["modules"] and b.get("modules") and \
                 sorted(m.lower() for m in b["modules"]) != sorted(m.lower() for m in e["modules"]):
             notes.append(f"{e['name']}: a mano {e['modules']}, en el binario {b['modules']}")
     return notes
+
+
+def scan_asset(binary_scan, asset, tmp):
+    """Baja y revisa un artefacto. Binarios ajenos: cualquier falla queda anotada, no tumba la corrida."""
+    path = os.path.join(tmp, re.sub(r"[^\w.-]", "_", asset["name"]))
+    try:
+        binary_scan.download(asset["url"], path, UA)
+        r = binary_scan.scan(path)
+        result = {"modules": r["modules"], "via": r["via"]}
+        for f in ("minObs", "qt"):
+            if r[f]:
+                result[f] = r[f]
+        return result
+    except Exception as ex:
+        return {"error": str(ex)[:200]}
+    finally:
+        if os.path.exists(path):
+            os.remove(path)
 
 
 def apply_binary(e, result, taken):

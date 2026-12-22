@@ -160,7 +160,8 @@ Solo se programa lo de 1.0 (`schema`, `generated`, `retire`). v2/v3 queda escrit
 1b. **H1b – Todo el foro** (sección 7b; programado 2026-12-21: 357 entradas, 322 con versión estable): entradas automáticas desde la lista, `sources.json` como correcciones, páginas solo al cambiar, repo desde "Source Code URL", formato 1.1, archivo compacto.
 2. **H2 – Módulos desde los binarios** (programado 2026-12-21, formato 1.2; `tools/binary_scan.py`, sin `pefile`: la tabla PE se lee con `struct`). Notas de la implementación:
    - Solo artefactos de **releases de GitHub**: la descarga del foro responde 403 sin sesión. Los ~107 plugins solo del foro quedan sin módulo salvo corrección a mano.
-   - Elección del artefacto por orden de preferencia (dice "windows" > genérico; .zip > .exe > .msi > .7z > .dll suelta); se descartan mac/linux/arm64/32 bits/símbolos. 228 de 357 tienen candidato.
+   - Elección del artefacto por orden de preferencia (dice "windows" > genérico; .zip > .exe > .msi > .7z > .dll suelta); se descartan mac/linux/arm64/32 bits/símbolos. 228 de 357 tienen candidato. "portable" cuenta como "windows" (solo se publica para Windows), así que un zip portátil va antes del instalador.
+   - Si el artefacto falla o no trae módulos de OBS, se prueba el siguiente candidato (hasta 3, dentro del presupuesto de descargas); `seen.binary.asset` dice cuál sirvió si no fue el primero. Caso: Flood-Tuber, instalador Inno Setup 6.3+ que innoextract 1.9 (2020, la última publicada) no lee.
    - Se aceptan DLL x64 y ARM64 para el nombre (un instalador NSIS trae las dos con la misma ruta y 7z deja la última); se ignoran 32 bits y los módulos del núcleo de OBS (un paquete trae un OBS portátil).
    - MSI solo con `msiextract` (7z da nombres internos `CM_FP_…`). Un .zip sin DLL que trae un instalador o un .zip se abre un nivel más.
    - Más de 6 módulos tras quitar núcleo y los ya asignados a mano a otra entrada = paquete (Aitum Stream Suite): no se asignan.

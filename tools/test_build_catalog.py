@@ -167,9 +167,56 @@ class BinaryPickTest(unittest.TestCase):
     def test_version_with_32_is_fine(self):
         self.assertEqual(self.pick("p-1.32.0-windows.zip"), "p-1.32.0-windows.zip")
 
+    def test_portable_zip_before_installer(self):  # Flood-Tuber: Inno Setup 6.3+ que innoextract 1.9 no lee
+        self.assertEqual(self.pick("FloodTuber-Installer-1.3.0.exe", "FloodTuber-Portable-v1.3.0.zip"),
+                         "FloodTuber-Portable-v1.3.0.zip")
+
     def test_qt(self):
         self.assertEqual(bs.qt_major(["KERNEL32.dll", "Qt6Core.dll", "obs.dll"]), 6)
         self.assertIsNone(bs.qt_major(["obs.dll"]))
+
+
+class ScanRetryTest(unittest.TestCase):
+    """Si el primer artefacto falla o no trae módulos, se prueba el siguiente (sin red: scan_asset falso)."""
+
+    def setUp(self):
+        self.real, self.tried = bc.scan_asset, []
+
+    def tearDown(self):
+        bc.scan_asset = self.real
+
+    def run_scan(self, answers, names, max_downloads=40):
+        def fake(_bs, asset, _tmp):
+            self.tried.append(asset["name"])
+            return dict(answers[asset["name"]])
+        bc.scan_asset = fake
+        e = {"name": "P", "modules": [], "modulesFrom": None, "seen": {}, "updated": "2026-12-20", "beta": None,
+             "stable": {"version": "1.0", "from": "github", "assets": [{"name": n, "url": "u", "size": 1} for n in names]}}
+        bc.scan_binaries({"forum:1": e}, {}, max_downloads, 60)
+        return e
+
+    def test_falls_back_to_next(self):
+        e = self.run_scan({"p-windows.zip": {"error": "no se pudo abrir"}, "p-windows.exe": {"modules": ["p"], "via": "7z"}},
+                          ["p-windows.exe", "p-windows.zip"])
+        self.assertEqual(self.tried, ["p-windows.zip", "p-windows.exe"])
+        self.assertEqual(e["modules"], ["p"])
+        self.assertEqual(e["seen"]["binary"]["asset"], "p-windows.exe")
+        self.assertTrue(e["seen"]["binary"]["stamp"].endswith("|p-windows.zip"))  # el sello sigue al primero
+
+    def test_first_good_stops(self):
+        e = self.run_scan({"p-windows.zip": {"modules": ["p"], "via": "zip"}}, ["p-windows.exe", "p-windows.zip"])
+        self.assertEqual(self.tried, ["p-windows.zip"])
+        self.assertNotIn("asset", e["seen"]["binary"])
+
+    def test_all_fail_keeps_first_error(self):
+        e = self.run_scan({"p-windows.zip": {"error": "a"}, "p-windows.exe": {"modules": [], "via": None}},
+                          ["p-windows.exe", "p-windows.zip"])
+        self.assertEqual(e["seen"]["binary"]["error"], "a")
+        self.assertEqual(e["modules"], [])
+
+    def test_budget_limits_retries(self):
+        self.run_scan({"p-windows.zip": {"error": "a"}}, ["p-windows.exe", "p-windows.zip"], max_downloads=1)
+        self.assertEqual(self.tried, ["p-windows.zip"])
 
 
 if __name__ == "__main__":

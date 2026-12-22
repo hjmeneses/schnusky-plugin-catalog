@@ -38,10 +38,11 @@ CORE_MODULES = {
 
 # ---------------------------------------------------------------- elegir y bajar
 
-def pick_windows_asset(assets):
-    """El artefacto de Windows x64 más probable, o None. Prefiere lo que dice "windows" y .zip
-    antes que instalador; si nada lo dice, prueba un .zip genérico (el escaneo decide si sirve)."""
-    best = None
+def windows_assets(assets):
+    """Candidatos de Windows x64, del más probable al menos. Prefiere lo que dice "windows" (o
+    "portable", que solo se publica para Windows) y .zip antes que instalador: un instalador puede
+    venir en un formato que los extractores no leen (Inno Setup 6.3+ con innoextract 1.9)."""
+    ranked = []
     for a in assets:
         low = a.get("name", "").lower()
         ext = os.path.splitext(low)[1]
@@ -49,10 +50,15 @@ def pick_windows_asset(assets):
             continue
         if (a.get("size") or 0) > MAX_ASSET:
             continue
-        rank = (0 if WINDOWS.search(low) else 1, KINDS.index(ext), 0 if "64" in low else 1, "portable" not in low)
-        if best is None or rank < best[0]:
-            best = (rank, a)
-    return best[1] if best else None
+        tagged = WINDOWS.search(low) or "portable" in low
+        ranked.append(((0 if tagged else 1, KINDS.index(ext), 0 if "64" in low else 1, "portable" not in low), a))
+    ranked.sort(key=lambda r: r[0])  # estable: a igual rango, el orden del release
+    return [a for _, a in ranked]
+
+def pick_windows_asset(assets):
+    """El artefacto de Windows x64 más probable, o None."""
+    found = windows_assets(assets)
+    return found[0] if found else None
 
 def download(url, dest, user_agent):
     req = urllib.request.Request(url, headers={"User-Agent": user_agent})
