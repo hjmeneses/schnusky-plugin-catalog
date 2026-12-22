@@ -692,5 +692,196 @@
     "modules": [
       "xObsBrowserAutoRefresh"
     ]
+  },
+  "forum:353": {
+    "name": "Logitech LCD Plugin",
+    "forum": "https://obsproject.com/forum/resources/logitech-lcd-plugin.353/",
+    "modules": [
+      "LogiLCD"
+    ]
+  },
+  "forum:367": {
+    "name": "Pulse Sensor Amped Plugin",
+    "forum": "https://obsproject.com/forum/resources/pulse-sensor-amped-plugin.367/",
+    "modules": [
+      "win-pulse-sensor-amped"
+    ]
+  },
+  "forum:419": {
+    "name": "Mic DSP (Note: merged in OBS Studio 0.15.3)",
+    "forum": "https://obsproject.com/forum/resources/mic-dsp-note-merged-in-obs-studio-0-15-3.419/",
+    "repo": "r52/mic-dsp"
+  },
+  "forum:447": {
+    "name": "Text Source using Pango",
+    "forum": "https://obsproject.com/forum/resources/text-source-using-pango.447/",
+    "repo": "reboot/obs-text-pango"
+  },
+  "forum:448": {
+    "name": "TeamSpeak 3 Studio Plugin",
+    "forum": "https://obsproject.com/forum/resources/teamspeak-3-studio-plugin.448/",
+    "modules": [
+      "TS3Plugin"
+    ]
+  },
+  "forum:471": {
+    "name": "RedDot",
+    "forum": "https://obsproject.com/forum/resources/reddot.471/",
+    "repo": "AfzalivE/RedDot-OBS-Studio-plugin"
+  },
+  "forum:490": {
+    "name": "OBS Studio Status overlay (requires Playclaw)",
+    "forum": "https://obsproject.com/forum/resources/obs-studio-status-overlay-requires-playclaw.490/",
+    "modules": [
+      "OBS_Studio_status_export_x64"
+    ]
+  },
+  "forum:498": {
+    "name": "Video Transition / Stinger Transition",
+    "forum": "https://obsproject.com/forum/resources/video-transition-stinger-transition.498/",
+    "modules": [
+      "stinger-transition"
+    ]
+  },
+  "forum:504": {
+    "name": "tsuki-studio | A Lua Interface",
+    "forum": "https://obsproject.com/forum/resources/tsuki-studio-a-lua-interface.504/",
+    "modules": [
+      "tsuki-studio"
+    ]
+  },
+  "forum:534": {
+    "name": "OpenVR input plugin",
+    "forum": "https://obsproject.com/forum/resources/openvr-input-plugin.534/",
+    "repo": "baffler/OBS-OpenVR-Input-Plugin"
+  },
+  "forum:556": {
+    "name": "obs-ghostscript",
+    "forum": "https://obsproject.com/forum/resources/obs-ghostscript.556/",
+    "repo": "nleseul/obs-ghostscript"
+  },
+  "forum:573": {
+    "name": "obs-shaderfilter",
+    "forum": "https://obsproject.com/forum/resources/obs-shaderfilter.573/",
+    "repo": "nleseul/obs-shaderfilter"
+  },
+  "forum:575": {
+    "name": "Instant Replay",
+    "forum": "https://obsproject.com/forum/resources/instant-replay.575/",
+    "modules": [
+      "InstantReplay"
+    ]
+  },
+  "forum:596": {
+    "name": "Prosense stitcher for OBS Studio",
+    "forum": "https://obsproject.com/forum/resources/prosense-stitcher-for-obs-studio.596/",
+    "repo": "prosensetv/prosense-obs-stitcher"
+  },
+  "forum:620": {
+    "name": "rematrix-filter plugin",
+    "forum": "https://obsproject.com/forum/resources/rematrix-filter-plugin.620/",
+    "repo": "Andersama/rematrix-filter"
+  },
+  "forum:668": {
+    "name": "motion-effect",
+    "forum": "https://obsproject.com/forum/resources/motion-effect.668/",
+    "repo": "CatxFish/motion-effect"
+  },
+  "forum:762": {
+    "name": "dvd screensaver",
+    "forum": "https://obsproject.com/forum/resources/dvd-screensaver.762/",
+    "repo": "univrsal/dvds3"
+  },
+  "forum:790": {
+    "name": "GC 444 Filter",
+    "forum": "https://obsproject.com/forum/resources/gc-444-filter.790/",
+    "repo": "TiKevin83/OBS-GC444Filter"
+  },
+  "forum:871": {
+    "name": "Custom Effect",
+    "forum": "https://obsproject.com/forum/resources/custom-effect.871/",
+    "modules": [
+      "custom-effects"
+    ]
+  },
+  "forum:985": {
+    "name": "Live2D Model Plugin",
+    "forum": "https://obsproject.com/forum/resources/live2d-model-plugin.985/",
+    "modules": [
+      "live2d_plugin"
+    ]
+  },
+  "forum:1142": {
+    "name": "Virtual Cam Filter [Discontinued]",
+    "forum": "https://obsproject.com/forum/resources/virtual-cam-filter-discontinued.1142/",
+    "modules": [
+      "virtual-cam-filter"
+    ]
+  },
+  "forum:1484": {
+    "name": "Durchblick",
+    "forum": "https://obsproject.com/forum/resources/durchblick.1484/",
+    "repo": "univrsal/durchblick"
+  },
+  "forum:1525": {
+    "name": "Antavore Watermark Generator",
+    "forum": "https://obsproject.com/forum/resources/antavore-watermark-generator.1525/",
+    "modules": [
+      "antavore"
+    ]
+  },
+  "forum:1817": {
+    "name": "SiiliCam-Obs",
+    "forum": "https://obsproject.com/forum/resources/siilicam-obs.1817/",
+    "modules": [
+      "SiiliCam-obs"
+    ]
+  },
+  "forum:1949": {
+    "name": "Excel2OBS",
+    "forum": "https://obsproject.com/forum/resources/excel2obs.1949/",
+    "repo": "loseisbest/Excel2OBS"
+  },
+  "forum:2005": {
+    "name": "Window Dock",
+    "forum": "https://obsproject.com/forum/resources/window-dock.2005/",
+    "modules": [
+      "window-dock"
+    ]
+  },
+  "forum:2193": {
+    "name": "Aurora-RGB Streaming/Recording State",
+    "forum": "https://obsproject.com/forum/resources/aurora-rgb-streaming-recording-state.2193/",
+    "modules": [
+      "auroraGsi"
+    ]
+  },
+  "forum:2484": {
+    "name": "Remember to Talk",
+    "forum": "https://obsproject.com/forum/resources/remember-to-talk.2484/",
+    "modules": [
+      "remember-to-talk"
+    ]
+  },
+  "forum:2592": {
+    "name": "Easy Backup and Delay",
+    "forum": "https://obsproject.com/forum/resources/easy-backup-and-delay.2592/",
+    "modules": [
+      "EasyBackupandDelay"
+    ]
+  },
+  "forum:2843": {
+    "name": "blink-filter-for-obs",
+    "forum": "https://obsproject.com/forum/resources/blink-filter-for-obs.2843/",
+    "modules": [
+      "obs-blink-filter"
+    ]
+  },
+  "forum:2980": {
+    "name": "Cbran Cam",
+    "forum": "https://obsproject.com/forum/resources/cbran-cam.2980/",
+    "modules": [
+      "cbrancam-obs"
+    ]
   }
 }
