@@ -14,7 +14,7 @@ import urllib.request
 import zipfile
 
 # Sube cuando cambia cómo se lee un artefacto
-SCAN_VERSION = 3
+SCAN_VERSION = 4
 # Subir SCAN_VERSION vuelve a revisar solo lo que tuvo error; lo revisado con una versión menor que
 # FULL_SCAN se revisa todo de nuevo (subirla solo si cambia cómo se lee lo que ya salía bien)
 FULL_SCAN = 2
@@ -215,13 +215,19 @@ def _extract(path, dest):
     tries = []
     if low.endswith(".msi") and shutil.which("msiextract"):
         tries.append(("msiextract", ["msiextract", "-C", dest, path]))
+    # tools/inno-dlls (innospect, Inno Setup hasta 7.x) antes que innoextract 1.9 (hasta 6.2)
+    inno_dlls = os.environ.get("INNO_DLLS") or shutil.which("inno-dlls")
+    if inno_dlls and not low.endswith(".msi"):
+        tries.append(("innospect", [inno_dlls, path, dest]))
     if shutil.which("innoextract"):
         tries.append(("innoextract", ["innoextract", "-s", "-d", dest, path]))
     seven = shutil.which("7z") or shutil.which("7za")
     if seven and not low.endswith(".msi"):  # en un MSI, 7z da nombres internos (CM_FP_…), no los reales
         tries.append(("7z", [seven, "x", "-y", f"-o{dest}", path]))
+    # Los extractores leen binarios ajenos: sin tokens en su entorno
+    env = {k: v for k, v in os.environ.items() if "TOKEN" not in k.upper()}
     for tool, cmd in tries:
-        r = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=600)
+        r = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=600, env=env)
         if r.returncode == 0 and any(f.lower().endswith(".dll") for _, _, fs in os.walk(dest) for f in fs):
             return tool
         shutil.rmtree(dest, ignore_errors=True)

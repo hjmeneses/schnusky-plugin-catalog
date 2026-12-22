@@ -1,0 +1,14 @@
+[package]
+name = "inno-dlls"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Saca las DLL de un instalador Inno Setup sin ejecutarlo (H2 del catálogo)"
+license = "MIT"
+
+[dependencies]
+# Versión fija: lee binarios ajenos; subirla a propósito, revisando el CHANGELOG
+innospect = "=0.3.0"
+
+[profile.release]
+strip = true
