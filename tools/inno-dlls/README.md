@@ -1,6 +1,6 @@
 # inno-dlls
 
-Saca las DLL de un instalador **Inno Setup** sin ejecutarlo. Lo usa `binary_scan.py` para encontrar el módulo de OBS de los plugins que se publican como `setup.exe` (H2 del catálogo, [SPEC.md](../../SPEC.md), sección 11, H2).
+Saca las DLL de un instalador **Inno Setup** sin ejecutarlo. Lo usa `binary_scan.py` para encontrar el módulo de OBS de los plugins que se publican como `setup.exe` (H2 del catálogo; [SPEC.md](../../SPEC.md), sección 11).
 
 ```
 inno-dlls <setup.exe> <carpeta>
