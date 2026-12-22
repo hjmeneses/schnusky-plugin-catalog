@@ -1,6 +1,6 @@
 {
  "schema": "1.2",
- "generated": "2026-12-22T01:33:02Z",
+ "generated": "2026-12-22T01:35:00Z",
  "retire": null,
  "plugins": {
   "forum:509": {
@@ -17,7 +17,7 @@
     "Linux"
    ],
    "minObsText": "0.16.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -45,7 +45,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.5",
     "date": "2026-11-15",
@@ -92,9 +92,18 @@
     "forumDate": "2026-11-15",
     "forumPage": "0.1.5",
     "forumRepo": "exeldro/obs-3d-effect",
-    "github": "0.1.5"
+    "github": "0.1.5",
+    "binary": {
+     "modules": [
+      "3d-effect"
+     ],
+     "via": "zip",
+     "minObs": "27.2.4",
+     "stamp": "2|0.1.5|3d-effect-0.1.5-windows.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "27.2.4"
   },
   "github:hjmeneses/obs-3d-effect": {
    "name": "3D Effect 2",
@@ -105,7 +114,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.0.0",
     "date": "2026-11-25",
@@ -163,7 +172,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.0",
     "date": "2024-08-03",
@@ -197,7 +206,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -222,7 +231,7 @@
     "Linux"
    ],
    "minObsText": "19.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -250,7 +259,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.0.0",
     "date": "2024-12-10",
@@ -279,8 +288,10 @@
    "forum": "https://obsproject.com/forum/resources/active-scene-dock.1464/",
    "repo": "layeh/obs-active-scene-dock",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "active-scene-dock"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "ao4828282",
    "tagline": "Docks that display the name and active time of the current preview and program scenes.",
@@ -291,7 +302,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.2",
     "date": "2022-02-01",
@@ -318,9 +329,20 @@
     "forumDate": "2022-01-29",
     "forumPage": "0.1.2",
     "forumRepo": "layeh/obs-active-scene-dock",
-    "github": "0.1.2"
+    "github": "0.1.2",
+    "binary": {
+     "modules": [
+      "active-scene-dock"
+     ],
+     "via": "zip",
+     "minObs": "27.0.0",
+     "qt": 5,
+     "stamp": "2|0.1.2|active-scene-dock-0.1.2-windows.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "27.0.0",
+   "qt": 5
   },
   "forum:1957": {
    "name": "Additional Chapter Hotkeys (30.2+)",
@@ -338,7 +360,7 @@
     "Windows"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.1",
     "date": "2024-06-13",
@@ -381,7 +403,7 @@
     "macOS"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.2",
     "date": "2026-11-05",
@@ -413,9 +435,18 @@
     "forumDate": "2026-11-05",
     "forumPage": "1.1.2",
     "forumRepo": "HoraiChan/obs-adjustment-layer",
-    "github": "1.1.2"
+    "github": "1.1.2",
+    "binary": {
+     "modules": [
+      "adjustment-layer"
+     ],
+     "via": "zip+7z",
+     "minObs": "31.0.0",
+     "stamp": "2|1.1.2|adjustment-layer-1.1.2-windows-installer.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "31.0.0"
   },
   "forum:1856": {
    "name": "Advanced Masks",
@@ -437,7 +468,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.6.1",
     "date": "2026-10-24",
@@ -533,7 +564,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.0",
     "date": "2025-04-06",
@@ -604,7 +635,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.37.2",
     "date": "2026-11-01",
@@ -708,7 +739,7 @@
     "Windows"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.6",
     "date": "2026-12-10",
@@ -772,7 +803,7 @@
     "Windows"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.4",
     "date": "2026-11-14",
@@ -834,7 +865,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.0",
     "date": "2026-12-14",
@@ -925,7 +956,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.6",
     "date": "2026-11-16",
@@ -1031,7 +1062,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.6.9",
     "date": "2026-12-08",
@@ -1118,8 +1149,10 @@
    "forum": "https://obsproject.com/forum/resources/aja-output-filter.1538/",
    "repo": "norihiro/obs-aja-output-filter",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs-aja-output-filter"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "norihiro",
    "tagline": "Send frame of any source to AJA output",
@@ -1131,7 +1164,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.3",
     "date": "2022-08-31",
@@ -1183,17 +1216,28 @@
     "forumDate": "2022-08-31",
     "forumPage": "0.2.3",
     "forumRepo": "norihiro/obs-aja-output-filter",
-    "github": "0.2.3"
+    "github": "0.2.3",
+    "binary": {
+     "modules": [
+      "obs-aja-output-filter"
+     ],
+     "via": "zip",
+     "minObs": "27.2.4",
+     "stamp": "2|0.2.3|obs-aja-output-filter-0.2.3-obs27-Windows.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "27.2.4"
   },
   "forum:1425": {
    "name": "AMD GPU Hardware Encoder",
    "forum": "https://obsproject.com/forum/resources/amd-gpu-hardware-encoder.1425/",
    "repo": "e00E/obs-amf",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "amftest"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "CaicosIslands",
    "tagline": "Encode video with hardware acceleration on AMD GPUs.",
@@ -1203,7 +1247,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.1",
     "date": "2022-06-02",
@@ -1224,9 +1268,18 @@
     "forumDate": "2021-12-12",
     "forumPage": "0.1.0",
     "forumRepo": "e00E/obs-amf",
-    "github": "0.2.1"
+    "github": "0.2.1",
+    "binary": {
+     "modules": [
+      "amftest"
+     ],
+     "via": "dll",
+     "minObs": "27.2.3",
+     "stamp": "2|0.2.1|amftest.dll"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "27.2.3"
   },
   "forum:1407": {
    "name": "Animated captions with OBS controller and a preview function",
@@ -1242,7 +1295,7 @@
     "Windows"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.1",
     "date": "2022-05-04",
@@ -1281,7 +1334,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.1",
     "date": "2022-05-11",
@@ -1323,7 +1376,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.1",
     "date": "2026-03-08",
@@ -1383,7 +1436,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.1",
     "date": "2025-09-28",
@@ -1449,7 +1502,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.2.1",
     "date": "2026-11-08",
@@ -1510,7 +1563,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2",
     "date": "2025-09-21",
@@ -1553,7 +1606,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.6.0",
     "date": "2026-11-22",
@@ -1718,7 +1771,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.1",
     "date": "2022-11-02",
@@ -1794,7 +1847,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.37.0",
     "date": "2026-12-17",
@@ -1857,7 +1910,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2025-01-07",
@@ -1897,7 +1950,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.10.1",
     "date": "2026-04-26",
@@ -1973,7 +2026,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.3",
     "date": "2022-11-02",
@@ -2049,7 +2102,7 @@
     "Linux"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.0.0",
     "date": "2026-11-20",
@@ -2131,7 +2184,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.4",
     "date": "2026-02-03",
@@ -2258,7 +2311,7 @@
     "Linux"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "3.1.0",
     "date": "2026-10-22",
@@ -2313,8 +2366,10 @@
    "forum": "https://obsproject.com/forum/resources/audio-writer-filter.872/",
    "repo": "ujifgc/obs-audio-writer-filter",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "audio-writer-filter"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "Igor Bochkariov",
    "tagline": "An audio writer filter for OBS Studio",
@@ -2324,7 +2379,7 @@
     "Windows"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.29",
     "date": "2023-12-07",
@@ -2345,9 +2400,18 @@
     "forumDate": "2019-11-18",
     "forumPage": "1.1",
     "forumRepo": "ujifgc/obs-audio-writer-filter",
-    "github": "1.29"
+    "github": "1.29",
+    "binary": {
+     "modules": [
+      "audio-writer-filter"
+     ],
+     "via": "zip",
+     "minObs": "30.0.0",
+     "stamp": "2|1.29|audio-writer-filter-1.2-30.0.0.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "30.0.0"
   },
   "forum:2193": {
    "name": "Aurora-RGB Streaming/Recording State",
@@ -2365,7 +2429,7 @@
     "Windows"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -2395,7 +2459,7 @@
     "macOS"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.0",
     "date": "2024-12-06",
@@ -2475,7 +2539,7 @@
     "Windows"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.1.0",
     "date": "2025-02-20",
@@ -2537,7 +2601,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.1.0",
     "date": "2026-12-20",
@@ -2636,7 +2700,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.0",
     "date": "2024-07-11",
@@ -2699,7 +2763,7 @@
     "Linux"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.4.0",
     "date": "2026-12-07",
@@ -2779,7 +2843,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.9",
     "date": "2024-09-30",
@@ -2819,7 +2883,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2026-11-10",
@@ -2848,8 +2912,10 @@
    "forum": "https://obsproject.com/forum/resources/bongobs-cat-plugin.992/",
    "repo": "a1928370421/Bongobs-Cat-Plugin",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "bongobs-cat"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "Weng Y",
    "tagline": "Bongo cat overlay for OBS plugin",
@@ -2859,7 +2925,7 @@
     "Windows"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.01",
     "date": "2020-06-10",
@@ -2881,9 +2947,18 @@
     "forumDate": "2020-06-10",
     "forumPage": "0.2.01",
     "forumRepo": "a1928370421/Bongobs-Cat-Plugin",
-    "github": "0.2.01"
+    "github": "0.2.01",
+    "binary": {
+     "modules": [
+      "bongobs-cat"
+     ],
+     "via": "zip",
+     "minObs": "25.0.8",
+     "stamp": "2|0.2.01|Bango.Cat.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "25.0.8"
   },
   "forum:1987": {
    "name": "Branch Output",
@@ -2905,7 +2980,7 @@
     "Linux"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.2",
     "date": "2026-12-07",
@@ -2962,9 +3037,20 @@
     "forumDate": "2026-12-07",
     "forumPage": "1.1.2",
     "forumRepo": "OPENSPHERE-Inc/branch-output",
-    "github": "1.1.2"
+    "github": "1.1.2",
+    "binary": {
+     "modules": [
+      "osi-branch-output"
+     ],
+     "via": "zip",
+     "minObs": "30.1.2",
+     "qt": 6,
+     "stamp": "2|1.1.2|osi-branch-output-1.1.2-windows-x64-obs30-32.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "30.1.2",
+   "qt": 6
   },
   "forum:1653": {
    "name": "Browser Transition",
@@ -2986,7 +3072,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.3",
     "date": "2024-01-17",
@@ -3026,7 +3112,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.1",
     "date": "2026-10-22",
@@ -3109,7 +3195,7 @@
     "macOS"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.0",
     "date": "2026-05-17",
@@ -3171,7 +3257,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.2",
     "date": "2026-10-18",
@@ -3259,7 +3345,7 @@
     "Linux"
    ],
    "minObsText": "32.2.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.2.0",
     "date": "2026-12-18",
@@ -3300,7 +3386,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2025-08-22",
@@ -3345,8 +3431,10 @@
    "forum": "https://obsproject.com/forum/resources/chapter-marker.1323/",
    "repo": "Davidj361/OBS-ChapterMarker",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs-chaptermarker"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "Pastah",
    "tagline": "Useful for video highlights when recording lengthy videos",
@@ -3356,7 +3444,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.3",
     "date": "2022-09-05",
@@ -3378,9 +3466,20 @@
     "forumDate": "2022-09-05",
     "forumPage": "1.0.3",
     "forumRepo": "Davidj361/OBS-ChapterMarker",
-    "github": "1.0.3"
+    "github": "1.0.3",
+    "binary": {
+     "modules": [
+      "obs-chaptermarker"
+     ],
+     "via": "zip",
+     "minObs": "28.0.1",
+     "qt": 6,
+     "stamp": "2|1.0.3|ChapterMarker-win64.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "28.0.1",
+   "qt": 6
   },
   "forum:2131": {
    "name": "ChapterSRT for Premiere Pro",
@@ -3396,7 +3495,7 @@
     "Windows"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2025-04-18",
@@ -3437,7 +3536,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.4",
     "date": "2026-12-19",
@@ -3491,7 +3590,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.0",
     "date": "2025-11-11",
@@ -3598,8 +3697,10 @@
    "forum": "https://obsproject.com/forum/resources/closed-captioning-via-google-speech-recognition.833/",
    "repo": "ratwithacompiler/OBS-captions-plugin",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs_google_caption_plugin"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "RatWithACompiler",
    "tagline": "Provides closed captioning via Google Speech Recognition Cloud API",
@@ -3611,7 +3712,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.33",
     "date": "2025-10-15",
@@ -3666,9 +3767,18 @@
     "forumPage": "0.0.8",
     "forumRepo": "ratwithacompiler/OBS-captions-plugin",
     "github": "0.33",
-    "githubBeta": "0.34"
+    "githubBeta": "0.34",
+    "binary": {
+     "modules": [
+      "obs_google_caption_plugin"
+     ],
+     "via": "zip",
+     "qt": 6,
+     "stamp": "2|0.33|Closed_Captions_Plugin__v0.33_Windows.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "qt": 6
   },
   "forum:2052": {
    "name": "CloudVocal - Production-Grade Captions and Translation",
@@ -3690,7 +3800,7 @@
     "Linux"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.2",
     "date": "2024-12-19",
@@ -3754,7 +3864,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.10.0",
     "date": "2026-11-02",
@@ -3931,9 +4041,20 @@
     "forumDate": "2026-11-02",
     "forumPage": "0.10.0",
     "forumRepo": "norihiro/obs-color-monitor",
-    "github": "0.10.0"
+    "github": "0.10.0",
+    "binary": {
+     "modules": [
+      "color-monitor"
+     ],
+     "via": "zip",
+     "minObs": "30.0.0",
+     "qt": 6,
+     "stamp": "2|0.10.0|color-monitor-0.10.0-obs30-Windows-x64.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "30.0.0",
+   "qt": 6
   },
   "forum:2720": {
    "name": "Compact Stats Dock",
@@ -3955,7 +4076,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.3",
     "date": "2026-09-21",
@@ -4037,7 +4158,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.6.1",
     "date": "2026-10-24",
@@ -4131,7 +4252,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1",
     "date": "2022-05-02",
@@ -4171,7 +4292,7 @@
     "Linux"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1",
     "date": "2021-11-15",
@@ -4211,7 +4332,7 @@
     "Windows"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2019-11-15",
@@ -4253,7 +4374,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "5.0",
     "date": "2025-12-29",
@@ -4295,8 +4416,10 @@
    "forum": "https://obsproject.com/forum/resources/custom-placeholder-for-virtualcam.1253/",
    "repo": "pedanticdan/obs-placeholder",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs-placeholder"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "PedanticDan",
    "tagline": "User-selected custom placeholder.pnng for Virtual Camera",
@@ -4307,7 +4430,7 @@
     "macOS"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.0",
     "date": "2022-01-17",
@@ -4353,9 +4476,20 @@
     "forumPage": "v1.1.0",
     "forumRepo": "pedanticdan/obs-placeholder",
     "github": "1.1.0",
-    "githubBeta": "1.2.1"
+    "githubBeta": "1.2.1",
+    "binary": {
+     "modules": [
+      "obs-placeholder"
+     ],
+     "via": "zip",
+     "minObs": "27.1.3",
+     "qt": 5,
+     "stamp": "2|1.1.0|placeholder-windows.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "27.1.3",
+   "qt": 5
   },
   "forum:2333": {
    "name": "Daktronics scoreboard plugin",
@@ -4377,7 +4511,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2026-02-04",
@@ -4454,7 +4588,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.0",
     "date": "2025-06-10",
@@ -4583,7 +4717,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.3",
     "date": "2024-06-01",
@@ -4652,7 +4786,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.1",
     "date": "2026-11-26",
@@ -4700,7 +4834,7 @@
    "updated": "2016-03-20",
    "platforms": [],
    "minObsText": "",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2016-03-20",
@@ -4743,7 +4877,7 @@
     "Linux"
    ],
    "minObsText": "23.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.7.0",
     "date": "2024-01-14",
@@ -4783,7 +4917,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "6.2.2",
     "date": "2026-10-14",
@@ -4870,7 +5004,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.4.2",
     "date": "2025-08-05",
@@ -4918,7 +5052,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.5",
     "date": "2026-10-28",
@@ -4994,7 +5128,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.3",
     "date": "2026-10-25",
@@ -5070,7 +5204,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.5.1",
     "date": "2026-06-23",
@@ -5135,7 +5269,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.2",
     "date": "2025-12-16",
@@ -5180,7 +5314,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.5.1",
     "date": "2026-04-05",
@@ -5305,7 +5439,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.5.3",
     "date": "2025-10-06",
@@ -5343,7 +5477,7 @@
     "Linux"
    ],
    "minObsText": "22.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1",
     "date": "2019-02-19",
@@ -5386,7 +5520,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.4",
     "date": "2022-11-29",
@@ -5428,7 +5562,7 @@
     "Linux"
    ],
    "minObsText": "17.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2022-01-29",
@@ -5472,7 +5606,7 @@
     "Linux"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2026-10-20",
@@ -5541,7 +5675,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.7.5",
     "date": "2026-08-21",
@@ -5583,7 +5717,7 @@
     "Windows"
    ],
    "minObsText": "33.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.1",
     "date": "2026-12-22",
@@ -5643,7 +5777,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.0",
     "date": "2025-11-25",
@@ -5685,7 +5819,7 @@
     "Windows"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.1",
     "date": "2024-07-16",
@@ -5741,7 +5875,7 @@
     "Windows"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2024-06-01",
@@ -5779,7 +5913,7 @@
     "macOS"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -5807,7 +5941,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.9.1",
     "date": "2025-10-30",
@@ -5953,7 +6087,7 @@
     "macOS"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.6.0",
     "date": "2026-12-12",
@@ -6009,8 +6143,10 @@
    "forum": "https://obsproject.com/forum/resources/ffmpeg-audio-filters-for-obs-studio.1126/",
    "repo": "sorayuki/obs-ffmpeg-afilter",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs-ffmpeg-afilter"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "sorayuki",
    "tagline": "import audio filters from libavfilters which OBS linked with.",
@@ -6020,7 +6156,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4",
     "date": "2022-10-13",
@@ -6055,9 +6191,18 @@
     "forumPage": "2020-10-24",
     "forumRepo": "sorayuki/obs-ffmpeg-afilter",
     "github": "0.4",
-    "githubBeta": "0.5.1-obs-32.2.1"
+    "githubBeta": "0.5.1-obs-32.2.1",
+    "binary": {
+     "modules": [
+      "obs-ffmpeg-afilter"
+     ],
+     "via": "zip",
+     "minObs": "28.0.3",
+     "stamp": "2|0.4|obs-ffmpeg-afilter.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "28.0.3"
   },
   "forum:826": {
    "name": "FFmpeg Encoders for OBS Studio",
@@ -6075,7 +6220,7 @@
     "Windows"
    ],
    "minObsText": "23.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.0",
     "date": "2019-11-16",
@@ -6111,7 +6256,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -6138,7 +6283,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0.1",
     "date": "2024-11-19",
@@ -6189,7 +6334,7 @@
     "Linux"
    ],
    "minObsText": "18.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "3.0",
     "date": "2021-05-11",
@@ -6230,7 +6375,7 @@
     "Windows"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.3.0",
     "date": "2026-11-09",
@@ -6309,7 +6454,7 @@
     "macOS"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.1",
     "date": "2026-11-12",
@@ -6389,7 +6534,7 @@
     "Windows"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.0.0",
     "date": "2026-07-13",
@@ -6449,7 +6594,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.0",
     "date": "2025-11-19",
@@ -6606,7 +6751,7 @@
     "Linux"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2024-05-16",
@@ -6647,7 +6792,7 @@
     "Windows"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": {
     "version": "0.12.0b299",
@@ -6706,7 +6851,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.5",
     "date": "2025-07-16",
@@ -6742,7 +6887,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.14",
     "date": "2024-01-05",
@@ -6783,7 +6928,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.5",
     "date": "2026-02-14",
@@ -6842,7 +6987,7 @@
     "Windows"
    ],
    "minObsText": "23.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2019-04-07",
@@ -6882,7 +7027,7 @@
     "Linux"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -6911,7 +7056,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-05-17",
@@ -7031,7 +7176,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.0",
     "date": "2017-10-23",
@@ -7072,7 +7217,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2026-08-13",
@@ -7127,7 +7272,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.3",
     "date": "2025-11-11",
@@ -7167,7 +7312,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "20260208",
     "date": "2026-02-08",
@@ -7222,7 +7367,7 @@
     "Windows"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2023.1216.0",
     "date": "2023-12-16",
@@ -7275,7 +7420,7 @@
     "Windows"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.0",
     "date": "2026-01-04",
@@ -7332,7 +7477,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-04-07",
@@ -7419,7 +7564,7 @@
     "Linux"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.14",
     "date": "2026-10-29",
@@ -7496,7 +7641,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.4.1",
     "date": "2026-11-15",
@@ -7586,7 +7731,7 @@
     "Linux"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.9.1",
     "date": "2026-10-22",
@@ -7659,7 +7804,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "5.1.3",
     "date": "2026-10-29",
@@ -7741,7 +7886,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.3.0",
     "date": "2026-08-26",
@@ -7760,7 +7905,11 @@
    "seen": {
     "forumPage": "",
     "forumRepo": "Zergatul/Zergatul.Obs.InputOverlay",
-    "github": "2.3.0"
+    "github": "2.3.0",
+    "binary": {
+     "error": "no se pudo abrir el instalador",
+     "stamp": "2|2.3.0|Zergatul.Obs.InputOverlay.2.3.0.win64.zip"
+    }
    },
    "errors": []
   },
@@ -7779,7 +7928,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.0",
     "date": "2022-10-05",
@@ -7820,7 +7969,7 @@
     "Linux"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2024-12-23",
@@ -7849,8 +7998,10 @@
    "forum": "https://obsproject.com/forum/resources/ios-camera-for-obs-studio.651/",
    "repo": "wtsnz/obs-ios-camera-source",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs-ios-camera-source"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "wtsnz",
    "tagline": "Use your iPhone camera as a video source in OBS Studio (USB and Wifi via NewTek NDI)",
@@ -7861,7 +8012,7 @@
     "macOS"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.12.0",
     "date": "2026-11-06",
@@ -7902,9 +8053,18 @@
     "forumDate": "2019-03-14",
     "forumPage": "v2.5.0",
     "forumRepo": "wtsnz/obs-ios-camera-source",
-    "github": "2.12.0"
+    "github": "2.12.0",
+    "binary": {
+     "modules": [
+      "obs-ios-camera-source"
+     ],
+     "via": "zip",
+     "minObs": "31.1.1",
+     "stamp": "2|2.12.0|obs-ios-camera-source-2.12.0-windows-x64.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "31.1.1"
   },
   "github:hjmeneses/jjanamorphic-lens": {
    "name": "JJAnamorphic Lens",
@@ -7915,7 +8075,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-12-01",
@@ -7975,7 +8135,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.0.0",
     "date": "2025-07-26",
@@ -8053,7 +8213,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.0",
     "date": "2026-11-30",
@@ -8086,7 +8246,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.1",
     "date": "2026-12-21",
@@ -8143,7 +8303,7 @@
     "Linux"
    ],
    "minObsText": "23.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.1",
     "date": "2019-05-08",
@@ -8184,7 +8344,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.1",
     "date": "2022-06-07",
@@ -8206,7 +8366,11 @@
     "forumDate": "2022-06-07",
     "forumPage": "1.0.1",
     "forumRepo": "mattrobineau/obs-lichess-next-challenger",
-    "github": "1.0.1"
+    "github": "1.0.1",
+    "binary": {
+     "error": "sin plugins x64 de OBS (zip, 1 DLL)",
+     "stamp": "2|1.0.1|release_v1.0.1.zip"
+    }
    },
    "errors": []
   },
@@ -8219,7 +8383,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.1",
     "date": "2026-11-30",
@@ -8265,8 +8429,10 @@
    "forum": "https://obsproject.com/forum/resources/lightgun-flash-filter.1366/",
    "repo": "mooware/OBS-Studio-Flash-Filter",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs-screen-flash-filter"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "mooware",
    "tagline": "Video source filter to reduce or remove flashing in lightgun games",
@@ -8277,7 +8443,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.0",
     "date": "2024-01-23",
@@ -8323,9 +8489,18 @@
     "forumDate": "2021-09-26",
     "forumPage": "1.0",
     "forumRepo": "mooware/OBS-Studio-Flash-Filter",
-    "github": "1.1.0"
+    "github": "1.1.0",
+    "binary": {
+     "modules": [
+      "obs-screen-flash-filter"
+     ],
+     "via": "zip",
+     "minObs": "30.0.2",
+     "stamp": "2|1.1.0|obs-screen-flash-filter-1.1.0-windows-x64.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "30.0.2"
   },
   "forum:1236": {
    "name": "Linux Vulkan/OpenGL game capture",
@@ -8343,7 +8518,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.5.6",
     "date": "2026-05-28",
@@ -8382,7 +8557,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.1",
     "date": "2026-05-01",
@@ -8442,7 +8617,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "4.0.1",
     "date": "2026-04-19",
@@ -8507,7 +8682,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.0",
     "date": "2026-12-18",
@@ -8564,7 +8739,7 @@
     "Windows"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -8593,7 +8768,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.4",
     "date": "2026-01-17",
@@ -8681,7 +8856,7 @@
     "Windows"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.02",
     "date": "2020-06-02",
@@ -8724,7 +8899,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.2",
     "date": "2023-02-21",
@@ -8813,7 +8988,7 @@
     "Linux"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.6.2",
     "date": "2026-04-21",
@@ -8968,7 +9143,7 @@
     "Windows"
    ],
    "minObsText": "0.13.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2017-06-18",
@@ -9011,7 +9186,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.5.1",
     "date": "2026-03-26",
@@ -9141,7 +9316,7 @@
     "macOS"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.2.1",
     "date": "2025-11-11",
@@ -9215,7 +9390,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.9",
     "date": "2024-11-24",
@@ -9257,7 +9432,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -9284,7 +9459,7 @@
     "macOS"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.0",
     "date": "2023-04-24",
@@ -9337,7 +9512,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.1",
     "date": "2026-08-26",
@@ -9380,7 +9555,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.0",
     "date": "2025-11-06",
@@ -9500,7 +9675,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.0",
     "date": "2026-12-07",
@@ -9561,7 +9736,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.1",
     "date": "2026-04-20",
@@ -9626,7 +9801,7 @@
     "Windows"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2021-09-06",
@@ -9663,7 +9838,7 @@
     "Windows"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2021-08-31",
@@ -9703,7 +9878,7 @@
     "macOS"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.3",
     "date": "2026-07-13",
@@ -9760,7 +9935,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.5.0",
     "date": "2025-09-23",
@@ -9836,7 +10011,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.3",
     "date": "2025-04-13",
@@ -9908,7 +10083,7 @@
     "Windows"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.4.1",
     "date": "2026-02-08",
@@ -9951,7 +10126,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2",
     "date": "2016-08-01",
@@ -9994,7 +10169,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.2",
     "date": "2026-04-03",
@@ -10074,7 +10249,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2023-06-13",
@@ -10148,7 +10323,7 @@
     "Windows"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.0",
     "date": "2018-08-18",
@@ -10191,7 +10366,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "3.2.2",
     "date": "2026-11-14",
@@ -10248,9 +10423,18 @@
     "forumDate": "2026-11-14",
     "forumPage": "3.2.2",
     "forumRepo": "exeldro/obs-move-transition",
-    "github": "3.2.2"
+    "github": "3.2.2",
+    "binary": {
+     "modules": [
+      "move-transition"
+     ],
+     "via": "zip",
+     "minObs": "31.1.0",
+     "stamp": "2|3.2.2|move-transition-3.2.2-windows-OBS33.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "31.1.0"
   },
   "forum:2048": {
    "name": "Move Replays to a folder named after Windows Tiles/Names",
@@ -10269,7 +10453,7 @@
     "Linux"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1",
     "date": "2024-11-23",
@@ -10311,7 +10495,7 @@
     "Windows"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.1.0",
     "date": "2026-10-27",
@@ -10353,8 +10537,10 @@
    "forum": "https://obsproject.com/forum/resources/multi-source-effect.1412/",
    "repo": "norihiro/obs-multisource-effect",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs-multisource-effect"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "norihiro",
    "tagline": "Custom effect source to blend multiple sources",
@@ -10366,7 +10552,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.1",
     "date": "2022-08-31",
@@ -10418,17 +10604,28 @@
     "forumDate": "2022-08-31",
     "forumPage": "0.2.1",
     "forumRepo": "norihiro/obs-multisource-effect",
-    "github": "0.2.1"
+    "github": "0.2.1",
+    "binary": {
+     "modules": [
+      "obs-multisource-effect"
+     ],
+     "via": "zip",
+     "minObs": "27.2.4",
+     "stamp": "2|0.2.1|obs-multisource-effect-0.2.1-obs27-Windows.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "27.2.4"
   },
   "forum:964": {
    "name": "Multiple RTMP outputs plugin",
    "forum": "https://obsproject.com/forum/resources/multiple-rtmp-outputs-plugin.964/",
    "repo": "sorayuki/obs-multi-rtmp",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs-multi-rtmp"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "sorayuki",
    "tagline": "a plugin to streaming to multiple RTMP servers with shared or standalone encoders",
@@ -10439,7 +10636,7 @@
     "Linux"
    ],
    "minObsText": "32.2.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.7.4.5",
     "date": "2026-10-25",
@@ -10544,9 +10741,20 @@
     "forumPage": "2020-05-17",
     "forumRepo": "sorayuki/obs-multi-rtmp",
     "github": "0.7.4.5",
-    "githubBeta": "0.8.0.0"
+    "githubBeta": "0.8.0.0",
+    "binary": {
+     "modules": [
+      "obs-multi-rtmp"
+     ],
+     "via": "zip",
+     "minObs": "32.2.1",
+     "qt": 6,
+     "stamp": "2|0.7.4.5|obs-multi-rtmp-0.7.4.5-windows-x64.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "32.2.1",
+   "qt": 6
   },
   "forum:1882": {
    "name": "Multistream by Streamway",
@@ -10566,7 +10774,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2024-02-07",
@@ -10610,7 +10818,7 @@
     "Linux"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.4.39",
     "date": "2026-11-27",
@@ -10691,7 +10899,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.0",
     "date": "2026-03-29",
@@ -10810,7 +11018,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.2",
     "date": "2024-07-20",
@@ -10874,7 +11082,7 @@
     "Windows"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.1",
     "date": "2024-09-16",
@@ -10917,7 +11125,7 @@
     "Linux"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2025-12-23",
@@ -10999,7 +11207,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.1",
     "date": "2026-10-26",
@@ -11093,7 +11301,7 @@
     "Windows"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.10",
     "date": "2026-12-14",
@@ -11159,7 +11367,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.2",
     "date": "2026-04-27",
@@ -11204,7 +11412,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -11232,7 +11440,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.0",
     "date": "2026-07-30",
@@ -11303,7 +11511,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.2",
     "date": "2024-05-17",
@@ -11352,7 +11560,7 @@
     "macOS"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1",
     "date": "2024-07-18",
@@ -11394,7 +11602,7 @@
     "Linux"
    ],
    "minObsText": "33.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2026-10-29",
@@ -11459,7 +11667,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.1",
     "date": "2023-05-12",
@@ -11537,7 +11745,7 @@
     "Linux"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "00.00.01",
     "date": "2018-11-15",
@@ -11579,7 +11787,7 @@
     "Windows"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2",
     "date": "2024-05-02",
@@ -11619,8 +11827,10 @@
    "forum": "https://obsproject.com/forum/resources/obs-shaderfilter-plus.929/",
    "repo": "Limeth/obs-shaderfilter-plus",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs_shaderfilter_plus_windows_x64"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "Limeth",
    "tagline": "Apply custom effects to video sources using this filter via hand-crafted fragment shaders.",
@@ -11631,7 +11841,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.1",
     "date": "2021-07-26",
@@ -11658,9 +11868,18 @@
     "forumDate": "2021-07-26",
     "forumPage": "v0.3.1",
     "forumRepo": "Limeth/obs-shaderfilter-plus",
-    "github": "0.3.1"
+    "github": "0.3.1",
+    "binary": {
+     "modules": [
+      "obs_shaderfilter_plus_windows_x64"
+     ],
+     "via": "dll",
+     "minObs": "0.0.25",
+     "stamp": "2|0.3.1|obs_shaderfilter_plus_windows_x64.dll"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "0.0.25"
   },
   "forum:490": {
    "name": "OBS Studio Status overlay (requires Playclaw)",
@@ -11676,7 +11895,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2017-01-27",
@@ -11719,7 +11938,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.1",
     "date": "2023-06-13",
@@ -11795,7 +12014,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -11808,8 +12027,10 @@
    "forum": "https://obsproject.com/forum/resources/obs-thrift-api.1003/",
    "repo": "pashkal/obs-video-scheduler",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs-thrift-api"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "pashkal",
    "tagline": "Cross-language API for managing video playbacks during the broadcast",
@@ -11819,7 +12040,7 @@
     "Windows"
    ],
    "minObsText": "23.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.4",
     "date": "2024-09-17",
@@ -11848,9 +12069,18 @@
    "seen": {
     "forumPage": "",
     "forumRepo": "pashkal/obs-video-scheduler",
-    "github": "0.1.4"
+    "github": "0.1.4",
+    "binary": {
+     "modules": [
+      "obs-thrift-api"
+     ],
+     "via": "dll",
+     "minObs": "24.0.6",
+     "stamp": "2|0.1.4|obs-thrift-api.dll"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "24.0.6"
   },
   "forum:1650": {
    "name": "OBS Toolbar",
@@ -11870,7 +12100,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.2",
     "date": "2023-02-01",
@@ -11910,7 +12140,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2022-01-26",
@@ -11940,8 +12170,10 @@
    "forum": "https://obsproject.com/forum/resources/obs-virtual-background-plugin.1371/",
    "repo": "kounoike/obs-virtualbg",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs-virtualbg"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "kounoike",
    "tagline": "An OBS plugin for Zoom/Meet-like virtual background feature.",
@@ -11951,7 +12183,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.0",
     "date": "2023-02-22",
@@ -11977,7 +12209,14 @@
     "forumDate": "2021-10-31",
     "forumPage": "1.1.0",
     "forumRepo": "kounoike/obs-virtualbg",
-    "github": "1.2.0"
+    "github": "1.2.0",
+    "binary": {
+     "modules": [
+      "obs-virtualbg"
+     ],
+     "via": "zip",
+     "stamp": "2|1.2.0|obs-virtualbg-v1.2.0-win64.zip"
+    }
    },
    "errors": []
   },
@@ -11999,7 +12238,7 @@
     "Windows"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.1.2",
     "date": "2024-07-17",
@@ -12074,7 +12313,7 @@
     "Windows"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2020-02-27",
@@ -12114,7 +12353,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.3",
     "date": "2020-04-11",
@@ -12153,7 +12392,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.0",
     "date": "2021-05-04",
@@ -12175,7 +12414,11 @@
     "forumDate": "2021-05-04",
     "forumPage": "0.2.0",
     "forumRepo": "fzwoch/obs-gnome-screencast",
-    "github": "0.2.0"
+    "github": "0.2.0",
+    "binary": {
+     "error": "sin plugins x64 de OBS (zip, 0 DLL)",
+     "stamp": "2|0.2.0|gnome-mutter-screencast.zip"
+    }
    },
    "errors": []
   },
@@ -12199,7 +12442,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.2",
     "date": "2026-09-21",
@@ -12277,7 +12520,7 @@
     "Windows"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.3.0",
     "date": "2025-04-27",
@@ -12335,7 +12578,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -12364,7 +12607,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -12395,7 +12638,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "3.1.5",
     "date": "2026-03-18",
@@ -12462,8 +12705,10 @@
    "forum": "https://obsproject.com/forum/resources/obs-ntr.586/",
    "repo": "nleseul/obs-ntr",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs-ntr"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "NLeseul",
    "tagline": "OBS video source for rendering captured frames from a Nintendo 3DS using the NTR remote debugger",
@@ -12473,7 +12718,7 @@
     "Windows"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": {
     "version": "0.9-beta",
@@ -12494,9 +12739,18 @@
     "forumDate": "2017-12-16",
     "forumPage": "0.9-beta",
     "forumRepo": "nleseul/obs-ntr",
-    "githubBeta": "0.9-beta"
+    "githubBeta": "0.9-beta",
+    "binary": {
+     "modules": [
+      "obs-ntr"
+     ],
+     "via": "zip",
+     "minObs": "20.1.3",
+     "stamp": "2|0.9-beta|obs-ntr-win.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "20.1.3"
   },
   "forum:796": {
    "name": "obs-nvfbc",
@@ -12512,7 +12766,7 @@
     "Linux"
    ],
    "minObsText": "22.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.7",
     "date": "2022-09-02",
@@ -12551,7 +12805,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2021-12-31",
@@ -12615,7 +12869,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "3.1.0",
     "date": "2023-12-25",
@@ -12722,7 +12976,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.6.1",
     "date": "2026-10-24",
@@ -12787,7 +13041,7 @@
     "Windows"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -12817,7 +13071,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.5.2",
     "date": "2021-11-26",
@@ -12905,8 +13159,10 @@
    "forum": "https://obsproject.com/forum/resources/obs-spout-bi-directional-video-sharing-with-obs-studio-from-any-spout-program.1384/",
    "repo": "Off-World-Live/obs-spout2-plugin",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "win-spout"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "offworldlive",
    "tagline": "Zero-latency/ compression video sharing with any Spout program",
@@ -12916,7 +13172,7 @@
     "Windows"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.15.0",
     "date": "2026-10-29",
@@ -12947,9 +13203,20 @@
     "forumDate": "2021-10-20",
     "forumPage": "2021-10-20",
     "forumRepo": "Off-World-Live/obs-spout2-plugin",
-    "github": "1.15.0"
+    "github": "1.15.0",
+    "binary": {
+     "modules": [
+      "win-spout"
+     ],
+     "via": "zip",
+     "minObs": "33.0.0",
+     "qt": 6,
+     "stamp": "2|1.15.0|win-spout-1.15.0-windows-x64-portable.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "33.0.0",
+   "qt": 6
   },
   "forum:714": {
    "name": "OBSTimeBud for Mac - Display Current Time",
@@ -12967,7 +13234,7 @@
     "macOS"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -12998,7 +13265,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.8",
     "date": "2024-11-25",
@@ -13065,7 +13332,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -13092,7 +13359,7 @@
     "macOS"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0.19",
     "date": "2026-08-24",
@@ -13149,7 +13416,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.0",
     "date": "2025-09-06",
@@ -13220,7 +13487,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1",
     "date": "2022-01-21",
@@ -13257,7 +13524,7 @@
     "Windows"
    ],
    "minObsText": "19.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1",
     "date": "2026-02-27",
@@ -13298,7 +13565,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.8.4",
     "date": "2025-05-04",
@@ -13352,8 +13619,10 @@
    "forum": "https://obsproject.com/forum/resources/own3d-pro-alerts-overlays-widgets.1109/",
    "repo": "own3d/own3dpro-obs-plugin",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "own3d"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "OWN3D",
    "tagline": "A Free & Premium OBS Studio Plugin Offering Twitch Alerts, Stream Overlays and Widgets.",
@@ -13363,7 +13632,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.6.0",
     "date": "2022-09-15",
@@ -13419,9 +13688,18 @@
     "forumDate": "2021-02-17",
     "forumPage": "1.4.7",
     "forumRepo": "own3d/own3dpro-obs-plugin",
-    "github": "1.6.0"
+    "github": "1.6.0",
+    "binary": {
+     "modules": [
+      "own3d"
+     ],
+     "via": "zip",
+     "qt": 5,
+     "stamp": "2|1.6.0|own3d-pro-unsigned-windows2019-1.6.0.0-gf581192b-qt5.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "qt": 5
   },
   "forum:1458": {
    "name": "PipeWire Audio Capture",
@@ -13439,7 +13717,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.2",
     "date": "2026-10-30",
@@ -13490,7 +13768,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.4",
     "date": "2023-09-26",
@@ -13546,8 +13824,12 @@
    "forum": "https://obsproject.com/forum/resources/pixel-match-switcher.1202/",
    "repo": "HoneyHazard/PixelMatchSwitcher",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "decklink-ouput-ui",
+    "pixel-match-switcher",
+    "win-decklink"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "HoneyHazard",
    "tagline": "Switch scenes or toggle scene Items and filters based on pixel content",
@@ -13559,7 +13841,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": {
     "version": "0.133-alpha",
@@ -13580,9 +13862,22 @@
     "forumDate": "2021-07-13",
     "forumPage": "0.31.8-alpha",
     "forumRepo": "HoneyHazard/PixelMatchSwitcher",
-    "githubBeta": "0.133-alpha"
+    "githubBeta": "0.133-alpha",
+    "binary": {
+     "modules": [
+      "decklink-ouput-ui",
+      "pixel-match-switcher",
+      "win-decklink"
+     ],
+     "via": "7z",
+     "minObs": "26.0.1",
+     "qt": 5,
+     "stamp": "2|0.133-alpha|OBS-Studio-with-PixelMatchSwitcher-0.133-x64.exe"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "26.0.1",
+   "qt": 5
   },
   "forum:2795": {
    "name": "Pixelion Captions",
@@ -13603,7 +13898,7 @@
     "macOS"
    ],
    "minObsText": "32.0.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.2",
     "date": "2026-10-27",
@@ -13675,7 +13970,7 @@
     "Linux"
    ],
    "minObsText": "32.0.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.0.0",
     "date": "2026-11-20",
@@ -13755,7 +14050,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.4",
     "date": "2025-04-23",
@@ -13836,7 +14131,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "3.05",
     "date": "2024-11-05",
@@ -13879,7 +14174,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.2",
     "date": "2024-03-19",
@@ -13959,7 +14254,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -13986,7 +14281,7 @@
     "macOS"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-09-22",
@@ -14025,7 +14320,7 @@
     "Windows"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -14044,7 +14339,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-11-25",
@@ -14105,7 +14400,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "3.0.0",
     "date": "2026-12-05",
@@ -14192,9 +14487,18 @@
     "forumDate": "2026-12-05",
     "forumPage": "3.0.0",
     "forumRepo": "norihiro/obs-text-pthread",
-    "github": "3.0.0"
+    "github": "3.0.0",
+    "binary": {
+     "modules": [
+      "text-pthread"
+     ],
+     "via": "zip",
+     "minObs": "31.1.1",
+     "stamp": "2|3.0.0|text-pthread-3.0.0-obs31-Windows.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "31.1.1"
   },
   "forum:1284": {
    "name": "PTZ Controls",
@@ -14216,7 +14520,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.19.2",
     "date": "2026-09-18",
@@ -14383,7 +14687,7 @@
     "Windows"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2024.07.23.02",
     "date": "2024-07-23",
@@ -14414,7 +14718,11 @@
     "forumDate": "2019-06-16",
     "forumPage": "2018-04-30",
     "forumRepo": "PTZOptics/OBSPlugin",
-    "github": "2024.07.23.02"
+    "github": "2024.07.23.02",
+    "binary": {
+     "error": "no se pudo abrir el instalador",
+     "stamp": "2|2024.07.23.02|PtzObsPluginInstaller.exe"
+    }
    },
    "errors": []
   },
@@ -14432,7 +14740,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2",
     "date": "2016-05-29",
@@ -14469,7 +14777,7 @@
     "Linux"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.0.0.1wiener",
     "date": "2017-02-17",
@@ -14509,7 +14817,7 @@
     "macOS"
    ],
    "minObsText": "32.2.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.29",
     "date": "2026-10-31",
@@ -14553,7 +14861,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.1",
     "date": "2026-10-28",
@@ -14645,7 +14953,7 @@
     "Windows"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -14674,7 +14982,7 @@
     "Linux"
    ],
    "minObsText": "19.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -14705,7 +15013,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.1",
     "date": "2026-03-28",
@@ -14820,7 +15128,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.3",
     "date": "2025-11-24",
@@ -14891,7 +15199,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2024-01-08",
@@ -14925,7 +15233,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2018-04-27",
@@ -14964,7 +15272,7 @@
     "Linux"
    ],
    "minObsText": "19.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.1",
     "date": "2018-05-29",
@@ -15005,7 +15313,7 @@
     "Linux"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-05-05",
@@ -15034,8 +15342,10 @@
    "forum": "https://obsproject.com/forum/resources/rendering-lag-plugin.1365/",
    "repo": "norihiro/obs-rendering-lag",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs-rendering-lag"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "norihiro",
    "tagline": "inject rendering lag",
@@ -15047,7 +15357,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2022-03-31",
@@ -15089,7 +15399,14 @@
     "forumDate": "2022-03-31",
     "forumPage": "1.0.0",
     "forumRepo": "norihiro/obs-rendering-lag",
-    "github": "1.0.0"
+    "github": "1.0.0",
+    "binary": {
+     "modules": [
+      "obs-rendering-lag"
+     ],
+     "via": "zip",
+     "stamp": "2|1.0.0|obs-rendering-lag-1.0.0-Windows.zip"
+    }
    },
    "errors": []
   },
@@ -15112,7 +15429,7 @@
     "Linux"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.0",
     "date": "2026-10-27",
@@ -15166,7 +15483,7 @@
     "Windows"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.1",
     "date": "2024-12-27",
@@ -15226,7 +15543,7 @@
     "Linux"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.8.2",
     "date": "2026-11-02",
@@ -15297,7 +15614,7 @@
     "Linux"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.1",
     "date": "2026-10-24",
@@ -15393,7 +15710,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.5",
     "date": "2026-06-24",
@@ -15450,7 +15767,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -15475,7 +15792,7 @@
     "Windows"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -15499,7 +15816,7 @@
     "macOS"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.3",
     "date": "2026-03-07",
@@ -15544,7 +15861,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.5",
     "date": "2025-07-13",
@@ -15620,7 +15937,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2022-08-13",
@@ -15660,7 +15977,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.0.0",
     "date": "2024-02-24",
@@ -15740,7 +16057,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2026-01-13",
@@ -15795,7 +16112,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.0",
     "date": "2026-04-11",
@@ -15860,7 +16177,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.0",
     "date": "2026-12-14",
@@ -15921,7 +16238,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.0",
     "date": "2025-09-23",
@@ -15957,7 +16274,7 @@
     "Windows"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.0",
     "date": "2026-01-28",
@@ -16043,7 +16360,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.6",
     "date": "2023-08-21",
@@ -16082,7 +16399,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-12-11",
@@ -16132,7 +16449,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.2",
     "date": "2026-12-11",
@@ -16182,7 +16499,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.1",
     "date": "2026-12-14",
@@ -16232,7 +16549,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.0",
     "date": "2026-12-07",
@@ -16282,7 +16599,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.2",
     "date": "2026-12-14",
@@ -16332,7 +16649,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-12-15",
@@ -16382,7 +16699,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.0",
     "date": "2026-12-21",
@@ -16432,7 +16749,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.1",
     "date": "2026-12-14",
@@ -16478,8 +16795,10 @@
    "forum": "https://obsproject.com/forum/resources/scrab.845/",
    "repo": "univrsal/scrab",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "scrab"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "univrsal",
    "tagline": "Screenshot capture utility",
@@ -16490,7 +16809,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.0",
     "date": "2022-08-26",
@@ -16547,9 +16866,20 @@
     "forumDate": "2022-09-01",
     "forumPage": "1.2",
     "forumRepo": "univrsal/scrab",
-    "github": "1.2.0"
+    "github": "1.2.0",
+    "binary": {
+     "modules": [
+      "scrab"
+     ],
+     "via": "zip",
+     "minObs": "27.2.4",
+     "qt": 6,
+     "stamp": "2|1.2.0|scrab-1.2.0-windows-x64.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "27.2.4",
+   "qt": 6
   },
   "forum:2353": {
    "name": "SEI-Stamper",
@@ -16569,7 +16899,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.3.0",
     "date": "2026-09-05",
@@ -16617,7 +16947,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.0",
     "date": "2026-12-21",
@@ -16674,7 +17004,7 @@
     "Linux"
    ],
    "minObsText": "23.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2019-02-26",
@@ -16715,7 +17045,7 @@
     "macOS"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.6.0",
     "date": "2022-04-07",
@@ -16759,7 +17089,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.3.1",
     "date": "2026-10-20",
@@ -16830,7 +17160,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.0",
     "date": "2026-11-01",
@@ -16931,7 +17261,7 @@
     "Windows"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.16",
     "date": "2025-11-30",
@@ -16973,7 +17303,7 @@
     "Windows"
    ],
    "minObsText": "33.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.1",
     "date": "2026-11-25",
@@ -17030,7 +17360,7 @@
     "macOS"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "4",
     "date": "2024-07-08",
@@ -17074,7 +17404,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.1.0",
     "date": "2026-11-16",
@@ -17156,7 +17486,7 @@
     "Linux"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.0",
     "date": "2025-12-16",
@@ -17229,7 +17559,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -17256,7 +17586,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -17284,7 +17614,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.0.0",
     "date": "2025-06-12",
@@ -17360,7 +17690,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.3",
     "date": "2026-03-13",
@@ -17436,7 +17766,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.0",
     "date": "2026-11-15",
@@ -17493,9 +17823,20 @@
     "forumDate": "2026-11-15",
     "forumPage": "0.4.0",
     "forumRepo": "exeldro/obs-source-copy",
-    "github": "0.4.0"
+    "github": "0.4.0",
+    "binary": {
+     "modules": [
+      "source-copy"
+     ],
+     "via": "zip",
+     "minObs": "31.1.0",
+     "qt": 6,
+     "stamp": "2|0.4.0|source-copy-0.4.0-windows-OBS33.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "31.1.0",
+   "qt": 6
   },
   "forum:1628": {
    "name": "Source Defaults",
@@ -17517,7 +17858,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.0",
     "date": "2025-10-16",
@@ -17593,7 +17934,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.5.1",
     "date": "2026-03-07",
@@ -17669,7 +18010,7 @@
     "Linux"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.1",
     "date": "2026-11-16",
@@ -17710,9 +18051,20 @@
     "forumDate": "2026-11-16",
     "forumPage": "1.2.0",
     "forumRepo": "prgmitchell/source-inspector-dock",
-    "github": "1.2.1"
+    "github": "1.2.1",
+    "binary": {
+     "modules": [
+      "source-inspector-dock"
+     ],
+     "via": "zip",
+     "minObs": "31.1.1",
+     "qt": 6,
+     "stamp": "2|1.2.1|source-inspector-dock-1.2.1-windows-x64.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "31.1.1",
+   "qt": 6
   },
   "github:exeldro/obs-source-profiler": {
    "name": "Source Profiler",
@@ -17723,7 +18075,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.9",
     "date": "2025-04-15",
@@ -17784,7 +18136,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.5.0",
     "date": "2026-11-07",
@@ -17836,9 +18188,18 @@
     "forumDate": "2026-11-07",
     "forumPage": "0.5.0",
     "forumRepo": "exeldro/obs-source-record",
-    "github": "0.5.0"
+    "github": "0.5.0",
+    "binary": {
+     "modules": [
+      "source-record"
+     ],
+     "via": "zip",
+     "minObs": "28.1.2",
+     "stamp": "2|0.5.0|source-record-0.5.0-windows-OBS33.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "28.1.2"
   },
   "forum:2315": {
    "name": "Source Search Dock",
@@ -17858,7 +18219,7 @@
     "Windows"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2025-12-29",
@@ -17909,7 +18270,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.4",
     "date": "2026-05-28",
@@ -17979,7 +18340,7 @@
     "Linux"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.3.4",
     "date": "2021-01-28",
@@ -18065,7 +18426,7 @@
     "Windows"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -18092,7 +18453,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.2",
     "date": "2025-03-14",
@@ -18136,7 +18497,7 @@
     "Linux"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.4",
     "date": "2024-07-22",
@@ -18216,7 +18577,7 @@
     "Linux"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.7.6",
     "date": "2025-04-10",
@@ -18293,7 +18654,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -18320,7 +18681,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "5.5.4.2",
     "date": "2026-05-16",
@@ -18378,7 +18739,7 @@
     "Windows"
    ],
    "minObsText": "32.2.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-12-05",
@@ -18420,8 +18781,10 @@
    "forum": "https://obsproject.com/forum/resources/stream-obs-output-to-hyperion.1481/",
    "repo": "hyperion-project/hyperion-obs-plugin",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "hyperion-obs"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "Paulchen-Panther",
    "tagline": "OBS Studio output plugin for Hyperion.ng",
@@ -18433,7 +18796,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.2",
     "date": "2023-02-21",
@@ -18479,9 +18842,20 @@
     "forumDate": "2022-03-11",
     "forumPage": "1.0.1",
     "forumRepo": "hyperion-project/hyperion-obs-plugin",
-    "github": "1.0.2"
+    "github": "1.0.2",
+    "binary": {
+     "modules": [
+      "hyperion-obs"
+     ],
+     "via": "innoextract",
+     "minObs": "27.2.4",
+     "qt": 6,
+     "stamp": "2|1.0.2|hyperion-obs-1.0.2-windows-x86_64.exe"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "27.2.4",
+   "qt": 6
   },
   "forum:1740": {
    "name": "Stream/Recording Start/Stop Beep (SRBeep2)",
@@ -18501,7 +18875,7 @@
     "Windows"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "3.0.0",
     "date": "2025-08-08",
@@ -18553,7 +18927,7 @@
     "macOS"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.3.0",
     "date": "2026-11-16",
@@ -18634,7 +19008,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "09/28/2026",
     "date": "2026-11-05",
@@ -18677,7 +19051,7 @@
     "macOS"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.4",
     "date": "2025-03-10",
@@ -18742,7 +19116,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.3.1",
     "date": "2026-07-06",
@@ -18828,7 +19202,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.2",
     "date": "2026-07-06",
@@ -18914,7 +19288,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.3.1",
     "date": "2026-04-12",
@@ -18990,7 +19364,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.6.1",
     "date": "2026-10-24",
@@ -19086,7 +19460,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.0",
     "date": "2026-10-28",
@@ -19171,7 +19545,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.1",
     "date": "2026-12-07",
@@ -19230,7 +19604,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2026-01-11",
@@ -19280,7 +19654,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.3.0",
     "date": "2022-10-05",
@@ -19323,7 +19697,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.8.1",
     "date": "2026-12-18",
@@ -19401,7 +19775,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2024-02-19",
@@ -19480,7 +19854,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.2",
     "date": "2024-03-01",
@@ -19537,7 +19911,7 @@
     "Linux"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1",
     "date": "2016-09-10",
@@ -19565,8 +19939,10 @@
    "forum": "https://obsproject.com/forum/resources/text-pango-multi-language-and-emoji.656/",
    "repo": "kkartaltepe/obs-text-pango",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "text-pango"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "kurufu",
    "tagline": "High quality multi-language text and emoji support",
@@ -19578,7 +19954,7 @@
     "Linux"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2020-04-20",
@@ -19614,7 +19990,14 @@
     "forumDate": "2018-06-01",
     "forumPage": "v0.4.1",
     "forumRepo": "kkartaltepe/obs-text-pango",
-    "github": "1.0"
+    "github": "1.0",
+    "binary": {
+     "modules": [
+      "text-pango"
+     ],
+     "via": "zip",
+     "stamp": "2|1.0|text-pango-win64.zip"
+    }
    },
    "errors": []
   },
@@ -19638,7 +20021,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2026-11-09",
@@ -19719,7 +20102,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.1.57.46",
     "date": "2025-05-20",
@@ -19757,7 +20140,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -19785,7 +20168,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.8",
     "date": "2026-10-24",
@@ -19853,7 +20236,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.0",
     "date": "2025-10-18",
@@ -19889,7 +20272,7 @@
     "Windows"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.1",
     "date": "2026-12-15",
@@ -19929,7 +20312,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.1",
     "date": "2025-12-16",
@@ -19994,7 +20377,7 @@
     "Windows"
    ],
    "minObsText": "18.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -20023,7 +20406,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.9.12",
     "date": "2026-10-24",
@@ -20077,8 +20460,10 @@
    "forum": "https://obsproject.com/forum/resources/twitch-category-manager.1170/",
    "repo": "GhBogdan97/obs-twitch-category-manager",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "ObsPlugin"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "Bo2101",
    "tagline": "Automatically detect available Twitch categories for the game you're currently playing",
@@ -20088,7 +20473,7 @@
     "Windows"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2021-01-02",
@@ -20110,9 +20495,18 @@
     "forumDate": "2020-12-30",
     "forumPage": "1.0.0",
     "forumRepo": "GhBogdan97/obs-twitch-category-manager",
-    "github": "1.0.0"
+    "github": "1.0.0",
+    "binary": {
+     "modules": [
+      "ObsPlugin"
+     ],
+     "via": "zip",
+     "minObs": "25.0.8",
+     "stamp": "2|1.0.0|TwitchAppRelease.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "25.0.8"
   },
   "forum:884": {
    "name": "Twitch Song Request Text",
@@ -20132,7 +20526,7 @@
     "Linux"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2020-01-07",
@@ -20171,7 +20565,7 @@
     "macOS"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -20199,7 +20593,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.0",
     "date": "2025-11-15",
@@ -20251,7 +20645,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.2",
     "date": "2024-09-19",
@@ -20301,7 +20695,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.1",
     "date": "2025-11-05",
@@ -20458,7 +20852,7 @@
     "Windows"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.3.3",
     "date": "2025-01-10",
@@ -20500,7 +20894,7 @@
     "Windows"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-08-29",
@@ -20551,7 +20945,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2017-09-07",
@@ -20588,7 +20982,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.2.2",
     "date": "2017-02-20",
@@ -20631,7 +21025,7 @@
     "Linux"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "4.0.0",
     "date": "2026-10-25",
@@ -20708,8 +21102,10 @@
    "forum": "https://obsproject.com/forum/resources/vintage-filter.818/",
    "repo": "cg2121/obs-vintage-filter",
    "repoFrom": "forum",
-   "modules": [],
-   "modulesFrom": "manual",
+   "modules": [
+    "obs-vintage-filter"
+   ],
+   "modulesFrom": "binary",
    "curated": false,
    "author": "cg2121",
    "tagline": "Black & White/Sepia Filter",
@@ -20721,7 +21117,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2022-08-31",
@@ -20768,9 +21164,18 @@
     "forumDate": "2022-08-31",
     "forumPage": "1.0.0",
     "forumRepo": "cg2121/obs-vintage-filter",
-    "github": "1.0.0"
+    "github": "1.0.0",
+    "binary": {
+     "modules": [
+      "obs-vintage-filter"
+     ],
+     "via": "zip",
+     "minObs": "27.2.4",
+     "stamp": "2|1.0.0|obs-vintage-filter-1.0.0-windows-x64.zip"
+    }
    },
-   "errors": []
+   "errors": [],
+   "minObs": "27.2.4"
   },
   "forum:1546": {
    "name": "Virtual Background By AISegment",
@@ -20788,7 +21193,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0",
     "date": "2022-06-17",
@@ -20830,7 +21235,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.6",
     "date": "2022-03-10",
@@ -20870,7 +21275,7 @@
     "macOS"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -20899,7 +21304,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.6.2",
     "date": "2025-10-24",
@@ -20975,7 +21380,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.9.1",
     "date": "2026-07-14",
@@ -21057,7 +21462,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": {
     "version": "1.0.0-2",
@@ -21096,7 +21501,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.1",
     "date": "2026-07-30",
@@ -21137,7 +21542,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": null,
    "beta": {
     "version": "2.2.3-beta",
@@ -21183,7 +21588,7 @@
     "Windows"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.0.0",
     "date": "2024-09-08",
@@ -21223,7 +21628,7 @@
     "Windows"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.4.0",
     "date": "2021-03-02",
@@ -21261,7 +21666,7 @@
     "Linux"
    ],
    "minObsText": "22.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.0.1",
     "date": "2019-03-16",
@@ -21302,7 +21707,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2.2",
     "date": "2026-10-12",
@@ -21357,7 +21762,7 @@
     "Linux"
    ],
    "minObsText": "33.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2",
     "date": "2026-11-27",
@@ -21404,7 +21809,14 @@
     "forumDate": "2026-11-27",
     "forumPage": "v1.2",
     "forumRepo": "YorVeX/xObsAsyncImageSource",
-    "github": "1.2"
+    "github": "1.2",
+    "binary": {
+     "modules": [
+      "xObsAsyncImageSource"
+     ],
+     "via": "7z",
+     "stamp": "2|1.2|xObsAsyncImageSource-1.2.0.0-win-x64-installer.exe"
+    }
    },
    "errors": []
   },
@@ -21428,7 +21840,7 @@
     "Linux"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "1.2",
     "date": "2026-07-05",
@@ -21498,7 +21910,7 @@
     "macOS"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.13.0",
     "date": "2025-06-02",
@@ -21561,7 +21973,7 @@
     "macOS"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-09-29",
@@ -21612,7 +22024,7 @@
     "Linux"
    ],
    "minObsText": "33.0.0",
-   "checked": "2026-12-22T01:33:02Z",
+   "checked": "2026-12-22T01:35:00Z",
    "stable": {
     "version": "2.3.0",
     "date": "2026-11-16",
