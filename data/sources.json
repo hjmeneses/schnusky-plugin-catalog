@@ -883,5 +883,12 @@
     "modules": [
       "cbrancam-obs"
     ]
+  },
+  "forum:673": {
+    "name": "PTZOptics Camera Controller for OBS",
+    "forum": "https://obsproject.com/forum/resources/ptzoptics-camera-controller-for-obs.673/",
+    "modules": [
+      "obs-ptzcontroller"
+    ]
   }
 }
