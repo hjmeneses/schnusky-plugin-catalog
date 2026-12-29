@@ -1,6 +1,6 @@
 {
  "schema": "1.2",
- "generated": "2026-12-29T07:18:43Z",
+ "generated": "2026-12-29T20:05:12Z",
  "retire": null,
  "plugins": {
   "forum:509": {
@@ -17,7 +17,7 @@
     "Linux"
    ],
    "minObsText": "0.16.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -45,7 +45,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.5",
     "date": "2026-11-15",
@@ -114,7 +114,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.1.0",
     "date": "2026-12-24",
@@ -181,7 +181,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.1",
     "date": "2021-09-04",
@@ -202,6 +202,8 @@
     "forumDate": "2021-09-04",
     "forumPage": "0.3.1",
     "forumRepo": "ElDonad/3D-stinger-transition",
+    "github": "0.2",
+    "githubBeta": "0.3.1",
     "githubNoFiles": "0.4.0"
    },
    "errors": []
@@ -221,7 +223,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -246,7 +248,7 @@
     "Linux"
    ],
    "minObsText": "19.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -274,7 +276,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.0.0",
     "date": "2024-12-10",
@@ -317,7 +319,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.2",
     "date": "2022-02-01",
@@ -375,7 +377,7 @@
     "Windows"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.1",
     "date": "2024-06-13",
@@ -395,8 +397,7 @@
     "forum": "1.0.1",
     "forumDate": "2024-06-13",
     "forumPage": "1.0.1",
-    "forumRepo": "derrod/obs-named-chapter-hotkeys",
-    "githubBeta": "1.0.1"
+    "forumRepo": "derrod/obs-named-chapter-hotkeys"
    },
    "errors": []
   },
@@ -419,7 +420,7 @@
     "macOS"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.2",
     "date": "2026-11-05",
@@ -484,7 +485,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.6.1",
     "date": "2026-10-24",
@@ -591,7 +592,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.0",
     "date": "2025-04-06",
@@ -673,7 +674,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.38.0",
     "date": "2026-12-29",
@@ -785,7 +786,7 @@
     "Windows"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.6",
     "date": "2026-12-10",
@@ -849,7 +850,7 @@
     "Windows"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.4",
     "date": "2026-11-14",
@@ -911,7 +912,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.0",
     "date": "2026-12-14",
@@ -1002,7 +1003,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.6",
     "date": "2026-11-16",
@@ -1108,7 +1109,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.6.9",
     "date": "2026-12-08",
@@ -1210,7 +1211,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.3",
     "date": "2022-08-31",
@@ -1293,7 +1294,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.1",
     "date": "2022-06-02",
@@ -1341,7 +1342,7 @@
     "Windows"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.1",
     "date": "2022-05-04",
@@ -1382,7 +1383,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.1",
     "date": "2022-05-11",
@@ -1424,7 +1425,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.1",
     "date": "2026-03-08",
@@ -1484,7 +1485,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.1",
     "date": "2025-09-28",
@@ -1559,7 +1560,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.2.1",
     "date": "2026-11-08",
@@ -1631,7 +1632,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2",
     "date": "2025-09-21",
@@ -1674,7 +1675,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.6.0",
     "date": "2026-11-22",
@@ -1839,7 +1840,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.1",
     "date": "2022-11-02",
@@ -1924,7 +1925,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.37.0",
     "date": "2026-12-17",
@@ -1987,7 +1988,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2025-01-07",
@@ -2032,7 +2033,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.10.1",
     "date": "2026-04-26",
@@ -2119,7 +2120,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.3",
     "date": "2022-11-02",
@@ -2204,7 +2205,7 @@
     "Linux"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.0.0",
     "date": "2026-11-20",
@@ -2286,7 +2287,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.4",
     "date": "2026-02-03",
@@ -2413,7 +2414,7 @@
     "Linux"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "3.1.0",
     "date": "2026-10-22",
@@ -2481,7 +2482,7 @@
     "Windows"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.29",
     "date": "2023-12-07",
@@ -2533,7 +2534,7 @@
     "Windows"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -2563,7 +2564,7 @@
     "macOS"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.0",
     "date": "2024-12-06",
@@ -2643,7 +2644,7 @@
     "Windows"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.1.0",
     "date": "2025-02-20",
@@ -2705,7 +2706,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.1.0",
     "date": "2026-12-20",
@@ -2813,7 +2814,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.0",
     "date": "2024-07-11",
@@ -2876,7 +2877,7 @@
     "Linux"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.4.0",
     "date": "2026-12-07",
@@ -2956,7 +2957,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.9",
     "date": "2024-09-30",
@@ -2998,7 +2999,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2026-11-10",
@@ -3040,7 +3041,7 @@
     "Windows"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.01",
     "date": "2020-06-10",
@@ -3095,7 +3096,7 @@
     "Linux"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.2",
     "date": "2026-12-07",
@@ -3187,7 +3188,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.3",
     "date": "2024-01-17",
@@ -3232,7 +3233,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.1",
     "date": "2026-10-22",
@@ -3359,7 +3360,7 @@
     "macOS"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.0",
     "date": "2026-05-17",
@@ -3421,7 +3422,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.2",
     "date": "2026-10-18",
@@ -3511,7 +3512,7 @@
     "Linux"
    ],
    "minObsText": "32.2.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.2.0",
     "date": "2026-12-18",
@@ -3552,7 +3553,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2025-08-22",
@@ -3610,7 +3611,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.3",
     "date": "2022-09-05",
@@ -3661,7 +3662,7 @@
     "Windows"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2025-04-18",
@@ -3702,7 +3703,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.4",
     "date": "2026-12-19",
@@ -3756,7 +3757,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.0",
     "date": "2025-11-11",
@@ -3878,7 +3879,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.33",
     "date": "2025-10-15",
@@ -3966,7 +3967,7 @@
     "Linux"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.2",
     "date": "2024-12-19",
@@ -4030,7 +4031,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.10.0",
     "date": "2026-11-02",
@@ -4242,7 +4243,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.3",
     "date": "2026-09-21",
@@ -4324,7 +4325,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.6.1",
     "date": "2026-10-24",
@@ -4427,7 +4428,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1",
     "date": "2022-05-02",
@@ -4467,7 +4468,7 @@
     "Linux"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1",
     "date": "2021-11-15",
@@ -4509,7 +4510,7 @@
     "Windows"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2019-11-15",
@@ -4551,7 +4552,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "5.0",
     "date": "2025-12-29",
@@ -4607,7 +4608,7 @@
     "macOS"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.0",
     "date": "2022-01-17",
@@ -4688,7 +4689,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2026-02-04",
@@ -4765,7 +4766,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.0",
     "date": "2025-06-10",
@@ -4894,7 +4895,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.3",
     "date": "2024-06-01",
@@ -4963,7 +4964,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.2",
     "date": "2026-12-28",
@@ -5027,7 +5028,7 @@
    "updated": "2016-03-20",
    "platforms": [],
    "minObsText": "",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2016-03-20",
@@ -5070,7 +5071,7 @@
     "Linux"
    ],
    "minObsText": "23.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.7.0",
     "date": "2024-01-14",
@@ -5115,7 +5116,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "6.2.2",
     "date": "2026-10-14",
@@ -5202,7 +5203,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.4.2",
     "date": "2025-08-05",
@@ -5259,7 +5260,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.5",
     "date": "2026-10-28",
@@ -5346,7 +5347,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.3",
     "date": "2026-10-25",
@@ -5433,7 +5434,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.5.1",
     "date": "2026-06-23",
@@ -5498,7 +5499,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.2",
     "date": "2025-12-16",
@@ -5542,7 +5543,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.5.1",
     "date": "2026-04-05",
@@ -5671,7 +5672,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.5.4",
     "date": "2026-11-26",
@@ -5745,7 +5746,7 @@
     "Linux"
    ],
    "minObsText": "22.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.2",
     "date": "2026-11-06",
@@ -5818,7 +5819,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.4",
     "date": "2022-11-29",
@@ -5860,7 +5861,7 @@
     "Linux"
    ],
    "minObsText": "17.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2022-01-29",
@@ -5904,7 +5905,7 @@
     "Linux"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2026-10-20",
@@ -5975,7 +5976,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.7.5",
     "date": "2026-08-21",
@@ -6017,7 +6018,7 @@
     "Windows"
    ],
    "minObsText": "33.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.1",
     "date": "2026-12-27",
@@ -6077,7 +6078,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.0",
     "date": "2025-11-25",
@@ -6119,7 +6120,7 @@
     "Windows"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.1",
     "date": "2024-07-16",
@@ -6177,7 +6178,7 @@
     "Windows"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2024-06-01",
@@ -6215,7 +6216,7 @@
     "macOS"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -6243,7 +6244,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.9.1",
     "date": "2025-10-30",
@@ -6389,7 +6390,7 @@
     "macOS"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.6.0",
     "date": "2026-12-12",
@@ -6458,7 +6459,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4",
     "date": "2022-10-13",
@@ -6522,7 +6523,7 @@
     "Windows"
    ],
    "minObsText": "23.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.0",
     "date": "2019-11-16",
@@ -6563,7 +6564,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -6590,7 +6591,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0.1",
     "date": "2024-11-19",
@@ -6641,7 +6642,7 @@
     "Linux"
    ],
    "minObsText": "18.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "3.0",
     "date": "2021-05-11",
@@ -6682,7 +6683,7 @@
     "Windows"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.3.0",
     "date": "2026-11-09",
@@ -6761,7 +6762,7 @@
     "macOS"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.1",
     "date": "2026-11-12",
@@ -6841,7 +6842,7 @@
     "Windows"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.0.0",
     "date": "2026-07-13",
@@ -6901,134 +6902,128 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
-    "version": "0.2.0",
-    "date": "2025-11-19",
+    "version": "0.3.0",
+    "date": "2026-12-29",
     "assets": [
      {
-      "name": "obs-frame-interleave-filter-0.2.0-1-obs28-Windows-Installer.exe",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-1-obs28-Windows-Installer.exe",
-      "size": 1991720
+      "name": "frame-interleave-filter-0.3.0-obs28-ubuntu-22.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs28-ubuntu-22.04-x86_64.deb",
+      "size": 19842
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-1-obs30-Windows-Installer.exe",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-1-obs30-Windows-Installer.exe",
-      "size": 1991784
+      "name": "frame-interleave-filter-0.3.0-obs28-Windows-x64-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs28-Windows-x64-Installer.exe",
+      "size": 1983024
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-1-obs31-Windows-Installer.exe",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-1-obs31-Windows-Installer.exe",
-      "size": 1991864
+      "name": "frame-interleave-filter-0.3.0-obs28-Windows-x64.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs28-Windows-x64.zip",
+      "size": 504249
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-1-obs32-Windows-Installer.exe",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-1-obs32-Windows-Installer.exe",
-      "size": 1991920
+      "name": "frame-interleave-filter-0.3.0-obs30-ubuntu-22.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs30-ubuntu-22.04-x86_64.deb",
+      "size": 19946
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs28-macos-universal.pkg",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs28-macos-universal.pkg",
-      "size": 43544
+      "name": "frame-interleave-filter-0.3.0-obs30-Windows-x64-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs30-Windows-x64-Installer.exe",
+      "size": 1983264
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs28-macos-universal.zip",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs28-macos-universal.zip",
-      "size": 27329
+      "name": "frame-interleave-filter-0.3.0-obs30-Windows-x64.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs30-Windows-x64.zip",
+      "size": 504249
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs28-ubuntu-22.04-x86_64.deb",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs28-ubuntu-22.04-x86_64.deb",
-      "size": 19858
+      "name": "frame-interleave-filter-0.3.0-obs31-ubuntu-24.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs31-ubuntu-24.04-x86_64.deb",
+      "size": 19924
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs28-Windows-Installer.exe",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs28-Windows-Installer.exe",
-      "size": 1920216
+      "name": "frame-interleave-filter-0.3.0-obs31-Windows-x64-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs31-Windows-x64-Installer.exe",
+      "size": 1983312
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs28-Windows.zip",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs28-Windows.zip",
-      "size": 503393
+      "name": "frame-interleave-filter-0.3.0-obs31-Windows-x64.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs31-Windows-x64.zip",
+      "size": 504249
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs30-macos-universal.pkg",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs30-macos-universal.pkg",
-      "size": 43548
+      "name": "frame-interleave-filter-0.3.0-obs32-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs32-macos-universal.pkg",
+      "size": 43061
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs30-macos-universal.zip",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs30-macos-universal.zip",
-      "size": 27335
+      "name": "frame-interleave-filter-0.3.0-obs32-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs32-macos-universal.zip",
+      "size": 26427
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs30-ubuntu-22.04-x86_64.deb",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs30-ubuntu-22.04-x86_64.deb",
-      "size": 19962
+      "name": "frame-interleave-filter-0.3.0-obs32-ubuntu-24.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs32-ubuntu-24.04-x86_64.deb",
+      "size": 19900
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs30-Windows-Installer.exe",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs30-Windows-Installer.exe",
-      "size": 1920224
+      "name": "frame-interleave-filter-0.3.0-obs32-Windows-arm64-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs32-Windows-arm64-Installer.exe",
+      "size": 1997584
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs30-Windows.zip",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs30-Windows.zip",
-      "size": 503393
+      "name": "frame-interleave-filter-0.3.0-obs32-Windows-arm64.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs32-Windows-arm64.zip",
+      "size": 645049
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs31-macos-universal.pkg",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs31-macos-universal.pkg",
-      "size": 43545
+      "name": "frame-interleave-filter-0.3.0-obs32-Windows-x64-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs32-Windows-x64-Installer.exe",
+      "size": 1983352
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs31-macos-universal.zip",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs31-macos-universal.zip",
-      "size": 27320
+      "name": "frame-interleave-filter-0.3.0-obs32-Windows-x64.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs32-Windows-x64.zip",
+      "size": 504249
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs31-ubuntu-24.04-x86_64.deb",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs31-ubuntu-24.04-x86_64.deb",
-      "size": 19930
+      "name": "frame-interleave-filter-0.3.0-obs33-macos-universal.pkg",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs33-macos-universal.pkg",
+      "size": 43105
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs31-Windows-Installer.exe",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs31-Windows-Installer.exe",
-      "size": 1920224
+      "name": "frame-interleave-filter-0.3.0-obs33-macos-universal.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs33-macos-universal.zip",
+      "size": 26435
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs31-Windows.zip",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs31-Windows.zip",
-      "size": 503393
+      "name": "frame-interleave-filter-0.3.0-obs33-ubuntu-26.04-x86_64.deb",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs33-ubuntu-26.04-x86_64.deb",
+      "size": 19852
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs32-macos-universal.pkg",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs32-macos-universal.pkg",
-      "size": 42955
+      "name": "frame-interleave-filter-0.3.0-obs33-Windows-arm64-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs33-Windows-arm64-Installer.exe",
+      "size": 1997240
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs32-macos-universal.zip",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs32-macos-universal.zip",
-      "size": 26598
+      "name": "frame-interleave-filter-0.3.0-obs33-Windows-arm64.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs33-Windows-arm64.zip",
+      "size": 644733
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs32-ubuntu-24.04-x86_64.deb",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs32-ubuntu-24.04-x86_64.deb",
-      "size": 19910
+      "name": "frame-interleave-filter-0.3.0-obs33-Windows-x64-Installer.exe",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs33-Windows-x64-Installer.exe",
+      "size": 1982336
      },
      {
-      "name": "obs-frame-interleave-filter-0.2.0-obs32-Windows-Installer.exe",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs32-Windows-Installer.exe",
-      "size": 1920216
-     },
-     {
-      "name": "obs-frame-interleave-filter-0.2.0-obs32-Windows.zip",
-      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.2.0/obs-frame-interleave-filter-0.2.0-obs32-Windows.zip",
-      "size": 503393
+      "name": "frame-interleave-filter-0.3.0-obs33-Windows-x64.zip",
+      "url": "https://github.com/norihiro/obs-frame-interleave-filter/releases/download/0.3.0/frame-interleave-filter-0.3.0-obs33-Windows-x64.zip",
+      "size": 503933
      }
     ],
     "from": [
-     "forum",
      "github"
     ]
    },
@@ -7038,14 +7033,14 @@
     "forumDate": "2025-11-19",
     "forumPage": "0.2.0",
     "forumRepo": "norihiro/obs-frame-interleave-filter",
-    "github": "0.2.0",
+    "github": "0.3.0",
     "binary": {
      "modules": [
-      "obs-frame-interleave-filter"
+      "frame-interleave-filter"
      ],
      "via": "zip",
      "minObs": "27.2.4",
-     "stamp": "4|0.2.0|obs-frame-interleave-filter-0.2.0-obs28-Windows.zip"
+     "stamp": "4|0.3.0|frame-interleave-filter-0.3.0-obs28-Windows-x64.zip"
     }
    },
    "errors": [],
@@ -7067,7 +7062,7 @@
     "Linux"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2024-05-16",
@@ -7108,7 +7103,7 @@
     "Windows"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": {
     "version": "0.12.0b299",
@@ -7167,7 +7162,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.5",
     "date": "2025-07-16",
@@ -7208,7 +7203,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.14",
     "date": "2024-01-05",
@@ -7249,7 +7244,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.5",
     "date": "2026-02-14",
@@ -7308,7 +7303,7 @@
     "Windows"
    ],
    "minObsText": "23.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2019-04-07",
@@ -7354,7 +7349,7 @@
     "Linux"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -7383,7 +7378,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-05-17",
@@ -7503,7 +7498,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.0",
     "date": "2017-10-23",
@@ -7544,7 +7539,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2026-08-13",
@@ -7599,7 +7594,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.2",
     "date": "2023-06-22",
@@ -7645,7 +7640,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "20260208",
     "date": "2026-02-08",
@@ -7700,7 +7695,7 @@
     "Windows"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2023.1216.0",
     "date": "2023-12-16",
@@ -7753,7 +7748,7 @@
     "Windows"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.0",
     "date": "2026-01-04",
@@ -7810,7 +7805,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-04-07",
@@ -7897,7 +7892,7 @@
     "Linux"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.14",
     "date": "2026-10-29",
@@ -7974,7 +7969,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.4.1",
     "date": "2026-11-15",
@@ -8064,7 +8059,7 @@
     "Linux"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.9.1",
     "date": "2026-10-22",
@@ -8137,7 +8132,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "5.1.3",
     "date": "2026-10-29",
@@ -8219,7 +8214,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.3.0",
     "date": "2026-08-26",
@@ -8263,7 +8258,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.0",
     "date": "2022-10-05",
@@ -8304,7 +8299,7 @@
     "Linux"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2024-12-23",
@@ -8347,7 +8342,7 @@
     "macOS"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.12.0",
     "date": "2026-11-06",
@@ -8410,7 +8405,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.3",
     "date": "2026-12-28",
@@ -8479,7 +8474,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.0.0",
     "date": "2025-07-26",
@@ -8557,7 +8552,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.0",
     "date": "2026-11-30",
@@ -8590,7 +8585,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.2",
     "date": "2026-12-27",
@@ -8656,7 +8651,7 @@
     "Linux"
    ],
    "minObsText": "23.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.1",
     "date": "2019-05-08",
@@ -8697,7 +8692,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.1",
     "date": "2022-06-07",
@@ -8736,7 +8731,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.2",
     "date": "2026-12-27",
@@ -8805,7 +8800,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.0",
     "date": "2024-01-23",
@@ -8880,7 +8875,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.4.0",
     "date": "2021-03-22",
@@ -8925,7 +8920,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.1",
     "date": "2026-05-01",
@@ -8985,7 +8980,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "4.0.1",
     "date": "2026-04-19",
@@ -9061,7 +9056,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.0",
     "date": "2026-12-27",
@@ -9127,7 +9122,7 @@
     "Windows"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -9156,7 +9151,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.4",
     "date": "2026-01-17",
@@ -9246,7 +9241,7 @@
     "Windows"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.02",
     "date": "2020-06-02",
@@ -9291,7 +9286,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.2",
     "date": "2023-02-21",
@@ -9380,7 +9375,7 @@
     "Linux"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.6.2",
     "date": "2026-04-21",
@@ -9537,7 +9532,7 @@
     "Windows"
    ],
    "minObsText": "0.13.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2017-06-18",
@@ -9580,7 +9575,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.5.1",
     "date": "2026-03-26",
@@ -9710,7 +9705,7 @@
     "macOS"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.2.1",
     "date": "2025-11-11",
@@ -9784,7 +9779,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.9",
     "date": "2024-11-24",
@@ -9826,7 +9821,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -9853,7 +9848,7 @@
     "macOS"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.0",
     "date": "2023-04-24",
@@ -9906,7 +9901,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.1",
     "date": "2026-08-26",
@@ -9949,7 +9944,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.0",
     "date": "2025-11-06",
@@ -10078,7 +10073,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.2",
     "date": "2026-12-27",
@@ -10150,7 +10145,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.1",
     "date": "2026-04-20",
@@ -10226,7 +10221,7 @@
     "Windows"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2021-09-06",
@@ -10263,7 +10258,7 @@
     "Windows"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2021-08-31",
@@ -10305,7 +10300,7 @@
     "macOS"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.3",
     "date": "2026-07-13",
@@ -10369,7 +10364,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.5.0",
     "date": "2025-09-23",
@@ -10456,7 +10451,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.3",
     "date": "2025-04-13",
@@ -10537,7 +10532,7 @@
     "Windows"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.4.1",
     "date": "2026-02-08",
@@ -10584,7 +10579,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2",
     "date": "2016-08-01",
@@ -10638,7 +10633,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.2",
     "date": "2026-04-03",
@@ -10718,7 +10713,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2023-06-13",
@@ -10797,7 +10792,7 @@
     "Windows"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.0",
     "date": "2018-08-18",
@@ -10866,7 +10861,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "3.2.2",
     "date": "2026-11-14",
@@ -10953,7 +10948,7 @@
     "Linux"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1",
     "date": "2024-11-23",
@@ -10995,7 +10990,7 @@
     "Windows"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.1.0",
     "date": "2026-10-27",
@@ -11052,7 +11047,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.1",
     "date": "2022-08-31",
@@ -11136,7 +11131,7 @@
     "Linux"
    ],
    "minObsText": "32.2.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.7.4.5",
     "date": "2026-10-25",
@@ -11274,7 +11269,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2024-02-07",
@@ -11318,7 +11313,7 @@
     "Linux"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.4.39",
     "date": "2026-11-27",
@@ -11399,7 +11394,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.0",
     "date": "2026-03-29",
@@ -11518,7 +11513,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.2",
     "date": "2024-07-20",
@@ -11593,7 +11588,7 @@
     "Windows"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.1",
     "date": "2024-09-16",
@@ -11636,7 +11631,7 @@
     "Linux"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.0",
     "date": "2025-12-23",
@@ -11718,7 +11713,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.1",
     "date": "2026-10-26",
@@ -11821,7 +11816,7 @@
     "Windows"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.10",
     "date": "2026-12-14",
@@ -11889,7 +11884,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.2",
     "date": "2026-04-27",
@@ -11937,7 +11932,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -11965,7 +11960,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.0",
     "date": "2026-07-30",
@@ -12036,7 +12031,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.2",
     "date": "2024-05-17",
@@ -12085,7 +12080,7 @@
     "macOS"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1",
     "date": "2024-07-18",
@@ -12127,7 +12122,7 @@
     "Linux"
    ],
    "minObsText": "33.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2026-10-29",
@@ -12192,7 +12187,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.1",
     "date": "2023-05-12",
@@ -12270,7 +12265,7 @@
     "Linux"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "00.00.01",
     "date": "2018-11-15",
@@ -12312,7 +12307,7 @@
     "Windows"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2",
     "date": "2024-05-02",
@@ -12366,7 +12361,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.1",
     "date": "2021-07-26",
@@ -12422,7 +12417,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2017-01-27",
@@ -12465,7 +12460,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.1",
     "date": "2023-06-13",
@@ -12541,7 +12536,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -12567,7 +12562,7 @@
     "Windows"
    ],
    "minObsText": "23.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.4",
     "date": "2024-09-17",
@@ -12627,7 +12622,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.2",
     "date": "2023-02-01",
@@ -12667,7 +12662,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2022-01-26",
@@ -12710,7 +12705,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.0",
     "date": "2023-02-22",
@@ -12765,7 +12760,7 @@
     "Windows"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.1.2",
     "date": "2024-07-17",
@@ -12840,7 +12835,7 @@
     "Windows"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2020-02-27",
@@ -12884,7 +12879,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.3",
     "date": "2020-04-11",
@@ -12934,7 +12929,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.0",
     "date": "2021-05-04",
@@ -12984,7 +12979,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.2",
     "date": "2026-09-21",
@@ -13062,7 +13057,7 @@
     "Windows"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.3.0",
     "date": "2025-04-27",
@@ -13120,7 +13115,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -13149,7 +13144,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -13180,7 +13175,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "3.1.5",
     "date": "2026-03-18",
@@ -13260,7 +13255,7 @@
     "Windows"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": {
     "version": "0.9-beta",
@@ -13308,7 +13303,7 @@
     "Linux"
    ],
    "minObsText": "22.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.7",
     "date": "2022-09-02",
@@ -13347,7 +13342,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.0",
     "date": "2021-12-31",
@@ -13411,7 +13406,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "3.1.0",
     "date": "2023-12-25",
@@ -13518,7 +13513,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.6.1",
     "date": "2026-10-24",
@@ -13594,7 +13589,7 @@
     "Windows"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": {
     "version": "0.9-beta",
@@ -13647,7 +13642,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.5.2",
     "date": "2021-11-26",
@@ -13748,7 +13743,7 @@
     "Windows"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.15.0",
     "date": "2026-10-29",
@@ -13810,7 +13805,7 @@
     "macOS"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -13841,7 +13836,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.8",
     "date": "2024-11-25",
@@ -13919,7 +13914,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -13946,7 +13941,7 @@
     "macOS"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0.19",
     "date": "2026-08-24",
@@ -14003,7 +13998,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.0",
     "date": "2025-09-06",
@@ -14074,7 +14069,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1",
     "date": "2022-01-21",
@@ -14115,7 +14110,7 @@
     "Windows"
    ],
    "minObsText": "19.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.11",
     "date": "2018-05-29",
@@ -14166,7 +14161,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.8.4",
     "date": "2025-05-04",
@@ -14233,7 +14228,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.6.0",
     "date": "2022-09-15",
@@ -14318,7 +14313,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.2",
     "date": "2026-10-30",
@@ -14369,7 +14364,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.4",
     "date": "2023-09-26",
@@ -14451,7 +14446,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": {
     "version": "0.133-alpha",
@@ -14509,7 +14504,7 @@
     "macOS"
    ],
    "minObsText": "32.0.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.2",
     "date": "2026-10-27",
@@ -14581,7 +14576,7 @@
     "Linux"
    ],
    "minObsText": "32.0.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.0.0",
     "date": "2026-11-20",
@@ -14661,7 +14656,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.4",
     "date": "2025-04-23",
@@ -14742,7 +14737,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "3.05",
     "date": "2024-11-05",
@@ -14785,7 +14780,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.2",
     "date": "2024-03-19",
@@ -14865,7 +14860,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -14892,7 +14887,7 @@
     "macOS"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-09-22",
@@ -14935,7 +14930,7 @@
     "Windows"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2017-12-19",
@@ -14977,7 +14972,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.1",
     "date": "2026-12-27",
@@ -15047,7 +15042,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "3.0.1",
     "date": "2026-12-28",
@@ -15156,7 +15151,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.19.2",
     "date": "2026-09-18",
@@ -15325,7 +15320,7 @@
     "Windows"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2024.07.23.02",
     "date": "2024-07-23",
@@ -15380,7 +15375,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2",
     "date": "2016-05-29",
@@ -15417,7 +15412,7 @@
     "Linux"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.0.0.1wiener",
     "date": "2017-02-17",
@@ -15457,7 +15452,7 @@
     "macOS"
    ],
    "minObsText": "32.2.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.29",
     "date": "2026-10-31",
@@ -15501,7 +15496,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.1",
     "date": "2026-10-28",
@@ -15604,7 +15599,7 @@
     "Windows"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -15633,7 +15628,7 @@
     "Linux"
    ],
    "minObsText": "19.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -15664,7 +15659,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.1",
     "date": "2026-03-28",
@@ -15779,7 +15774,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.3",
     "date": "2025-11-24",
@@ -15861,7 +15856,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.0",
     "date": "2024-01-08",
@@ -15903,7 +15898,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2016-12-18",
@@ -15957,7 +15952,7 @@
     "Linux"
    ],
    "minObsText": "19.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.77",
     "date": "2018-06-04",
@@ -16010,7 +16005,7 @@
     "Linux"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-05-05",
@@ -16054,7 +16049,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2022-03-31",
@@ -16126,7 +16121,7 @@
     "Linux"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.0",
     "date": "2026-10-27",
@@ -16191,7 +16186,7 @@
     "Windows"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.1",
     "date": "2024-12-27",
@@ -16251,7 +16246,7 @@
     "Linux"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.8.2",
     "date": "2026-11-02",
@@ -16331,7 +16326,7 @@
     "Linux"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.1",
     "date": "2026-10-24",
@@ -16436,7 +16431,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.5",
     "date": "2026-06-24",
@@ -16504,7 +16499,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -16529,7 +16524,7 @@
     "Windows"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -16553,7 +16548,7 @@
     "macOS"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.3",
     "date": "2026-03-07",
@@ -16598,7 +16593,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.5",
     "date": "2025-07-13",
@@ -16674,7 +16669,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2022-08-13",
@@ -16719,7 +16714,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.0.0",
     "date": "2024-02-24",
@@ -16799,7 +16794,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2026-01-13",
@@ -16854,7 +16849,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.0",
     "date": "2026-04-11",
@@ -16930,7 +16925,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.1",
     "date": "2026-12-28",
@@ -17002,7 +16997,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.0",
     "date": "2025-09-23",
@@ -17043,7 +17038,7 @@
     "Windows"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.0",
     "date": "2026-01-28",
@@ -17129,7 +17124,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.6",
     "date": "2023-08-21",
@@ -17179,7 +17174,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.1",
     "date": "2026-12-28",
@@ -17238,7 +17233,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.6.0",
     "date": "2026-12-28",
@@ -17297,7 +17292,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.2",
     "date": "2026-12-28",
@@ -17356,7 +17351,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.1",
     "date": "2026-12-28",
@@ -17415,7 +17410,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.3",
     "date": "2026-12-28",
@@ -17476,7 +17471,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.1",
     "date": "2026-12-28",
@@ -17535,7 +17530,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.1",
     "date": "2026-12-27",
@@ -17596,7 +17591,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.2",
     "date": "2026-12-28",
@@ -17665,7 +17660,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.0",
     "date": "2022-08-26",
@@ -17755,7 +17750,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.3.0",
     "date": "2026-09-05",
@@ -17803,35 +17798,30 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
-    "version": "0.5.0",
-    "date": "2026-12-24",
+    "version": "0.6.0",
+    "date": "2026-12-29",
     "assets": [
      {
-      "name": "shader-dock-0.5.0-macos-universal.pkg",
-      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.5.0/shader-dock-0.5.0-macos-universal.pkg",
-      "size": 3066890
+      "name": "shader-dock-0.6.0-source.tar.xz",
+      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.6.0/shader-dock-0.6.0-source.tar.xz",
+      "size": 231248
      },
      {
-      "name": "shader-dock-0.5.0-source.tar.xz",
-      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.5.0/shader-dock-0.5.0-source.tar.xz",
-      "size": 226896
+      "name": "shader-dock-0.6.0-windows-x64.zip",
+      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.6.0/shader-dock-0.6.0-windows-x64.zip",
+      "size": 1761953
      },
      {
-      "name": "shader-dock-0.5.0-windows-x64.zip",
-      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.5.0/shader-dock-0.5.0-windows-x64.zip",
-      "size": 1666221
+      "name": "shader-dock-0.6.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.6.0/shader-dock-0.6.0-x86_64-linux-gnu-dbgsym.ddeb",
+      "size": 21392
      },
      {
-      "name": "shader-dock-0.5.0-x86_64-linux-gnu-dbgsym.ddeb",
-      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.5.0/shader-dock-0.5.0-x86_64-linux-gnu-dbgsym.ddeb",
-      "size": 20242
-     },
-     {
-      "name": "shader-dock-0.5.0-x86_64-linux-gnu.deb",
-      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.5.0/shader-dock-0.5.0-x86_64-linux-gnu.deb",
-      "size": 236290
+      "name": "shader-dock-0.6.0-x86_64-linux-gnu.deb",
+      "url": "https://github.com/hjmeneses/shader-dock/releases/download/0.6.0/shader-dock-0.6.0-x86_64-linux-gnu.deb",
+      "size": 243908
      }
     ],
     "from": [
@@ -17840,7 +17830,7 @@
    },
    "beta": null,
    "seen": {
-    "github": "0.5.0",
+    "github": "0.6.0",
     "binary": {
      "modules": [
       "shader-dock"
@@ -17848,7 +17838,7 @@
      "via": "zip",
      "minObs": "33.0.2",
      "qt": 6,
-     "stamp": "4|0.5.0|shader-dock-0.5.0-windows-x64.zip"
+     "stamp": "4|0.6.0|shader-dock-0.6.0-windows-x64.zip"
     }
    },
    "errors": [],
@@ -17871,7 +17861,7 @@
     "Linux"
    ],
    "minObsText": "23.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2019-02-26",
@@ -17912,7 +17902,7 @@
     "macOS"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.6.0",
     "date": "2022-04-07",
@@ -17956,7 +17946,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.3.1",
     "date": "2026-10-20",
@@ -18038,7 +18028,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.0",
     "date": "2026-11-01",
@@ -18152,7 +18142,7 @@
     "Windows"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.16",
     "date": "2025-11-30",
@@ -18194,7 +18184,7 @@
     "Windows"
    ],
    "minObsText": "33.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.3",
     "date": "2026-12-28",
@@ -18251,7 +18241,7 @@
     "macOS"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "4",
     "date": "2024-07-08",
@@ -18295,7 +18285,7 @@
     "Linux"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.1.0",
     "date": "2026-11-16",
@@ -18377,7 +18367,7 @@
     "Linux"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.0",
     "date": "2025-12-16",
@@ -18450,7 +18440,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -18477,7 +18467,7 @@
     "Linux"
    ],
    "minObsText": "20.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -18505,7 +18495,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.0.0",
     "date": "2025-06-12",
@@ -18592,7 +18582,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.3",
     "date": "2026-03-13",
@@ -18677,7 +18667,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.0",
     "date": "2026-11-15",
@@ -18769,7 +18759,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.0",
     "date": "2025-10-16",
@@ -18854,7 +18844,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.5.1",
     "date": "2026-03-07",
@@ -18941,7 +18931,7 @@
     "Linux"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.1",
     "date": "2026-11-16",
@@ -19006,7 +18996,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.9",
     "date": "2025-04-15",
@@ -19078,7 +19068,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.5.0",
     "date": "2026-11-07",
@@ -19161,7 +19151,7 @@
     "Windows"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2025-12-29",
@@ -19223,7 +19213,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.4",
     "date": "2026-05-28",
@@ -19302,7 +19292,7 @@
     "Linux"
    ],
    "minObsText": "24.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.3.4",
     "date": "2021-01-28",
@@ -19395,7 +19385,7 @@
     "Windows"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -19444,7 +19434,9 @@
     "forumPage": "1.0.2",
     "forumRepo": "anduloo/obs-speech-timer"
    },
-   "errors": []
+   "errors": [
+    "GitHub anduloo/obs-speech-timer: HTTP 404"
+   ]
   },
   "forum:1965": {
    "name": "Squawk - Real-Time Local Text-to-Speech with AI",
@@ -19466,7 +19458,7 @@
     "Linux"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.4",
     "date": "2024-07-22",
@@ -19546,7 +19538,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -19573,7 +19565,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "5.5.4.2",
     "date": "2026-05-16",
@@ -19631,7 +19623,7 @@
     "Windows"
    ],
    "minObsText": "32.2.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-12-05",
@@ -19688,7 +19680,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.2",
     "date": "2023-02-21",
@@ -19767,7 +19759,7 @@
     "Windows"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "3.0.0",
     "date": "2025-08-08",
@@ -19819,7 +19811,7 @@
     "macOS"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.3.0",
     "date": "2026-11-16",
@@ -19900,7 +19892,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "09/28/2026",
     "date": "2026-11-05",
@@ -19943,7 +19935,7 @@
     "macOS"
    ],
    "minObsText": "30.2.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.4",
     "date": "2025-03-10",
@@ -20008,7 +20000,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.3.1",
     "date": "2026-07-06",
@@ -20094,7 +20086,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.2",
     "date": "2026-07-06",
@@ -20180,7 +20172,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.3.1",
     "date": "2026-04-12",
@@ -20265,7 +20257,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.6.1",
     "date": "2026-10-24",
@@ -20370,7 +20362,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.0",
     "date": "2026-10-28",
@@ -20466,7 +20458,7 @@
    ],
    "modulesFrom": "manual",
    "curated": true,
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.2",
     "date": "2026-12-28",
@@ -20534,7 +20526,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2026-01-11",
@@ -20586,7 +20578,7 @@
     "Windows"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.3.0",
     "date": "2022-10-05",
@@ -20629,7 +20621,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.8.1",
     "date": "2026-12-18",
@@ -20707,7 +20699,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2024-02-19",
@@ -20786,7 +20778,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.2",
     "date": "2024-03-01",
@@ -20845,7 +20837,7 @@
     "Linux"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1",
     "date": "2016-09-10",
@@ -20889,7 +20881,7 @@
     "Linux"
    ],
    "minObsText": "21.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2020-04-20",
@@ -20956,7 +20948,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2026-11-09",
@@ -21037,7 +21029,7 @@
     "Windows"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.1.57.46",
     "date": "2025-05-20",
@@ -21075,7 +21067,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -21103,7 +21095,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.8",
     "date": "2026-10-24",
@@ -21180,7 +21172,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.0",
     "date": "2025-10-18",
@@ -21221,7 +21213,7 @@
     "Windows"
    ],
    "minObsText": "31.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.1",
     "date": "2026-12-15",
@@ -21266,7 +21258,7 @@
     "Linux"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.1",
     "date": "2025-12-16",
@@ -21344,7 +21336,7 @@
     "Windows"
    ],
    "minObsText": "18.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -21373,7 +21365,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.9.13",
     "date": "2026-12-25",
@@ -21451,7 +21443,7 @@
     "Windows"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2021-01-02",
@@ -21504,7 +21496,7 @@
     "Linux"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2020-01-07",
@@ -21543,7 +21535,7 @@
     "macOS"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -21571,7 +21563,7 @@
     "Linux"
    ],
    "minObsText": "29.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.0",
     "date": "2025-11-15",
@@ -21634,7 +21626,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.2",
     "date": "2024-09-19",
@@ -21684,7 +21676,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.1",
     "date": "2025-11-05",
@@ -21850,7 +21842,7 @@
     "Windows"
    ],
    "minObsText": "0.8.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.3.3",
     "date": "2025-01-10",
@@ -21892,7 +21884,7 @@
     "Windows"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-08-29",
@@ -21943,7 +21935,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.0",
     "date": "2017-09-07",
@@ -21982,7 +21974,7 @@
     "Windows"
    ],
    "minObsText": "0.14.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.2.2",
     "date": "2017-02-20",
@@ -22025,7 +22017,7 @@
     "Linux"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "4.0.0",
     "date": "2026-10-25",
@@ -22117,7 +22109,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2022-08-31",
@@ -22193,7 +22185,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0",
     "date": "2022-06-17",
@@ -22237,7 +22229,7 @@
     "Linux"
    ],
    "minObsText": "25.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.6",
     "date": "2022-03-10",
@@ -22277,7 +22269,7 @@
     "macOS"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": null,
    "seen": {
@@ -22306,7 +22298,7 @@
     "Linux"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.6.2",
     "date": "2025-10-24",
@@ -22391,7 +22383,7 @@
     "Linux"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.9.1",
     "date": "2026-07-14",
@@ -22482,7 +22474,7 @@
     "Linux"
    ],
    "minObsText": "31.1.1",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": {
     "version": "1.0.0-2",
@@ -22521,7 +22513,7 @@
     "Linux"
    ],
    "minObsText": "30.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.1",
     "date": "2026-07-30",
@@ -22562,7 +22554,7 @@
     "Windows"
    ],
    "minObsText": "27.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": null,
    "beta": {
     "version": "2.2.3-beta",
@@ -22617,7 +22609,7 @@
     "Windows"
    ],
    "minObsText": "30.1.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.0.0",
     "date": "2024-09-08",
@@ -22657,7 +22649,7 @@
     "Windows"
    ],
    "minObsText": "26.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.4.0",
     "date": "2021-03-02",
@@ -22677,7 +22669,8 @@
     "forum": "0.4.0",
     "forumDate": "2021-03-02",
     "forumPage": "0.4.0",
-    "forumRepo": "henke37/window-follower"
+    "forumRepo": "henke37/window-follower",
+    "githubBeta": "0.4.0"
    },
    "errors": []
   },
@@ -22695,7 +22688,7 @@
     "Linux"
    ],
    "minObsText": "22.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.0.1",
     "date": "2019-03-16",
@@ -22736,7 +22729,7 @@
     "Windows"
    ],
    "minObsText": "32.0.2",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2.2",
     "date": "2026-10-12",
@@ -22791,7 +22784,7 @@
     "Linux"
    ],
    "minObsText": "33.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2",
     "date": "2026-11-27",
@@ -22869,7 +22862,7 @@
     "Linux"
    ],
    "minObsText": "32.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "1.2",
     "date": "2026-07-05",
@@ -22946,7 +22939,7 @@
     "macOS"
    ],
    "minObsText": "28.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.13.0",
     "date": "2025-06-02",
@@ -23009,7 +23002,7 @@
     "macOS"
    ],
    "minObsText": "31.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "0.1.0",
     "date": "2026-09-29",
@@ -23060,7 +23053,7 @@
     "Linux"
    ],
    "minObsText": "33.0.0",
-   "checked": "2026-12-29T07:18:43Z",
+   "checked": "2026-12-29T20:05:12Z",
    "stable": {
     "version": "2.3.0",
     "date": "2026-11-16",
