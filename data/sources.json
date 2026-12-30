@@ -422,6 +422,13 @@
       "obs_scene_tree_view"
     ]
   },
+  "github:hjmeneses/schnusky-animated-image": {
+    "name": "Schnusky Animated Image",
+    "repo": "hjmeneses/schnusky-animated-image",
+    "modules": [
+      "schnusky-animated-image"
+    ]
+  },
   "github:hjmeneses/schnusky-depth-engine": {
     "name": "Schnusky Depth Engine",
     "repo": "hjmeneses/schnusky-depth-engine",
