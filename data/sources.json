@@ -178,6 +178,7 @@
     "forum": "https://obsproject.com/forum/resources/frame-interleave-filter.1618/",
     "repo": "norihiro/obs-frame-interleave-filter",
     "modules": [
+      "frame-interleave-filter",
       "obs-frame-interleave-filter"
     ]
   },
