@@ -422,6 +422,13 @@
       "obs_scene_tree_view"
     ]
   },
+  "github:hjmeneses/schnusky-3d-model": {
+    "name": "Schnusky 3D Model",
+    "repo": "hjmeneses/schnusky-3d-model",
+    "modules": [
+      "schnusky-3d-model"
+    ]
+  },
   "github:hjmeneses/schnusky-animated-image": {
     "name": "Schnusky Animated Image",
     "repo": "hjmeneses/schnusky-animated-image",
